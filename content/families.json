@@ -1,0 +1,663 @@
+[
+ {
+  "id": "ace",
+  "phase": 1,
+  "phaseName": "Heart & Blood Pressure",
+  "name": "ACE inhibitors",
+  "color": "#e11d48",
+  "emoji": "❤️",
+  "suffix": "-pril",
+  "intro": "ACE = Angiotensin-Converting Enzyme. It makes angiotensin II, a hormone that squeezes blood vessels tight.",
+  "mechanism": "ACE inhibitors block that enzyme → less angiotensin II → vessels relax → blood pressure drops and the heart works less.",
+  "helps": "Lower BP, protect the heart after a heart attack, help heart failure, protect kidneys in diabetes.",
+  "tips": [
+   "Dry, tickly cough is the classic side effect (tell the pharmacist).",
+   "Rare but urgent: swelling of lips/tongue/face (angioedema) → emergency.",
+   "Avoid in pregnancy.",
+   "Can raise potassium; avoid salt substitutes unless pharmacist OKs."
+  ],
+  "memory": "'-pril' sounds like 'chill': chill the vessels. Cough? Think ACE → 'ACE-hoo!'"
+ },
+ {
+  "id": "arb",
+  "phase": 1,
+  "phaseName": "Heart & Blood Pressure",
+  "name": "ARBs (sartans)",
+  "color": "#db2777",
+  "emoji": "🫀",
+  "suffix": "-sartan",
+  "intro": "ARB = Angiotensin II Receptor Blocker. Instead of stopping angiotensin II from being made (like ACE inhibitors), ARBs block the 'lock' it plugs into.",
+  "mechanism": "Angiotensin II can't attach to vessels → vessels stay relaxed → BP drops.",
+  "helps": "High blood pressure, heart failure, kidney protection. Often used when an ACE inhibitor causes cough.",
+  "tips": [
+   "Usually no cough (good swap for ACE cough).",
+   "Avoid in pregnancy.",
+   "Dizziness at start: stand up slowly."
+  ],
+  "memory": "'-sartan' ≈ 'sart-ARB'. ARBs are the cough-free cousins of ACE inhibitors."
+ },
+ {
+  "id": "bpcombo",
+  "phase": 1,
+  "phaseName": "Heart & Blood Pressure",
+  "name": "BP combination pills",
+  "color": "#be123c",
+  "emoji": "➕",
+  "suffix": "HCT / -retic = + hydrochlorothiazide",
+  "intro": "Two BP drugs in one tablet. 'HCT' or 'HCTZ' = hydrochlorothiazide, a thiazide 'water pill'.",
+  "mechanism": "Part 1 relaxes vessels (ACE/ARB/CCB); part 2 (thiazide) makes kidneys remove extra salt and water.",
+  "helps": "Better BP control with fewer pills.",
+  "tips": [
+   "Brand often = parent brand + HCT (Diovan → Diovan HCT, Cozaar → Hyzaar, Zestril → Zestoretic).",
+   "Thiazide makes you pee more: take in the morning."
+  ],
+  "memory": "HCT on the box = an extra water pill riding along."
+ },
+ {
+  "id": "bb",
+  "phase": 1,
+  "phaseName": "Heart & Blood Pressure",
+  "name": "Beta-blockers",
+  "color": "#9333ea",
+  "emoji": "🐢",
+  "suffix": "-olol / -ilol / -alol",
+  "intro": "Beta receptors are adrenaline's 'gas pedal' on the heart. Beta-blockers take the foot off the gas.",
+  "mechanism": "Block adrenaline on beta-1 receptors → slower, gentler heartbeat → lower BP and less heart oxygen need.",
+  "helps": "High BP, angina, after heart attack, heart failure, AFib rate, migraine prevention (propranolol).",
+  "tips": [
+   "Don't stop suddenly (rebound fast heart/chest pain).",
+   "Can cause tiredness, cold hands, dizziness.",
+   "Can hide low-sugar warning signs in diabetics."
+  ],
+  "memory": "'-olol' = 'oh, lull': lulls the heart to a calmer beat."
+ },
+ {
+  "id": "ccb",
+  "phase": 1,
+  "phaseName": "Heart & Blood Pressure",
+  "name": "Calcium channel blockers (CCBs)",
+  "color": "#7c3aed",
+  "emoji": "🧲",
+  "suffix": "-dipine (vessel-focused)",
+  "intro": "CCB = Calcium Channel Blocker. Muscle in vessels and heart needs calcium to squeeze.",
+  "mechanism": "Block calcium entry → vessel muscle relaxes (dihydropyridines like amlodipine); verapamil/diltiazem also slow the heart.",
+  "helps": "High BP, angina, heart rate control (verapamil, diltiazem).",
+  "tips": [
+   "Ankle swelling is common with -dipines.",
+   "Avoid grapefruit with many CCBs.",
+   "Don't crush XL/CD/SR products."
+  ],
+  "memory": "'-dipine' → 'dip' the pressure. Ankles may swell like a dip."
+ },
+ {
+  "id": "diur",
+  "phase": 1,
+  "phaseName": "Heart & Blood Pressure",
+  "name": "Diuretics (water pills)",
+  "color": "#0ea5e9",
+  "emoji": "💧",
+  "suffix": "-ide (furosemide, -thiazide)",
+  "intro": "Diuretic = makes you pee more. Less fluid in vessels = lower pressure and less swelling.",
+  "mechanism": "Loop (furosemide): strong, acts in kidney loop. Thiazide: moderate. Potassium-sparing (spironolactone, triamterene): keeps potassium.",
+  "helps": "High BP, edema/fluid, heart failure.",
+  "tips": [
+   "Take in the morning to avoid night bathroom trips.",
+   "Loop/thiazide lower potassium; K-sparing raise it.",
+   "Dizziness, dehydration in heat."
+  ],
+  "memory": "Diuretic = 'die-you-REtic' → you'll be running to the washroom. Take in the AM."
+ },
+ {
+  "id": "otherbp",
+  "phase": 1,
+  "phaseName": "Heart & Blood Pressure",
+  "name": "Other BP drugs",
+  "color": "#a21caf",
+  "emoji": "🎛️",
+  "suffix": "",
+  "intro": "Some BP drugs work outside the big families. Hydralazine relaxes arteries directly. Clonidine (an alpha-2 agonist) quiets the brain's 'fight or flight' signals.",
+  "mechanism": "Hydralazine relaxes artery walls directly. Clonidine calms 'fight or flight' signals from the brain.",
+  "helps": "Hard-to-control BP, heart failure (hydralazine), ADHD/hot flashes (clonidine).",
+  "tips": [
+   "Clonidine: don't stop suddenly (BP rebound).",
+   "Drowsiness and dry mouth with clonidine."
+  ],
+  "memory": "Clonidine = 'calm-idine': calms the brain's alarm. Never stop it suddenly."
+ },
+ {
+  "id": "heart",
+  "phase": 1,
+  "phaseName": "Heart & Blood Pressure",
+  "name": "Angina & heart rhythm",
+  "color": "#f43f5e",
+  "emoji": "⚡",
+  "suffix": "nitr- = nitrates",
+  "intro": "Angina = chest pain when the heart muscle lacks oxygen. Nitrates widen vessels; digoxin strengthens the beat.",
+  "mechanism": "Nitrates release nitric oxide → vessels widen → heart needs less oxygen. Digoxin raises heart squeeze and slows rate.",
+  "helps": "Prevent/stop angina; heart failure, AFib (digoxin).",
+  "tips": [
+   "Nitro spray/tab under tongue; if pain not better 5 min after 1st dose → call 911.",
+   "Never combine nitrates with sildenafil (Viagra)-type drugs.",
+   "Headache is common with nitrates."
+  ],
+  "memory": "Nitro = nitric oxide = 'Open the pipes'. Never with Viagra-type pills."
+ },
+ {
+  "id": "statin",
+  "phase": 2,
+  "phaseName": "Cholesterol & Blood Thinners",
+  "name": "Statins",
+  "color": "#f59e0b",
+  "emoji": "🧈",
+  "suffix": "-statin",
+  "intro": "Statins = HMG-CoA reductase inhibitors. HMG-CoA reductase is the liver enzyme that builds cholesterol.",
+  "mechanism": "Block the enzyme → liver makes less cholesterol and pulls LDL ('bad') out of blood.",
+  "helps": "Lower LDL; prevent heart attack and stroke.",
+  "tips": [
+   "Report unexplained muscle pain/weakness.",
+   "Simvastatin & lovastatin: evening; avoid grapefruit.",
+   "Rosuvastatin/atorvastatin: any time of day."
+  ],
+  "memory": "'-statin' = 'stat, the cholesterol factory stops'. Muscle pain → tell the pharmacist."
+ },
+ {
+  "id": "lipid",
+  "phase": 2,
+  "phaseName": "Cholesterol & Blood Thinners",
+  "name": "Other lipid drugs",
+  "color": "#d97706",
+  "emoji": "🥓",
+  "suffix": "-fibrate / fibr-",
+  "intro": "Fibrates lower triglycerides (blood fats); ezetimibe blocks cholesterol absorption in the gut.",
+  "mechanism": "Fibrates switch on fat-burning genes in the liver. Ezetimibe blocks the gut's cholesterol doorway.",
+  "helps": "High triglycerides, extra LDL lowering with a statin.",
+  "tips": [
+   "Take fenofibrate (Lipidil) with food.",
+   "Muscle pain → tell pharmacist."
+  ],
+  "memory": "Fibrate = fat (triglyceride) fighter. Ezetimibe = gut gatekeeper."
+ },
+ {
+  "id": "blood",
+  "phase": 2,
+  "phaseName": "Cholesterol & Blood Thinners",
+  "name": "Blood thinners",
+  "color": "#b91c1c",
+  "emoji": "🩸",
+  "suffix": "-xaban (factor Xa blockers), -grel (antiplatelets)",
+  "intro": "Anticoagulants slow clotting factors; antiplatelets stop platelets clumping. DOAC = Direct Oral AntiCoagulant.",
+  "mechanism": "Warfarin blocks vitamin K recycling; apixaban/rivaroxaban block factor Xa; clopidogrel and ASA stop platelets sticking.",
+  "helps": "Prevent stroke in AFib, treat/prevent DVT/PE, prevent heart attack after stents.",
+  "tips": [
+   "Watch for bleeding: black stools, unusual bruising.",
+   "Avoid extra NSAIDs (ibuprofen) unless pharmacist OKs.",
+   "Warfarin: regular INR blood tests; steady vitamin K diet.",
+   "Don't stop before surgery without the prescriber's instructions."
+  ],
+  "memory": "'-xaban' = 'X-ban' (bans factor X). '-grel' = platelets 'quarrel' less, so they don't stick."
+ },
+ {
+  "id": "dmoral",
+  "phase": 3,
+  "phaseName": "Diabetes",
+  "name": "Oral diabetes drugs",
+  "color": "#16a34a",
+  "emoji": "🍬",
+  "suffix": "-gliptin (DPP-4), -gliflozin (SGLT2), -glitazone (TZD), gli-/gly- (sulfonylureas)",
+  "intro": "Type 2 diabetes: body doesn't use insulin well. Pills fix sugar in different places.",
+  "mechanism": "Metformin: liver makes less sugar. Sulfonylureas: pancreas pushes out insulin. DPP-4: keeps gut hormones active. SGLT2: kidneys pee sugar out. TZD: cells respond to insulin better.",
+  "helps": "Lower blood sugar (A1C) and prevent complications.",
+  "tips": [
+   "Metformin with meals (stomach upset).",
+   "Sulfonylureas can cause LOW sugar: shaky, sweaty → have juice/glucose.",
+   "SGLT2: stay hydrated, genital hygiene."
+  ],
+  "memory": "'-gliflozin' = glucose flows out in the urine. '-gliptin' = grip on the gut hormones."
+ },
+ {
+  "id": "glp1",
+  "phase": 3,
+  "phaseName": "Diabetes",
+  "name": "GLP-1 agonists",
+  "color": "#22c55e",
+  "emoji": "💉",
+  "suffix": "-glutide / -natide",
+  "intro": "GLP-1 = Glucagon-Like Peptide-1, a gut hormone released after eating.",
+  "mechanism": "Mimic GLP-1 → more insulin when sugar is high, slower stomach emptying, less appetite.",
+  "helps": "Type 2 diabetes, weight loss, heart protection.",
+  "tips": [
+   "Nausea at start is common.",
+   "Unopened pens in fridge; in-use pen per product rules.",
+   "Weekly (Ozempic, Trulicity) vs daily (Victoza)."
+  ],
+  "memory": "'-glutide' = GLP-1 lookalike: fuller longer, less sugar."
+ },
+ {
+  "id": "insulin",
+  "phase": 3,
+  "phaseName": "Diabetes",
+  "name": "Insulins",
+  "color": "#15803d",
+  "emoji": "🖊️",
+  "suffix": "rapid: lispro/aspart; long: glargine/detemir/degludec",
+  "intro": "Insulin is the hormone that moves sugar from blood into cells. Types differ by speed.",
+  "mechanism": "Rapid = mealtime (bolus). Intermediate NPH = cloudy, half-day. Long-acting = steady background (basal).",
+  "helps": "Type 1 diabetes (essential) and many type 2.",
+  "tips": [
+   "Unopened: fridge. In use: room temp up to ~28 days (check product).",
+   "Never freeze.",
+   "Know low-sugar signs; NPH: roll to mix.",
+   "Pen needles: new needle each injection."
+  ],
+  "memory": "Rapid = Right before meals. Long = Lasts all day. Cloudy = NPH (roll it, don't shake)."
+ },
+ {
+  "id": "ssri",
+  "phase": 4,
+  "phaseName": "Mental Health",
+  "name": "SSRIs",
+  "color": "#2563eb",
+  "emoji": "🌤️",
+  "suffix": "-oxetine, -pram, -aline",
+  "intro": "SSRI = Selective Serotonin Reuptake Inhibitor. Serotonin is a mood messenger; nerves normally 'vacuum it back up'.",
+  "mechanism": "Block the vacuum (reuptake) → more serotonin between nerve cells → better mood and less anxiety over weeks.",
+  "helps": "Depression, anxiety, panic, OCD, PTSD.",
+  "tips": [
+   "Takes 2-6 weeks to feel full effect.",
+   "Don't stop suddenly.",
+   "Early nausea/sleep changes usually settle."
+  ],
+  "memory": "SSRI = 'Serotonin Stays, Reuptake Interrupted'. Give it weeks, not days."
+ },
+ {
+  "id": "antidep",
+  "phase": 4,
+  "phaseName": "Mental Health",
+  "name": "Other antidepressants (SNRI, TCA, atypical)",
+  "color": "#1d4ed8",
+  "emoji": "🌈",
+  "suffix": "-faxine (SNRI), -triptyline (TCA)",
+  "intro": "SNRI = Serotonin-Norepinephrine Reuptake Inhibitor. TCA = TriCyclic Antidepressant (old, 3-ring). Others work uniquely.",
+  "mechanism": "Boost serotonin and/or norepinephrine (and dopamine for bupropion).",
+  "helps": "Depression, anxiety, nerve pain (duloxetine, amitriptyline), sleep (trazodone, mirtazapine), quitting smoking (bupropion).",
+  "tips": [
+   "Don't stop suddenly (venlafaxine especially).",
+   "Low-dose TCAs/trazodone often for pain or sleep, not depression."
+  ],
+  "memory": "'-faxine' = SNRI (adds norepinephrine). '-triptyline' = old TCA, often low dose for pain or sleep."
+ },
+ {
+  "id": "benzo",
+  "phase": 4,
+  "phaseName": "Mental Health",
+  "name": "Anxiety & sleep (benzos & more)",
+  "color": "#4f46e5",
+  "emoji": "😴",
+  "suffix": "-azepam / -azolam",
+  "intro": "Benzodiazepines ('benzos') boost GABA, the brain's natural brake pedal.",
+  "mechanism": "Stronger GABA → calmer brain → less anxiety, sleep, fewer seizures/spasms.",
+  "helps": "Anxiety, panic, insomnia, seizures, alcohol withdrawal.",
+  "tips": [
+   "Controlled/targeted substances: early refills need pharmacist review.",
+   "Drowsy: no alcohol, no driving until you know how it affects you.",
+   "Dependence risk: don't stop suddenly.",
+   "Buspirone is NOT a benzo; zolpidem is a 'Z-drug'."
+  ],
+  "memory": "'-azepam / -azolam' = 'a-ZZZ-epam': drowsy and calm. Controlled substance."
+ },
+ {
+  "id": "psych",
+  "phase": 4,
+  "phaseName": "Mental Health",
+  "name": "Antipsychotics & mood stabilizers",
+  "color": "#6d28d9",
+  "emoji": "🧠",
+  "suffix": "-apine / -idone / -piprazole",
+  "intro": "Antipsychotics calm overactive dopamine signals. 'Typical' = older; 'atypical' = newer, also act on serotonin.",
+  "mechanism": "Block dopamine D2 (± serotonin 5-HT2A) to reduce hallucinations and mood swings. Lithium steadies mood.",
+  "helps": "Schizophrenia, bipolar disorder, add-on for depression.",
+  "tips": [
+   "Weight gain, sugar and cholesterol changes with atypicals.",
+   "Lithium: blood levels, stay hydrated, NSAID interactions."
+  ],
+  "memory": "'-apine / -idone / -piprazole' = antipsychotics. Watch weight and blood sugar."
+ },
+ {
+  "id": "adhd",
+  "phase": 4,
+  "phaseName": "Mental Health",
+  "name": "ADHD medications",
+  "color": "#0891b2",
+  "emoji": "🎯",
+  "suffix": "-amphetamine, -phenidate",
+  "intro": "ADHD = Attention-Deficit/Hyperactivity Disorder. Stimulants boost dopamine/norepinephrine, the focus messengers.",
+  "mechanism": "Stimulants release or prevent reuptake of dopamine/norepinephrine; non-stimulants (atomoxetine, guanfacine) work more gently.",
+  "helps": "Focus, impulse control, hyperactivity.",
+  "tips": [
+   "Stimulants are controlled substances (strict refill rules).",
+   "Take in the morning (insomnia).",
+   "Swallow XR capsules whole (some can be opened & sprinkled - check)."
+  ],
+  "memory": "Stimulants = 'Morning only'. They are controlled, so strict refill rules apply."
+ },
+ {
+  "id": "epilepsy",
+  "phase": 5,
+  "phaseName": "Brain & Nerves",
+  "name": "Antiepileptics & nerve pain",
+  "color": "#0d9488",
+  "emoji": "🌩️",
+  "suffix": "-zepine, -trigine, gaba-/-gabalin",
+  "intro": "Antiepileptics (anticonvulsants) calm overexcited brain cells that fire seizures.",
+  "mechanism": "Block sodium/calcium channels or boost GABA so nerves can't fire wildly.",
+  "helps": "Seizures, nerve pain (gabapentin, pregabalin), bipolar (lamotrigine, divalproex), migraine prevention (topiramate, divalproex).",
+  "tips": [
+   "Never stop suddenly (seizure risk).",
+   "Drowsiness, dizziness.",
+   "Lamotrigine rash → urgent pharmacist/doctor.",
+   "Many have big drug interactions (carbamazepine, phenytoin)."
+  ],
+  "memory": "Anti-seizure = never stop suddenly. A rash on lamotrigine is urgent."
+ },
+ {
+  "id": "neuro",
+  "phase": 5,
+  "phaseName": "Brain & Nerves",
+  "name": "Dementia, Parkinson's & migraine",
+  "color": "#14b8a6",
+  "emoji": "🧩",
+  "suffix": "-triptan (migraine)",
+  "intro": "Dementia drugs support memory chemicals; Parkinson's drugs replace dopamine; triptans stop migraines.",
+  "mechanism": "Donepezil keeps acetylcholine around; memantine blocks excess glutamate; ropinirole mimics dopamine; sumatriptan narrows swollen head vessels.",
+  "helps": "Alzheimer's, Parkinson's, restless legs, migraine attacks.",
+  "tips": [
+   "Triptans are for attacks only; limit days/month.",
+   "Ropinirole: sudden sleepiness.",
+   "Donepezil: often at bedtime."
+  ],
+  "memory": "'-triptan' = trip the migraine off. Use only for attacks."
+ },
+ {
+  "id": "nsaid",
+  "phase": 6,
+  "phaseName": "Pain & Muscles",
+  "name": "NSAIDs & pain relievers",
+  "color": "#ea580c",
+  "emoji": "🔥",
+  "suffix": "-profen, -coxib, -icam",
+  "intro": "NSAID = Non-Steroidal Anti-Inflammatory Drug. COX enzymes make prostaglandins that cause pain, fever and swelling.",
+  "mechanism": "Block COX → fewer prostaglandins → less pain, fever, swelling. Acetaminophen eases pain/fever without anti-inflammation.",
+  "helps": "Pain, fever, arthritis, inflammation.",
+  "tips": [
+   "NSAIDs: take with food; stomach bleed and kidney risk.",
+   "Ask pharmacist if on blood thinners, BP meds or kidney issues.",
+   "Acetaminophen: max dose limits; check combo products."
+  ],
+  "memory": "NSAID = 'Not Safe for stomach And kIDneys'. Take with food."
+ },
+ {
+  "id": "opioid",
+  "phase": 6,
+  "phaseName": "Pain & Muscles",
+  "name": "Opioids",
+  "color": "#c2410c",
+  "emoji": "💊",
+  "suffix": "-codone, -orphine",
+  "intro": "Opioids activate the body's mu-opioid 'pain off' receptors in brain and spine.",
+  "mechanism": "Block pain signals and change how the brain feels pain; also slow breathing and gut.",
+  "helps": "Moderate-severe pain; buprenorphine treats opioid use disorder.",
+  "tips": [
+   "Narcotic/controlled: strict documentation; never give early.",
+   "Constipation, drowsiness.",
+   "Offer a free naloxone kit (per pharmacy policy).",
+   "No alcohol."
+  ],
+  "memory": "Opioids: Constipation, drowsiness, slow breathing. Offer naloxone."
+ },
+ {
+  "id": "muscle",
+  "phase": 6,
+  "phaseName": "Pain & Muscles",
+  "name": "Muscle relaxants",
+  "color": "#f97316",
+  "emoji": "💪",
+  "suffix": "",
+  "intro": "Muscle relaxants ease painful spasms. They work through the brain and spinal cord, so drowsiness is the main side effect.",
+  "mechanism": "Dampen nerve signals telling muscles to tighten.",
+  "helps": "Back spasms, spasticity (MS, spinal injury).",
+  "tips": [
+   "Drowsy: no alcohol or driving.",
+   "Baclofen & tizanidine: don't stop suddenly."
+  ],
+  "memory": "Relaxants act in the brain and spine, not the muscle. Expect drowsiness."
+ },
+ {
+  "id": "pen",
+  "phase": 7,
+  "phaseName": "Infections",
+  "name": "Penicillins & cephalosporins",
+  "color": "#65a30d",
+  "emoji": "🦠",
+  "suffix": "-cillin, ceph-/cef-",
+  "intro": "Beta-lactam antibiotics. They break the bacterial cell wall so bacteria burst.",
+  "mechanism": "Block the enzymes bacteria use to build walls.",
+  "helps": "Ear, throat, chest, skin and dental infections.",
+  "tips": [
+   "ALWAYS ask about penicillin allergy.",
+   "Finish the course as prescribed.",
+   "Diarrhea possible; suspensions often need fridge."
+  ],
+  "memory": "'-cillin' and 'cef-': ALWAYS ask about a penicillin allergy first."
+ },
+ {
+  "id": "abx",
+  "phase": 7,
+  "phaseName": "Infections",
+  "name": "Other antibiotics",
+  "color": "#4d7c0f",
+  "emoji": "🧫",
+  "suffix": "-floxacin (quinolones), -mycin, -cycline",
+  "intro": "Different families: quinolones (DNA), macrolides/tetracyclines/lincosamides (protein making), sulfa (folate).",
+  "mechanism": "Each blocks a different step bacteria need to grow.",
+  "helps": "UTIs, chest infections, skin infections, acne, STIs.",
+  "tips": [
+   "Quinolones & doxycycline: separate from calcium, iron, antacids.",
+   "Doxycycline: sun sensitivity; take upright with water.",
+   "Sulfa allergy check for Septra generics."
+  ],
+  "memory": "'-floxacin' and '-cycline' hate calcium and iron: separate them."
+ },
+ {
+  "id": "antiinf",
+  "phase": 7,
+  "phaseName": "Infections",
+  "name": "Antivirals & antifungals",
+  "color": "#84cc16",
+  "emoji": "🛡️",
+  "suffix": "-vir (antivirals), -azole (antifungals)",
+  "intro": "Antivirals stop viruses copying; antifungals damage fungal cell membranes.",
+  "mechanism": "-ciclovir: block herpes DNA copying; oseltamivir: traps flu virus; fluconazole: breaks fungal membranes.",
+  "helps": "Cold sores, shingles, flu, yeast infections.",
+  "tips": [
+   "Start antivirals early (within 48-72 h).",
+   "Fluconazole has many drug interactions → pharmacist check."
+  ],
+  "memory": "'-vir' = virus. '-azole' = fungus. Start antivirals early."
+ },
+ {
+  "id": "resp",
+  "phase": 8,
+  "phaseName": "Lungs, Allergy & Cold",
+  "name": "Asthma & COPD inhalers",
+  "color": "#06b6d4",
+  "emoji": "🌬️",
+  "suffix": "-terol (beta-2 agonists), -tropium (anticholinergics), -sonide/-casone (steroids)",
+  "intro": "COPD = Chronic Obstructive Pulmonary Disease. Inhalers either open airways (bronchodilators) or calm inflammation (steroids).",
+  "mechanism": "Beta-2 agonists relax airway muscle; anticholinergics stop airway squeezing; inhaled steroids reduce swelling.",
+  "helps": "Asthma, COPD.",
+  "tips": [
+   "Blue puffer (salbutamol) = rescue.",
+   "Rinse mouth after steroid inhalers (thrush).",
+   "Spacer for MDIs; check technique with pharmacist."
+  ],
+  "memory": "Blue = rescue (salbutamol). Steroid inhaler = rinse and spit."
+ },
+ {
+  "id": "allergy",
+  "phase": 8,
+  "phaseName": "Lungs, Allergy & Cold",
+  "name": "Allergy, nausea & cough",
+  "color": "#0284c7",
+  "emoji": "🤧",
+  "suffix": "-tadine / -izine (antihistamines)",
+  "intro": "Histamine causes sneezing, itch and hives. H1 antihistamines block it. 1st-gen = drowsy, 2nd-gen = less drowsy.",
+  "mechanism": "Block H1 receptors; nasal steroids calm nose inflammation; expectorants thin mucus.",
+  "helps": "Hay fever, hives, itch, motion sickness, nausea, cough.",
+  "tips": [
+   "1st-gen (Benadryl, Atarax): drowsy, avoid in elderly.",
+   "OTC questions about symptoms → pharmacist.",
+   "Nasal steroids need daily use for best effect."
+  ],
+  "memory": "Older antihistamines (Benadryl) = drowsy. Newer ones (Reactine, Aerius) = less drowsy."
+ },
+ {
+  "id": "gi",
+  "phase": 9,
+  "phaseName": "Stomach & Gut",
+  "name": "Stomach & gut",
+  "color": "#a16207",
+  "emoji": "🫃",
+  "suffix": "-prazole (PPIs), -tidine (H2 blockers), -setron",
+  "intro": "PPI = Proton Pump Inhibitor. Proton pumps are the stomach's acid makers. GERD = Gastro-Esophageal Reflux Disease (heartburn).",
+  "mechanism": "PPIs switch off acid pumps; H2 blockers block histamine's acid signal; ondansetron blocks vomiting signal; docusate softens stool.",
+  "helps": "Heartburn, ulcers, nausea, constipation.",
+  "tips": [
+   "PPIs: 30-60 min before breakfast.",
+   "Don't crush delayed-release PPIs (some FasTabs dissolve)."
+  ],
+  "memory": "'-prazole' = 'pump-off' → take 30–60 min before breakfast."
+ },
+ {
+  "id": "uro",
+  "phase": 9,
+  "phaseName": "Stomach & Gut",
+  "name": "Prostate & bladder",
+  "color": "#78716c",
+  "emoji": "🚻",
+  "suffix": "-osin (alpha-blockers), -steride (5-ARIs)",
+  "intro": "BPH = Benign Prostatic Hyperplasia (enlarged prostate, not cancer). 5-ARI = 5-alpha-reductase inhibitor.",
+  "mechanism": "Alpha-blockers relax prostate muscle (fast); 5-ARIs shrink the prostate (slow, months); oxybutynin calms bladder.",
+  "helps": "Weak urine stream, frequent urination, overactive bladder, UTI pain.",
+  "tips": [
+   "Alpha-blockers: dizziness when standing.",
+   "Pregnant women shouldn't handle finasteride/dutasteride.",
+   "Phenazopyridine colours urine orange."
+  ],
+  "memory": "'-osin' = 'open the stream' (fast). '-steride' = shrink the prostate (slow)."
+ },
+ {
+  "id": "thyroid",
+  "phase": 10,
+  "phaseName": "Hormones & Bones",
+  "name": "Thyroid",
+  "color": "#c026d3",
+  "emoji": "🦋",
+  "suffix": "",
+  "intro": "The thyroid gland sets your body's speed (metabolism). Hypo = too low, hyper = too high.",
+  "mechanism": "Levothyroxine replaces T4 hormone; methimazole stops the thyroid over-producing.",
+  "helps": "Hypothyroidism (tired, cold, weight gain), hyperthyroidism.",
+  "tips": [
+   "Levothyroxine: empty stomach, same time every day.",
+   "Separate from calcium/iron by 4 h.",
+   "Brands are not always interchangeable - pharmacist decides."
+  ],
+  "memory": "Levothyroxine = 'Lonely Levo': empty stomach, alone, same time every morning."
+ },
+ {
+  "id": "steroid",
+  "phase": 10,
+  "phaseName": "Hormones & Bones",
+  "name": "Corticosteroids",
+  "color": "#a855f7",
+  "emoji": "🧯",
+  "suffix": "-sone / -olone",
+  "intro": "Corticosteroids copy cortisol, the body's natural anti-inflammatory stress hormone (not muscle-building steroids).",
+  "mechanism": "Switch off inflammation and calm the immune system.",
+  "helps": "Asthma flares, allergies, arthritis, autoimmune disease.",
+  "tips": [
+   "Morning with food.",
+   "Don't stop long courses suddenly - taper.",
+   "Raises blood sugar, mood/sleep changes."
+  ],
+  "memory": "'-sone / -olone' = cortisol copies. Morning dose with food, taper long courses."
+ },
+ {
+  "id": "hormone",
+  "phase": 10,
+  "phaseName": "Hormones & Bones",
+  "name": "Sex hormones & birth control",
+  "color": "#ec4899",
+  "emoji": "🌸",
+  "suffix": "-estradiol, -gest-",
+  "intro": "Combined pills = estrogen + progestin. They stop the egg being released (ovulation).",
+  "mechanism": "Hormones signal the brain to pause ovulation; replacement hormones top up low levels.",
+  "helps": "Birth control, menopause symptoms, low testosterone.",
+  "tips": [
+   "Missed pill rules → pharmacist.",
+   "Some antibiotics/antiepileptics can reduce effect - pharmacist check.",
+   "Smoking + estrogen raises clot risk."
+  ],
+  "memory": "Missed pill? Don't guess: ask the pharmacist."
+ },
+ {
+  "id": "bone",
+  "phase": 10,
+  "phaseName": "Hormones & Bones",
+  "name": "Bones & gout",
+  "color": "#64748b",
+  "emoji": "🦴",
+  "suffix": "-dronate (bisphosphonates)",
+  "intro": "Osteoporosis = thin, fragile bones. Gout = uric acid crystals in joints.",
+  "mechanism": "Bisphosphonates slow bone-eating cells; raloxifene acts like estrogen on bone; allopurinol makes less uric acid.",
+  "helps": "Prevent fractures; prevent gout attacks.",
+  "tips": [
+   "Bisphosphonate: empty stomach, full glass of water, upright 30 min.",
+   "Allopurinol: drink lots of water; rash → report."
+  ],
+  "memory": "Bisphosphonate: 'Water, Wait, Upright' for 30 min."
+ },
+ {
+  "id": "vit",
+  "phase": 11,
+  "phaseName": "Vitamins & Other",
+  "name": "Vitamins & minerals",
+  "color": "#eab308",
+  "emoji": "🍊",
+  "suffix": "",
+  "intro": "Vitamins and minerals replace what the body is low on. Some (calcium, iron) can block other medicines from being absorbed.",
+  "mechanism": "Provide the building blocks: calcium/D for bones, iron/B12/folate for blood, potassium for nerves and heart.",
+  "helps": "Deficiencies, pregnancy, osteoporosis support.",
+  "tips": [
+   "Calcium & iron block absorption of thyroid meds and some antibiotics.",
+   "Iron: dark stools are normal."
+  ],
+  "memory": "Calcium and iron are 'blockers': space them from thyroid pills and some antibiotics."
+ },
+ {
+  "id": "other",
+  "phase": 11,
+  "phaseName": "Vitamins & Other",
+  "name": "Other specialty drugs",
+  "color": "#475569",
+  "emoji": "🔎",
+  "suffix": "-prost (glaucoma drops)",
+  "intro": "Useful drugs that don't fit the big families, like glaucoma eye drops and hydroxychloroquine (immune system).",
+  "mechanism": "Latanoprost drains eye fluid; hydroxychloroquine calms immune system; phentermine curbs appetite.",
+  "helps": "Glaucoma, lupus/RA, obesity.",
+  "tips": [
+   "Eye drops: wait 5 min between different drops.",
+   "Hydroxychloroquine: yearly eye checks."
+  ],
+  "memory": "'-prost' eye drops = drain the eye. One drop, wait 5 min before the next."
+ }
+]

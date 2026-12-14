@@ -1,0 +1,13 @@
+const {webkit,devices}=require('playwright');(async()=>{const base=process.argv[2]||'http://localhost:8787/',tag=process.argv[3]||'x';const b=await webkit.launch();
+const R=['','drug/accupril','ref/'+'','lesson/ace','search','quiz','quiz/run?modes=g2b,match&n=5','quiz/run?modes=d2use&n=5','review','practice','sig','dictation','scenarios','scenario/phone-refill','scenario/dropoff','phrases','me','lesson/kroll'].filter(r=>r!=='ref/');
+let total=0;const out={};for(const w of [360,390,430]){const c=await b.newContext({viewport:{width:w,height:800},deviceScaleFactor:2,userAgent:devices['iPhone 13'].userAgent,hasTouch:true,isMobile:true});const p=await c.newPage();
+for(const r of R){await p.goto(base+'#/'+r);await p.waitForTimeout(600);
+const bad=await p.evaluate(()=>{const res=[];const boxes=[...document.querySelectorAll('main *')].filter(el=>{if(el.closest('button,a.btn,.chip,input,textarea,select,label.btn-g,svg'))return false;const s=getComputedStyle(el);if(parseFloat(s.borderTopLeftRadius)<6)return false;const bg=s.backgroundColor!=='rgba(0, 0, 0, 0)'&&s.backgroundColor!=='transparent'||s.backgroundImage!=='none';const bd=parseFloat(s.borderLeftWidth)>0;return (bg||bd)&&el.getBoundingClientRect().width>80&&!['IMG','BUTTON','INPUT','TEXTAREA'].includes(el.tagName)});
+for(const bx of boxes){const B=bx.getBoundingClientRect();const tw=document.createTreeWalker(bx,NodeFilter.SHOW_TEXT);let n;while(n=tw.nextNode()){if(!n.textContent.trim())continue;const pe=n.parentElement;if(pe.closest('button,.chip,input,textarea,select,.btn,.btn-g,.btn-p')&&pe.closest('button,.chip,.btn,.btn-g,.btn-p')!==bx)continue;
+// nearest box ancestor must be bx
+let a=pe,near=null;while(a&&a!==bx.parentElement){if(boxes.includes(a)){near=a;break}a=a.parentElement}if(near!==bx)continue;
+const rg=document.createRange();rg.selectNodeContents(n);const cl=getComputedStyle(pe).textOverflow==='ellipsis'?pe.getBoundingClientRect():null;for(let t of rg.getClientRects()){if(t.width<1)continue;if(cl)t={left:Math.max(t.left,cl.left),right:Math.min(t.right,cl.right),top:t.top,bottom:t.bottom};const d=Math.min(t.left-B.left,B.right-t.right,t.top-B.top,B.bottom-t.bottom);if(d<11.5){res.push(`${Math.round(d)}px "${n.textContent.trim().slice(0,30)}" in ${bx.tagName}.${(bx.className+'').slice(0,40)}`);break}}}}
+return [...new Set(res)].slice(0,8)});
+if(bad.length){out[w+' '+r]=bad;total+=bad.length}
+if(w===390&&['practice','phrases','sig','scenarios','scenario/phone-refill','lesson/kroll'].includes(r))await p.screenshot({path:`/workspace/shots/pad_${tag}_${r.replace(/\W/g,'_')}.png`,fullPage:true});}await c.close()}
+console.log(JSON.stringify(out,null,1));console.log('TOTAL',total);await b.close()})();

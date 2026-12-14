@@ -1,0 +1,787 @@
+{
+ "lotensin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Veterinary_benazepril.jpg",
+  "license": "CC0",
+  "title": "File:Veterinary benazepril.jpg"
+ },
+ "vasotec": {
+  "src": "https://commons.wikimedia.org/wiki/File:Enalapril_reductive_amination.png",
+  "license": "Public domain",
+  "title": "File:Enalapril reductive amination.png"
+ },
+ "zestril": {
+  "src": "https://commons.wikimedia.org/wiki/File:003782076lg_Lisinopril_Lisinopril_40_MG_Oral_Tablet.jpg",
+  "license": "Public domain",
+  "title": "File:003782076lg Lisinopril Lisinopril 40 MG Oral Tablet.jpg"
+ },
+ "benicar": {
+  "src": "https://commons.wikimedia.org/wiki/File:Olmesartan_medoxomil_hydrolysis_to_olmesartan.png",
+  "license": "Public domain",
+  "title": "File:Olmesartan medoxomil hydrolysis to olmesartan.png"
+ },
+ "cozaar": {
+  "src": "https://commons.wikimedia.org/wiki/File:LIFEBACK_LOSARTAN_25.jpg",
+  "license": "CC0",
+  "title": "File:LIFEBACK LOSARTAN 25.jpg"
+ },
+ "diovan": {
+  "src": "https://commons.wikimedia.org/wiki/File:Valsartan_surface.png",
+  "license": "Public domain",
+  "title": "File:Valsartan surface.png"
+ },
+ "diovan_hct": {
+  "src": "https://commons.wikimedia.org/wiki/File:Valsartan_surface.png",
+  "license": "Public domain",
+  "title": "File:Valsartan surface.png"
+ },
+ "hyzaar": {
+  "src": "https://commons.wikimedia.org/wiki/File:LIFEBACK_LOSARTAN_25.jpg",
+  "license": "CC0",
+  "title": "File:LIFEBACK LOSARTAN 25.jpg"
+ },
+ "zestoretic": {
+  "src": "https://commons.wikimedia.org/wiki/File:003782076lg_Lisinopril_Lisinopril_40_MG_Oral_Tablet.jpg",
+  "license": "Public domain",
+  "title": "File:003782076lg Lisinopril Lisinopril 40 MG Oral Tablet.jpg"
+ },
+ "lotrel": {
+  "src": "https://commons.wikimedia.org/wiki/File:Amlodipine_side_effect.png",
+  "license": "CC BY 3.0",
+  "title": "File:Amlodipine side effect.png"
+ },
+ "bystolic": {
+  "src": "https://commons.wikimedia.org/wiki/File:Nebivolol.png",
+  "license": "CC0",
+  "title": "File:Nebivolol.png"
+ },
+ "coreg": {
+  "src": "https://commons.wikimedia.org/wiki/File:Carvedilol_mechanism.png",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Carvedilol mechanism.png"
+ },
+ "inderal": {
+  "src": "https://commons.wikimedia.org/wiki/File:Propranolol_tablets_(UK).jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Propranolol tablets (UK).jpg"
+ },
+ "lopressor": {
+  "src": "https://commons.wikimedia.org/wiki/File:Metoprolol-Storage-Advise-20221004_133009.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Metoprolol-Storage-Advise-20221004 133009.jpg"
+ },
+ "tenormin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Atenolol_tablets_(UK).jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Atenolol tablets (UK).jpg"
+ },
+ "trandate": {
+  "src": "https://commons.wikimedia.org/wiki/File:Labetalol.png",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Labetalol.png"
+ },
+ "calan": {
+  "src": "https://commons.wikimedia.org/wiki/File:Verapamil_mechanism.png",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Verapamil mechanism.png"
+ },
+ "cardizem": {
+  "src": "https://commons.wikimedia.org/wiki/File:Diltiazem_1_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Diltiazem 1 (cropped).jpg"
+ },
+ "norvasc": {
+  "src": "https://commons.wikimedia.org/wiki/File:Amlodipine_side_effect.png",
+  "license": "CC BY 3.0",
+  "title": "File:Amlodipine side effect.png"
+ },
+ "procardia": {
+  "src": "https://commons.wikimedia.org/wiki/File:Nifedipine_substance_photo.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Nifedipine substance photo.jpg"
+ },
+ "lasix": {
+  "src": "https://commons.wikimedia.org/wiki/File:Furosemide_for_veterinary_use.jpg",
+  "license": "CC0",
+  "title": "File:Furosemide for veterinary use.jpg"
+ },
+ "maxzide": {
+  "src": "https://commons.wikimedia.org/wiki/File:Triamterene_substance_photo.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Triamterene substance photo.jpg"
+ },
+ "catapres_tts": {
+  "src": "https://commons.wikimedia.org/wiki/File:Clonidine_pills_and_patch.jpg",
+  "license": "Public domain",
+  "title": "File:Clonidine pills and patch.jpg"
+ },
+ "tenex": {
+  "src": "https://commons.wikimedia.org/wiki/File:Guanfacine_tablets.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Guanfacine tablets.jpg"
+ },
+ "imdur": {
+  "src": "https://commons.wikimedia.org/wiki/File:Isosorbide_syrup.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Isosorbide syrup.jpg"
+ },
+ "nitrostat": {
+  "src": "https://commons.wikimedia.org/wiki/File:Nitroglycerin_(1).JPG",
+  "license": "CC BY 3.0",
+  "title": "File:Nitroglycerin (1).JPG"
+ },
+ "lanoxin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Bottle_of_digoxin_tablets,_%27Tabloid%27_brand,_London,_England,_Wellcome_L0058212.jpg",
+  "license": "CC BY 4.0",
+  "title": "File:Bottle of digoxin tablets, 'Tabloid' brand, London, England, Wellcome L0058212.jpg"
+ },
+ "crestor": {
+  "src": "https://commons.wikimedia.org/wiki/File:Crestor_Tablets_(rosuvastatin).jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Crestor Tablets (rosuvastatin).jpg"
+ },
+ "lipitor": {
+  "src": "https://commons.wikimedia.org/wiki/File:Atorvastatin_varieties.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Atorvastatin varieties.jpg"
+ },
+ "mevacor": {
+  "src": "https://commons.wikimedia.org/wiki/File:Lovastatin_mechanism.png",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Lovastatin mechanism.png"
+ },
+ "pravachol": {
+  "src": "https://commons.wikimedia.org/wiki/File:Pravastatin_10mg_pack_of_28_tablets.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Pravastatin 10mg pack of 28 tablets.jpg"
+ },
+ "zocor": {
+  "src": "https://commons.wikimedia.org/wiki/File:Simvastatin_mechanism.png",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Simvastatin mechanism.png"
+ },
+ "zetia": {
+  "src": "https://commons.wikimedia.org/wiki/File:Ezetimibe_rxn.png",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Ezetimibe rxn.png"
+ },
+ "coumadin": {
+  "src": "https://commons.wikimedia.org/wiki/File:RECALLED_%E2%80%93_Warfarin_2_mg_Tablets_(9070553592).jpg",
+  "license": "Public domain",
+  "title": "File:RECALLED \u2013 Warfarin 2 mg Tablets (9070553592).jpg"
+ },
+ "eliquis": {
+  "src": "https://commons.wikimedia.org/wiki/File:Apixaban_binding.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Apixaban binding.jpg"
+ },
+ "xarelto": {
+  "src": "https://commons.wikimedia.org/wiki/File:Rivaroxaban_(Xarelto%C2%AE)_tablets.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Rivaroxaban (Xarelto\u00ae) tablets.jpg"
+ },
+ "plavix": {
+  "src": "https://commons.wikimedia.org/wiki/File:Clopidogrel_1.jpg",
+  "license": "CC0",
+  "title": "File:Clopidogrel 1.jpg"
+ },
+ "glucophage": {
+  "src": "https://commons.wikimedia.org/wiki/File:Metformin_500mg_Tablets.jpg",
+  "license": "Public domain",
+  "title": "File:Metformin 500mg Tablets.jpg"
+ },
+ "januvia": {
+  "src": "https://commons.wikimedia.org/wiki/File:Xelevia_Sitagliptin_phosphate1.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Xelevia Sitagliptin phosphate1.jpg"
+ },
+ "janumet": {
+  "src": "https://commons.wikimedia.org/wiki/File:Xelevia_Sitagliptin_phosphate1.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Xelevia Sitagliptin phosphate1.jpg"
+ },
+ "jardiance": {
+  "src": "https://commons.wikimedia.org/wiki/File:Empagliflozin_Synthese.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Empagliflozin Synthese.jpg"
+ },
+ "ozempic": {
+  "src": "https://commons.wikimedia.org/wiki/File:Semaglutide-es.webp",
+  "license": "CC BY 4.0",
+  "title": "File:Semaglutide-es.webp"
+ },
+ "victoza": {
+  "src": "https://commons.wikimedia.org/wiki/File:Saxenda_Injection_(Liraglutide)_set_in_24mg_on_hand.jpg",
+  "license": "CC BY 3.0",
+  "title": "File:Saxenda Injection (Liraglutide) set in 24mg on hand.jpg"
+ },
+ "humalog": {
+  "src": "https://commons.wikimedia.org/wiki/File:Insulin_lispro_dodecamer_6NWV.png",
+  "license": "Public domain",
+  "title": "File:Insulin lispro dodecamer 6NWV.png"
+ },
+ "novolog": {
+  "src": "https://commons.wikimedia.org/wiki/File:Inzulin-aspart%C3%A1t.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Inzulin-aspart\u00e1t.jpg"
+ },
+ "humulin_n": {
+  "src": "https://commons.wikimedia.org/wiki/File:Normal_pressure_hydrocephalus_versus_atrophy,_NPH.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Normal pressure hydrocephalus versus atrophy, NPH.jpg"
+ },
+ "levemir": {
+  "src": "https://commons.wikimedia.org/wiki/File:Insulin_detemir.tif",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Insulin detemir.tif"
+ },
+ "tresiba": {
+  "src": "https://commons.wikimedia.org/wiki/File:Insulin_degludec_hexamer_4AKJ.png",
+  "license": "Public domain",
+  "title": "File:Insulin degludec hexamer 4AKJ.png"
+ },
+ "celexa": {
+  "src": "https://commons.wikimedia.org/wiki/File:Citalopram_film-coated_tablets.jpg",
+  "license": "CC BY 3.0",
+  "title": "File:Citalopram film-coated tablets.jpg"
+ },
+ "lexapro": {
+  "src": "https://commons.wikimedia.org/wiki/File:Escitalopram_20mg_Filmtabletten.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Escitalopram 20mg Filmtabletten.jpg"
+ },
+ "paxil": {
+  "src": "https://commons.wikimedia.org/wiki/File:Paroxetine_pill.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Paroxetine pill.jpg"
+ },
+ "prozac": {
+  "src": "https://commons.wikimedia.org/wiki/File:Fluoxetine_Lannacher_20_capsules_of_20_mg.jpg",
+  "license": "CC BY 4.0",
+  "title": "File:Fluoxetine Lannacher 20 capsules of 20 mg.jpg"
+ },
+ "zoloft": {
+  "src": "https://commons.wikimedia.org/wiki/File:Sertraline-50mg-multilab.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Sertraline-50mg-multilab.jpg"
+ },
+ "cymbalta": {
+  "src": "https://commons.wikimedia.org/wiki/File:Duloxetine(Cymbalta)20mgCap.jpg",
+  "license": "Public domain",
+  "title": "File:Duloxetine(Cymbalta)20mgCap.jpg"
+ },
+ "effexor": {
+  "src": "https://commons.wikimedia.org/wiki/File:RECALLED_%E2%80%93_Venlafaxine_HCl_150_mg_extended-release_capsules_(13126806933).jpg",
+  "license": "Public domain",
+  "title": "File:RECALLED \u2013 Venlafaxine HCl 150 mg extended-release capsules (13126806933).jpg"
+ },
+ "pristiq": {
+  "src": "https://commons.wikimedia.org/wiki/File:Warning_on_desvenlafaxine_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Warning on desvenlafaxine (cropped).jpg"
+ },
+ "remeron": {
+  "src": "https://commons.wikimedia.org/wiki/File:Polish_Mirzaten_(mirtazapine)_tablets,_30_mg.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Polish Mirzaten (mirtazapine) tablets, 30 mg.jpg"
+ },
+ "wellbutrin_xl": {
+  "src": "https://commons.wikimedia.org/wiki/File:Bupropion-zyban.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Bupropion-zyban.jpg"
+ },
+ "elavil": {
+  "src": "https://commons.wikimedia.org/wiki/File:Amitriptyline_Nycomed.JPG",
+  "license": "Public domain",
+  "title": "File:Amitriptyline Nycomed.JPG"
+ },
+ "pamelor": {
+  "src": "https://commons.wikimedia.org/wiki/File:Nortriptyline_HCL_capsules_-_50mg_and_25mg.JPG",
+  "license": "CC0",
+  "title": "File:Nortriptyline HCL capsules - 50mg and 25mg.JPG"
+ },
+ "klonopin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Clonazepam_in_blister_pack.jpg",
+  "license": "CC0",
+  "title": "File:Clonazepam in blister pack.jpg"
+ },
+ "restoril": {
+  "src": "https://commons.wikimedia.org/wiki/File:Temazepam_10mg_tablets-1.jpg",
+  "license": "CC BY 2.0",
+  "title": "File:Temazepam 10mg tablets-1.jpg"
+ },
+ "valium": {
+  "src": "https://commons.wikimedia.org/wiki/File:Diazepam_tablets.jpeg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Diazepam tablets.jpeg"
+ },
+ "xanax": {
+  "src": "https://commons.wikimedia.org/wiki/File:Alprazolam_Tablets_China.jpg",
+  "license": "CC0",
+  "title": "File:Alprazolam Tablets China.jpg"
+ },
+ "buspar": {
+  "src": "https://commons.wikimedia.org/wiki/File:Buspirone_metabolism.png",
+  "license": "Public domain",
+  "title": "File:Buspirone metabolism.png"
+ },
+ "haldol": {
+  "src": "https://commons.wikimedia.org/wiki/File:Haloperidol_10_MG_Oral_Tablet.jpg",
+  "license": "Public domain",
+  "title": "File:Haloperidol 10 MG Oral Tablet.jpg"
+ },
+ "risperdal": {
+  "src": "https://commons.wikimedia.org/wiki/File:Risperdal_risperidone_tablets.jpg",
+  "license": "CC0",
+  "title": "File:Risperdal risperidone tablets.jpg"
+ },
+ "seroquel": {
+  "src": "https://commons.wikimedia.org/wiki/File:Quetiapine_Fumarate_50mg_tablets.JPG",
+  "license": "CC0",
+  "title": "File:Quetiapine Fumarate 50mg tablets.JPG"
+ },
+ "lithobid": {
+  "src": "https://commons.wikimedia.org/wiki/File:Lithium_orotate_5_mg_tablets.jpg",
+  "license": "CC0",
+  "title": "File:Lithium orotate 5 mg tablets.jpg"
+ },
+ "concerta": {
+  "src": "https://commons.wikimedia.org/wiki/File:Add_Wize_Methylphenidate_Warning.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Add Wize Methylphenidate Warning.jpg"
+ },
+ "vyvanse": {
+  "src": "https://commons.wikimedia.org/wiki/File:Lisdexamfetamine_caps.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Lisdexamfetamine caps.jpg"
+ },
+ "strattera": {
+  "src": "https://commons.wikimedia.org/wiki/File:Atomoxetine_levels_with_atomoxetine_solution_and_capsules_at_a_total_dose_of_50_mg_orally.png",
+  "license": "Public domain",
+  "title": "File:Atomoxetine levels with atomoxetine solution and capsules at a total dose of 50 mg orally.png"
+ },
+ "dilantin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Phenytoin_syntheses.png",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Phenytoin syntheses.png"
+ },
+ "keppra": {
+  "src": "https://commons.wikimedia.org/wiki/File:Levetiracetam.png",
+  "license": "Public domain",
+  "title": "File:Levetiracetam.png"
+ },
+ "lamictal": {
+  "src": "https://commons.wikimedia.org/wiki/File:Lamotrigine_tablets_in_China.jpg",
+  "license": "CC0",
+  "title": "File:Lamotrigine tablets in China.jpg"
+ },
+ "tegretol": {
+  "src": "https://commons.wikimedia.org/wiki/File:Polish_Neurotop_Retard_(carbamazepine)_tablets,_600_mg.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Polish Neurotop Retard (carbamazepine) tablets, 600 mg.jpg"
+ },
+ "topamax": {
+  "src": "https://commons.wikimedia.org/wiki/File:Topiramate.webp",
+  "license": "CC BY 4.0",
+  "title": "File:Topiramate.webp"
+ },
+ "trileptal": {
+  "src": "https://commons.wikimedia.org/wiki/File:Oxcarbazepine_mechanism.png",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Oxcarbazepine mechanism.png"
+ },
+ "neurontin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Gabapentin_capsule.jpg",
+  "license": "CC BY 2.0",
+  "title": "File:Gabapentin capsule.jpg"
+ },
+ "lyrica": {
+  "src": "https://commons.wikimedia.org/wiki/File:Pregabalin_tablets_with_100_mg_active_ingredient_in_a_pack_of_100.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Pregabalin tablets with 100 mg active ingredient in a pack of 100.jpg"
+ },
+ "namenda": {
+  "src": "https://commons.wikimedia.org/wiki/File:Memantine_pathway.jpg",
+  "license": "CC BY 4.0",
+  "title": "File:Memantine pathway.jpg"
+ },
+ "requip": {
+  "src": "https://commons.wikimedia.org/wiki/File:Ropinirole_Metabolites.png",
+  "license": "CC0",
+  "title": "File:Ropinirole Metabolites.png"
+ },
+ "cogentin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Benztropine_phenyltropane.png",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Benztropine phenyltropane.png"
+ },
+ "imitrex": {
+  "src": "https://commons.wikimedia.org/wiki/File:Sumatriptan,_position_3.PNG",
+  "license": "Public domain",
+  "title": "File:Sumatriptan, position 3.PNG"
+ },
+ "celebrex": {
+  "src": "https://commons.wikimedia.org/wiki/File:Celecoxib_mechanism.png",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Celecoxib mechanism.png"
+ },
+ "mobic": {
+  "src": "https://commons.wikimedia.org/wiki/File:Meloxicam_15_mg_tbl.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Meloxicam 15 mg tbl.jpg"
+ },
+ "motrin": {
+  "src": "https://commons.wikimedia.org/wiki/File:200mg_ibuprofen_tablets.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:200mg ibuprofen tablets.jpg"
+ },
+ "relafen": {
+  "src": "https://commons.wikimedia.org/wiki/File:Nabumetone_Metabolism.gif",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Nabumetone Metabolism.gif"
+ },
+ "tylenol": {
+  "src": "https://commons.wikimedia.org/wiki/File:HydrocodoneAcetaminophenTablets.jpg",
+  "license": "Attribution",
+  "title": "File:HydrocodoneAcetaminophenTablets.jpg"
+ },
+ "duragesic": {
+  "src": "https://commons.wikimedia.org/wiki/File:Fentanyl._2_milligrams._A_lethal_dose_in_most_people.jpg",
+  "license": "Public domain",
+  "title": "File:Fentanyl. 2 milligrams. A lethal dose in most people.jpg"
+ },
+ "oxycontin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Oxycodone_Pill.jpg",
+  "license": "CC BY 2.0",
+  "title": "File:Oxycodone Pill.jpg"
+ },
+ "ultram": {
+  "src": "https://commons.wikimedia.org/wiki/File:50_mg_Tramadol_HCl_tablets_(generic_Ultram)_marketed_by_Amneal_Pharmaceuticals.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:50 mg Tramadol HCl tablets (generic Ultram) marketed by Amneal Pharmaceuticals.jpg"
+ },
+ "vicodin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Hydrocodone_7.5-325_(2).JPG",
+  "license": "CC0",
+  "title": "File:Hydrocodone 7.5-325 (2).JPG"
+ },
+ "suboxone": {
+  "src": "https://commons.wikimedia.org/wiki/File:Buprenorphine_naloxone_Tablets_Bottle.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Buprenorphine naloxone Tablets Bottle.jpg"
+ },
+ "flexeril": {
+  "src": "https://commons.wikimedia.org/wiki/File:Cyclobenzaprine_10mg_Tablets.jpg",
+  "license": "CC BY 4.0",
+  "title": "File:Cyclobenzaprine 10mg Tablets.jpg"
+ },
+ "lioresal": {
+  "src": "https://commons.wikimedia.org/wiki/File:005915731lg_Baclofen_20_MG_Oral_Tablet.jpg",
+  "license": "Public domain",
+  "title": "File:005915731lg Baclofen 20 MG Oral Tablet.jpg"
+ },
+ "robaxin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Methocarbamol_750_MG_Oral_Tablet.jpg",
+  "license": "Public domain",
+  "title": "File:Methocarbamol 750 MG Oral Tablet.jpg"
+ },
+ "soma": {
+  "src": "https://commons.wikimedia.org/wiki/File:Carisoprodol_packaging.jpg",
+  "license": "CC BY 4.0",
+  "title": "File:Carisoprodol packaging.jpg"
+ },
+ "zanaflex": {
+  "src": "https://commons.wikimedia.org/wiki/File:Tizanidine_adverse_effects.png",
+  "license": "CC BY 4.0",
+  "title": "File:Tizanidine adverse effects.png"
+ },
+ "pen_vk": {
+  "src": "https://commons.wikimedia.org/wiki/File:Penicillin_cures_gonorrhea.jpg",
+  "license": "Public domain",
+  "title": "File:Penicillin cures gonorrhea.jpg"
+ },
+ "keflex": {
+  "src": "https://commons.wikimedia.org/wiki/File:Bordetella_pertussis_on_Charcoal_Agar_supplemented_with_Cephalexin_-_Detail.jpg",
+  "license": "CC BY 2.0",
+  "title": "File:Bordetella pertussis on Charcoal Agar supplemented with Cephalexin - Detail.jpg"
+ },
+ "cipro": {
+  "src": "https://commons.wikimedia.org/wiki/File:Sepapan_Ciprofloxacin_HCl_500_mg_Generik.jpg",
+  "license": "CC0",
+  "title": "File:Sepapan Ciprofloxacin HCl 500 mg Generik.jpg"
+ },
+ "levaquin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Levofloxacin_zwitterion_spacefill.png",
+  "license": "CC0",
+  "title": "File:Levofloxacin zwitterion spacefill.png"
+ },
+ "cleocin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Clindamycin.jpg",
+  "license": "CC0",
+  "title": "File:Clindamycin.jpg"
+ },
+ "vibramycin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Doxycycline_100mg_capsules.jpg",
+  "license": "CC BY 2.5",
+  "title": "File:Doxycycline 100mg capsules.jpg"
+ },
+ "zithromax": {
+  "src": "https://commons.wikimedia.org/wiki/File:Zithromax_(Azithromycin)_tablets.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Zithromax (Azithromycin) tablets.jpg"
+ },
+ "furadantin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Nitrofurantoin.JPG",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Nitrofurantoin.JPG"
+ },
+ "bactroban": {
+  "src": "https://commons.wikimedia.org/wiki/File:Mupirocin_pyran2.png",
+  "license": "Public domain",
+  "title": "File:Mupirocin pyran2.png"
+ },
+ "diflucan": {
+  "src": "https://commons.wikimedia.org/wiki/File:Fluconazole.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Fluconazole.jpg"
+ },
+ "tamiflu": {
+  "src": "https://commons.wikimedia.org/wiki/File:A_Tamiflu_(oseltamivir)_capsule.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:A Tamiflu (oseltamivir) capsule.jpg"
+ },
+ "valtrex": {
+  "src": "https://commons.wikimedia.org/wiki/File:Blue_Valacyclovir_Hydrochloride_pills.jpg",
+  "license": "CC BY 4.0",
+  "title": "File:Blue Valacyclovir Hydrochloride pills.jpg"
+ },
+ "zovirax": {
+  "src": "https://commons.wikimedia.org/wiki/File:Acyclovir_pills.jpg",
+  "license": "Public domain",
+  "title": "File:Acyclovir pills.jpg"
+ },
+ "plaquenil": {
+  "src": "https://commons.wikimedia.org/wiki/File:Hydroxychloroquine.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Hydroxychloroquine.jpg"
+ },
+ "combivent": {
+  "src": "https://commons.wikimedia.org/wiki/File:Ipratropium_Bromide_(1).JPG",
+  "license": "CC BY 3.0",
+  "title": "File:Ipratropium Bromide (1).JPG"
+ },
+ "proair_hfa": {
+  "src": "https://commons.wikimedia.org/wiki/File:Salbutamol_nebules_for_inhalation.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Salbutamol nebules for inhalation.jpg"
+ },
+ "symbicort": {
+  "src": "https://commons.wikimedia.org/wiki/File:Budesonide_and_formoterol_inhaler.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Budesonide and formoterol inhaler.jpg"
+ },
+ "singulair": {
+  "src": "https://commons.wikimedia.org/wiki/File:Montelukast_pharmacophore.png",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Montelukast pharmacophore.png"
+ },
+ "benadryl": {
+  "src": "https://commons.wikimedia.org/wiki/File:Diphenhydramine_pills.jpg",
+  "license": "CC BY-SA 2.0",
+  "title": "File:Diphenhydramine pills.jpg"
+ },
+ "claritin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Fortune_NT-Alergi_tablet_(contains_Loratadine_10mg).jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Fortune NT-Alergi tablet (contains Loratadine 10mg).jpg"
+ },
+ "loratadine": {
+  "src": "https://commons.wikimedia.org/wiki/File:Cetirizine_tablets_under_the_brand_name_%C2%AB%D0%97%D0%BE%D0%B4%D0%B0%D0%BA%C2%BB.jpg",
+  "license": "CC0",
+  "title": "File:Cetirizine tablets under the brand name \u00ab\u0417\u043e\u0434\u0430\u043a\u00bb.jpg"
+ },
+ "xyzal": {
+  "src": "https://commons.wikimedia.org/wiki/File:Levocetirizine.png",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Levocetirizine.png"
+ },
+ "vistaril": {
+  "src": "https://commons.wikimedia.org/wiki/File:Hydroxyzine.png",
+  "license": "Public domain",
+  "title": "File:Hydroxyzine.png"
+ },
+ "dramamine": {
+  "src": "https://commons.wikimedia.org/wiki/File:Cyclizine-table-meclizine.png",
+  "license": "CC0",
+  "title": "File:Cyclizine-table-meclizine.png"
+ },
+ "phenergan": {
+  "src": "https://commons.wikimedia.org/wiki/File:Promethazine_by_Danny_S._-_001.JPG",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Promethazine by Danny S. - 001.JPG"
+ },
+ "flonase": {
+  "src": "https://commons.wikimedia.org/wiki/File:Fluticasone_cream.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Fluticasone cream.jpg"
+ },
+ "nasacort_aq": {
+  "src": "https://commons.wikimedia.org/wiki/File:Mechanism_of_triamcinolone.png",
+  "license": "CC BY 4.0",
+  "title": "File:Mechanism of triamcinolone.png"
+ },
+ "robitussin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Reactions-involved-in-analysis-of-guaifenesin-and-dropropizine.jpg",
+  "license": "CC BY 4.0",
+  "title": "File:Reactions-involved-in-analysis-of-guaifenesin-and-dropropizine.jpg"
+ },
+ "tessalon_perles": {
+  "src": "https://commons.wikimedia.org/wiki/File:100mg_generic_Benzonatate_Capsules.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:100mg generic Benzonatate Capsules.jpg"
+ },
+ "nexium": {
+  "src": "https://commons.wikimedia.org/wiki/File:Esomeprazole_Strontium_49.3_mg_Delayed-Release_Capsules.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Esomeprazole Strontium 49.3 mg Delayed-Release Capsules.jpg"
+ },
+ "prevacid": {
+  "src": "https://commons.wikimedia.org/wiki/File:Lansoprazole_TakepronOD30mg.jpg",
+  "license": "Public domain",
+  "title": "File:Lansoprazole TakepronOD30mg.jpg"
+ },
+ "prilosec": {
+  "src": "https://commons.wikimedia.org/wiki/File:Omeprazole_20mg.jpg",
+  "license": "Public domain",
+  "title": "File:Omeprazole 20mg.jpg"
+ },
+ "protonix": {
+  "src": "https://commons.wikimedia.org/wiki/File:Pantoprazole_20mg.jpg",
+  "license": "Public domain",
+  "title": "File:Pantoprazole 20mg.jpg"
+ },
+ "pepcid": {
+  "src": "https://commons.wikimedia.org/wiki/File:Famotidine_20mg_generic.jpg",
+  "license": "CC0",
+  "title": "File:Famotidine 20mg generic.jpg"
+ },
+ "zofran": {
+  "src": "https://commons.wikimedia.org/wiki/File:Ondansetron_Pathway.png",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Ondansetron Pathway.png"
+ },
+ "proscar": {
+  "src": "https://commons.wikimedia.org/wiki/File:Generic_finasteride_tablets_cipla.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Generic finasteride tablets cipla.jpg"
+ },
+ "flomax": {
+  "src": "https://commons.wikimedia.org/wiki/File:Tamsulosin_-_ARISTO_Pharma_-_0,4_mg_Retardtabletten_-_Urologikum.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Tamsulosin - ARISTO Pharma - 0,4 mg Retardtabletten - Urologikum.jpg"
+ },
+ "hytrin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Terazosin.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Terazosin.jpg"
+ },
+ "ditropan": {
+  "src": "https://commons.wikimedia.org/wiki/File:Oxybutynin_and_Tolterodine_in_treating_overactive_bladder.png",
+  "license": "CC0",
+  "title": "File:Oxybutynin and Tolterodine in treating overactive bladder.png"
+ },
+ "pyridium": {
+  "src": "https://commons.wikimedia.org/wiki/File:Phenazopyridine_pill.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Phenazopyridine pill.jpg"
+ },
+ "synthroid": {
+  "src": "https://commons.wikimedia.org/wiki/File:Levothyroxine_25mcg_Tablets.jpg",
+  "license": "Public domain",
+  "title": "File:Levothyroxine 25mcg Tablets.jpg"
+ },
+ "tapazole": {
+  "src": "https://commons.wikimedia.org/wiki/File:Methimazole_tautomerism.png",
+  "license": "Public domain",
+  "title": "File:Methimazole tautomerism.png"
+ },
+ "cortef": {
+  "src": "https://commons.wikimedia.org/wiki/File:Hydrocortisone_Cortef_10_mg_%D0%9A%D0%BE%D1%80%D1%82%D0%B5%D1%84_%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%BA%D0%BE%D1%80%D1%82%D0%B8%D0%B7%D0%BE%D0%BD.jpg",
+  "license": "CC0",
+  "title": "File:Hydrocortisone Cortef 10 mg \u041a\u043e\u0440\u0442\u0435\u0444 \u0413\u0438\u0434\u0440\u043e\u043a\u043e\u0440\u0442\u0438\u0437\u043e\u043d.jpg"
+ },
+ "deltasone": {
+  "src": "https://commons.wikimedia.org/wiki/File:Pills_-_Round_Circular_Medication_Tablets_(Prednisone)_(55006236418).jpg",
+  "license": "CC BY 4.0",
+  "title": "File:Pills - Round Circular Medication Tablets (Prednisone) (55006236418).jpg"
+ },
+ "medrol": {
+  "src": "https://commons.wikimedia.org/wiki/File:Medrol,_32_mG_methylprednisolone_tablets_by_Pfizer_which_are_made_in_Romania.jpg",
+  "license": "Public domain",
+  "title": "File:Medrol, 32 mG methylprednisolone tablets by Pfizer which are made in Romania.jpg"
+ },
+ "premarin": {
+  "src": "https://commons.wikimedia.org/wiki/File:Conjugated_enones_and_conjugated_dienes.png",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Conjugated enones and conjugated dienes.png"
+ },
+ "evista": {
+  "src": "https://commons.wikimedia.org/wiki/File:Raloxifene_AnDring.png",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Raloxifene AnDring.png"
+ },
+ "kariva": {
+  "src": "https://commons.wikimedia.org/wiki/File:MIT_HST.071_Human_Reproductive_Biology,_Fall_2005_-_Desogestrel.jpg",
+  "license": "CC BY-SA 4.0",
+  "title": "File:MIT HST.071 Human Reproductive Biology, Fall 2005 - Desogestrel.jpg"
+ },
+ "fosamax": {
+  "src": "https://commons.wikimedia.org/wiki/File:003783568lg_Alendronic_acid_35_MG_(as_alendronate_sodium_45.7_MG)_Oral_Tablet.jpg",
+  "license": "Public domain",
+  "title": "File:003783568lg Alendronic acid 35 MG (as alendronate sodium 45.7 MG) Oral Tablet.jpg"
+ },
+ "zyloprim": {
+  "src": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%BB%D0%BE%D0%BF%D1%83%D1%80%D0%B8%D0%BD%D0%BE%D0%BB_%D0%90%D0%B2%D0%B5%D0%BA%D1%81%D0%B8%D0%BC%D0%B0_(Allopurinol_made_by_Aveksima,_Russian_market)_2025_01.jpg",
+  "license": "CC0",
+  "title": "File:\u0410\u043b\u043b\u043e\u043f\u0443\u0440\u0438\u043d\u043e\u043b \u0410\u0432\u0435\u043a\u0441\u0438\u043c\u0430 (Allopurinol made by Aveksima, Russian market) 2025 01.jpg"
+ },
+ "calcium": {
+  "src": "https://commons.wikimedia.org/wiki/File:Calcium-Tablets-2007.jpg",
+  "license": "CC BY 3.0",
+  "title": "File:Calcium-Tablets-2007.jpg"
+ },
+ "folic_acid": {
+  "src": "https://commons.wikimedia.org/wiki/File:Transport_of_folate_from_intestine_to_the_brain_and_inhibition_of_5MTHF_transport_by_folic_acid_RUS.jpg",
+  "license": "CC BY 4.0",
+  "title": "File:Transport of folate from intestine to the brain and inhibition of 5MTHF transport by folic acid RUS.jpg"
+ },
+ "iron": {
+  "src": "https://commons.wikimedia.org/wiki/File:RECALLED_%E2%80%93_Ferrous_Sulfate_Tablets,_325_mg_(8390240271).jpg",
+  "license": "Public domain",
+  "title": "File:RECALLED \u2013 Ferrous Sulfate Tablets, 325 mg (8390240271).jpg"
+ },
+ "vitamin_b12": {
+  "src": "https://commons.wikimedia.org/wiki/File:SampleCyanocobalaminn.jpg",
+  "license": "CC BY-SA 3.0",
+  "title": "File:SampleCyanocobalaminn.jpg"
+ },
+ "vitamin_d_50_000": {
+  "src": "https://commons.wikimedia.org/wiki/File:Ergocalciferol_for_injection.jpg",
+  "license": "CC0",
+  "title": "File:Ergocalciferol for injection.jpg"
+ },
+ "vitamin_d3": {
+  "src": "https://commons.wikimedia.org/wiki/File:Reaction_-_cholecalciferol_to_calcidiol_(vertical).png",
+  "license": "CC0",
+  "title": "File:Reaction - cholecalciferol to calcidiol (vertical).png"
+ },
+ "k_dur": {
+  "src": "https://commons.wikimedia.org/wiki/File:Iosat_Potassium_Iodide_nukepills.jpg",
+  "license": "CC0",
+  "title": "File:Iosat Potassium Iodide nukepills.jpg"
+ },
+ "xalatan": {
+  "src": "https://commons.wikimedia.org/wiki/File:Xalatan_(latanoprost)_by_Pfizer_Belgium_for_Russian_market,_2024_01.jpg",
+  "license": "CC0",
+  "title": "File:Xalatan (latanoprost) by Pfizer Belgium for Russian market, 2024 01.jpg"
+ }
+}

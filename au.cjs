@@ -1,0 +1,10 @@
+const {webkit,devices}=require('playwright');(async()=>{const base=process.argv[2]||'http://localhost:8787/';const b=await webkit.launch();const c=await b.newContext({viewport:{width:390,height:800},userAgent:devices['iPhone 13'].userAgent});
+await c.addInitScript(()=>{window.__said=[];window.__played=[];const S=window.speechSynthesis;if(S)S.speak=u=>__said.push(u.text);HTMLMediaElement.prototype.play=function(){__played.push(this.src);return Promise.resolve()}});
+const p=await c.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));const R={};
+await p.goto(base+'#/drug/accupril');await p.waitForTimeout(800);for(const l of await p.locator('button[aria-label^="Pronounce"]').all())await l.click();R.drug=await p.evaluate(()=>[__played.map(x=>x.split('/').pop()),__said]);
+await p.goto(base+'#/phrases');await p.waitForTimeout(400);await p.locator('button[aria-label^="Pronounce"]').first().click();
+await p.goto(base+'#/scenario/phone-refill');await p.waitForTimeout(400);for(const l of await p.locator('button[aria-label^="Pronounce"]').all())await l.click();
+R.all=await p.evaluate(()=>[__played.length,__said]);
+R.fetch=await p.evaluate(async()=>{const s=document.querySelector('audio')||{};const r=await fetch(__played[0]);return [r.status,r.headers.get('content-type'),(await r.arrayBuffer()).byteLength]});
+await p.goto(base+'#/search');await p.fill('input[aria-label="Search drugs"]','clotrim');await p.waitForTimeout(800);await p.locator('a[href^="#/ref/"]').first().click().catch(()=>{});await p.waitForTimeout(500);
+R.ref=await p.evaluate(()=>__said.slice());console.log(JSON.stringify(R),errs);await b.close()})();

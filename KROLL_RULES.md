@@ -1,0 +1,12 @@
+Kroll rules from Omid (authoritative for sig quiz):
+- Answer format: Kroll SIG / Meaning / Auth (total incl. repeats) / Disp (this fill) / Days Supply (this fill), brief calculation. Ex: 1T PO QD F3W qty21 +1 repeat -> Auth 42, Disp 21, DS 21.
+- Never invent missing info (package size, side, concentration, package type); ask. Exception: insulin UD -> 30 days per vial/cartridge box/pen box unless max dose given.
+- Eye/ear drops & nasal: DS by max daily dose incl max PRN; one vs both eyes/ears/nostrils; actual package (5mL,10mL,140 sprays); ~20 drops/mL; sprays per bottle label.
+- Explicit interval ("may dispense 90 caps every 85 days"): use exactly as DS, include verbatim in SIG and Meaning. Ex: 1C PO QAM (MAY DISPENSE 90 CAPS EVERY 85 DAYS), Disp 90, DS 85.
+- Injectables: SIG with device & strength e.g. INJ 1 PEN (40 MG) SC QO WEEK; quantities in devices (pens, syringes, vials, boxes) not mg; "Discard any unused portion" for single-use remainder; ask if package config unknown.
+- Insulin: packages 10mL vial, 15mL cartridge box, 15mL pen box; usually 100 U/mL, verify. Auth/Disp may be mL. DS = (mL x U/mL)/(U/dose x doses/day), round down. Ex Lantus 15mL pens 20U SC BID -> INJ 20 UNITS SC BID, Auth 15mL Disp 15mL DS 37.
+- Vaccines: SIG with schedule (INJ IM AT 0, 1 AND 6 MONTHS), Auth total doses, Disp 1, DS 1; verify dose volume.
+- Birth control: 28-day pack = 28 days, 3 packs = 84. 21-day packs (Mirvala 21): 21 tabs/pack, DS 28/pack, don't add 7. 3 packs -> Disp 63, DS 84.
+- Use max dose for PRN/variable DS. Canadian names.
+- Meaning verbs: Take (tabs, caps, oral liquids), Apply (topical), Unwrap and insert (suppositories), Inject, Instill (eye/ear/nasal drops); mouthwash: Rinse and gargle / Rinse and swish / Swish, gargle, and swallow.
+- Sublingual: use SL. Durations: FXD (days), FXW (weeks), e.g. F3D, F7D, F3W.

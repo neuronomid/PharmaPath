@@ -1,0 +1,22 @@
+const {chromium,webkit}=require('playwright');const fs=require('fs');const URL='https://silly-clafoutis-a1af8f.netlify.app/#/me';
+const E='e2e'+Date.now()+'@example.com',P='testpass123';
+(async()=>{const b=await chromium.launch();
+ const A=await (await b.newContext()).newPage();await A.goto(URL);await A.waitForSelector('text=Create account');
+ await A.click('button:has-text("Create account")');await A.fill('input[type=email]',E);await A.fill('input[type=password]',P);await A.click('form button.btn-p.w-full');
+ await A.waitForSelector('text=Signed in as');
+ fs.writeFileSync('/tmp/bk.json',JSON.stringify({app:'pharmapath',v:1,xp:1234,stats:{},lessons:{},days:{},srs:{day:'',newDone:0,newPerDay:22}}));
+ A.on('dialog',d=>d.accept());await A.setInputFiles('input[type=file]','/tmp/bk.json');
+ await A.waitForSelector('text=1234');await A.waitForSelector('text=/Synced/',{timeout:15000});await A.waitForTimeout(3500);
+ console.log('A status:',await A.textContent('text=/Synced|Sav|Sync/'));
+ const B=await (await b.newContext()).newPage();await B.goto(URL);await B.waitForSelector('text=Create account');console.log('B guest xp has 1234?',await B.locator('text=1234').count());
+ await B.fill('input[type=email]',E);await B.fill('input[type=password]',P);await B.click('form button.btn-p.w-full');await B.waitForSelector('text=Signed in as');
+ await B.waitForSelector('text=1234',{timeout:15000});console.log('B after login has xp 1234: yes');
+ const npd=await B.evaluate(()=>new Promise(r=>{const q=indexedDB.open('pharmapath');q.onsuccess=()=>{q.result.transaction('kv').objectStore('kv').get('state').onsuccess=e=>r(e.target.result.srs.newPerDay)}}));console.log('B setting newPerDay=',npd);
+ // wrong password + sign out
+ await B.click('text=Sign out');await B.waitForSelector('text=Create account');await B.fill('input[type=email]',E);await B.fill('input[type=password]','wrongpass1');await B.click('form button.btn-p.w-full');await B.waitForSelector('text=Wrong email or password');console.log('wrong pw rejected');
+ await b.close();
+ const w=await webkit.launch();const W=await (await w.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,isMobile:true})).newPage();await W.goto(URL);await W.waitForSelector('text=Create account');
+ await W.fill('input[type=email]',E);await W.fill('input[type=password]',P);await W.click('form button.btn-p.w-full');await W.waitForSelector('text=/Synced/',{timeout:15000});
+ await W.locator('text=Account').first().scrollIntoViewIfNeeded();await W.screenshot({path:'/workspace/shots/me-account-webkit-390.png'});
+ W.on('dialog',d=>d.type()==='prompt'?d.accept(P):d.accept());await W.click('text=Delete account');await W.waitForSelector('text=Create account');console.log('account deleted');
+ await w.close()})().catch(e=>{console.error('FAIL',e.message);process.exit(1)});

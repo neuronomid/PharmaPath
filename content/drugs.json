@@ -1,0 +1,4732 @@
+[
+ {
+  "id": "accupril",
+  "generic": "quinapril",
+  "brands": "Accupril",
+  "family": "ace",
+  "cls": "ACE inhibitors",
+  "pron": "KWIN-a-pril",
+  "action": "Blocks the ACE enzyme so less angiotensin II forms; vessels relax and BP drops.",
+  "uses": "High blood pressure, heart failure",
+  "note": "",
+  "deckBrand": "Accupril",
+  "deckClass": "ACE inhibitor",
+  "img": "/img/accupril.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Accupril",
+    "pron": "AK-yoo-pril",
+    "tts": "Accupril"
+   }
+  ]
+ },
+ {
+  "id": "altace",
+  "generic": "ramipril",
+  "brands": "Altace",
+  "family": "ace",
+  "cls": "ACE inhibitors",
+  "pron": "ra-MI-pril",
+  "action": "Blocks ACE so blood vessels relax; also protects heart and kidneys.",
+  "uses": "High blood pressure, heart attack/stroke prevention, heart failure",
+  "note": "",
+  "deckBrand": "Altace",
+  "deckClass": "ACE inhibitor",
+  "img": "/img/altace.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Altace",
+    "pron": "AL-tays",
+    "tts": "al tays"
+   }
+  ]
+ },
+ {
+  "id": "lotensin",
+  "generic": "benazepril",
+  "brands": "Lotensin",
+  "family": "ace",
+  "cls": "ACE inhibitors",
+  "pron": "ben-AY-ze-pril",
+  "action": "Blocks ACE so vessels relax and BP drops.",
+  "uses": "High blood pressure",
+  "note": "",
+  "deckBrand": "Lotensin",
+  "deckClass": "ACE inhibitor",
+  "img": "/img/lotensin.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Lotensin",
+    "pron": "loh-TEN-sin",
+    "tts": "Lotensin"
+   }
+  ]
+ },
+ {
+  "id": "vasotec",
+  "generic": "enalapril",
+  "brands": "Vasotec",
+  "family": "ace",
+  "cls": "ACE inhibitors",
+  "pron": "e-NAL-a-pril",
+  "action": "Blocks ACE so vessels relax and the heart works less hard.",
+  "uses": "High blood pressure, heart failure",
+  "note": "",
+  "deckBrand": "Vasotec",
+  "deckClass": "ACE inhibitor",
+  "img": "/img/vasotec.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Vasotec",
+    "pron": "VAY-zoh-tek",
+    "tts": "Vasotec"
+   }
+  ]
+ },
+ {
+  "id": "zestril",
+  "generic": "lisinopril",
+  "brands": "Zestril, Prinivil",
+  "family": "ace",
+  "cls": "ACE inhibitors",
+  "pron": "ly-SIN-oh-pril",
+  "action": "Blocks ACE so vessels relax and BP drops.",
+  "uses": "High blood pressure, heart failure, after heart attack",
+  "note": "",
+  "deckBrand": "Zestril or Prinivil",
+  "deckClass": "ACE inhibitor",
+  "img": "/img/zestril.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:003782076lg_Lisinopril_Lisinopril_40_MG_Oral_Tablet.jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Zestril",
+    "pron": "ZES-tril",
+    "tts": "Zestril"
+   },
+   {
+    "name": "Prinivil",
+    "pron": "PRIN-ih-vil",
+    "tts": "Prinivil"
+   }
+  ]
+ },
+ {
+  "id": "benicar",
+  "generic": "olmesartan",
+  "brands": "Olmetec",
+  "family": "arb",
+  "cls": "ARBs (sartans)",
+  "pron": "ol-me-SAR-tan",
+  "action": "Blocks angiotensin II from attaching to its receptor, so vessels stay relaxed.",
+  "uses": "High blood pressure",
+  "note": "US brand Benicar; Canadian brand Olmetec.",
+  "deckBrand": "Benicar",
+  "deckClass": "ARB",
+  "img": "/img/benicar.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Olmetec",
+    "pron": "OL-meh-tek",
+    "tts": "Olmetec"
+   }
+  ]
+ },
+ {
+  "id": "cozaar",
+  "generic": "losartan",
+  "brands": "Cozaar",
+  "family": "arb",
+  "cls": "ARBs (sartans)",
+  "pron": "loh-SAR-tan",
+  "action": "Blocks the angiotensin II receptor so vessels relax.",
+  "uses": "High blood pressure, kidney protection in diabetes",
+  "note": "",
+  "deckBrand": "Cozaar",
+  "deckClass": "ARB",
+  "img": "/img/cozaar.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:LIFEBACK_LOSARTAN_25.jpg",
+  "imgLic": "CC0",
+  "brandList": [
+   {
+    "name": "Cozaar",
+    "pron": "KOH-zar",
+    "tts": "Cozaar"
+   }
+  ]
+ },
+ {
+  "id": "diovan",
+  "generic": "valsartan",
+  "brands": "Diovan",
+  "family": "arb",
+  "cls": "ARBs (sartans)",
+  "pron": "val-SAR-tan",
+  "action": "Blocks the angiotensin II receptor so vessels relax.",
+  "uses": "High blood pressure, heart failure",
+  "note": "",
+  "deckBrand": "Diovan",
+  "deckClass": "ARB",
+  "img": "/img/diovan.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Diovan",
+    "pron": "DY-oh-van",
+    "tts": "dye oh van"
+   }
+  ]
+ },
+ {
+  "id": "edarbi",
+  "generic": "azilsartan",
+  "brands": "Edarbi",
+  "family": "arb",
+  "cls": "ARBs (sartans)",
+  "pron": "ay-zil-SAR-tan",
+  "action": "Blocks the angiotensin II receptor so vessels relax.",
+  "uses": "High blood pressure",
+  "note": "",
+  "deckBrand": "Edarbi",
+  "deckClass": "Angiotensin II receptor blocker",
+  "img": "/img/edarbi.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Edarbi",
+    "pron": "eh-DAR-bee",
+    "tts": "eh dar bee"
+   }
+  ]
+ },
+ {
+  "id": "diovan-hct",
+  "generic": "valsartan / hydrochlorothiazide",
+  "brands": "Diovan HCT",
+  "family": "bpcombo",
+  "cls": "BP combination pills",
+  "pron": "val-SAR-tan + hy-droh-klor-oh-THY-a-zide",
+  "action": "ARB relaxes vessels + thiazide diuretic removes extra salt and water.",
+  "uses": "High blood pressure",
+  "note": "",
+  "deckBrand": "Diovan HCT",
+  "deckClass": "ARB/thiazide combination",
+  "img": "/img/diovan_hct.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Diovan HCT",
+    "pron": "DY-oh-van H-C-T",
+    "tts": "dye oh van HCT"
+   }
+  ]
+ },
+ {
+  "id": "hyzaar",
+  "generic": "losartan / hydrochlorothiazide",
+  "brands": "Hyzaar",
+  "family": "bpcombo",
+  "cls": "BP combination pills",
+  "pron": "loh-SAR-tan + hy-droh-klor-oh-THY-a-zide",
+  "action": "ARB relaxes vessels + thiazide removes extra fluid.",
+  "uses": "High blood pressure",
+  "note": "",
+  "deckBrand": "Hyzaar",
+  "deckClass": "ARB/thiazide combination",
+  "img": "/img/hyzaar.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Hyzaar",
+    "pron": "HY-zar",
+    "tts": "high zar"
+   }
+  ]
+ },
+ {
+  "id": "zestoretic",
+  "generic": "lisinopril / hydrochlorothiazide",
+  "brands": "Zestoretic",
+  "family": "bpcombo",
+  "cls": "BP combination pills",
+  "pron": "ly-SIN-oh-pril + hy-droh-klor-oh-THY-a-zide",
+  "action": "ACE inhibitor relaxes vessels + thiazide removes extra fluid.",
+  "uses": "High blood pressure",
+  "note": "",
+  "deckBrand": "Zestoretic",
+  "deckClass": "ACE inhibitor/thiazide combination",
+  "img": "/img/zestoretic.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Zestoretic",
+    "pron": "zes-tor-ET-ik",
+    "tts": "Zestoretic"
+   }
+  ]
+ },
+ {
+  "id": "lotrel",
+  "generic": "amlodipine / benazepril",
+  "brands": "Lotrel (US brand; not marketed in Canada)",
+  "family": "bpcombo",
+  "cls": "BP combination pills",
+  "pron": "am-LOH-di-peen + ben-AY-ze-pril",
+  "action": "CCB widens arteries + ACE inhibitor relaxes vessels.",
+  "uses": "High blood pressure",
+  "note": "Not marketed in Canada as a combo; patients usually take the two separately.",
+  "deckBrand": "Lotrel",
+  "deckClass": "ACE inhibitor/CCB combination",
+  "img": "/img/lotrel.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Lotrel",
+    "pron": "LOH-trel",
+    "tts": "Lotrel"
+   }
+  ]
+ },
+ {
+  "id": "bystolic",
+  "generic": "nebivolol",
+  "brands": "Bystolic (US; limited/not marketed in Canada)",
+  "family": "bb",
+  "cls": "Beta-blockers",
+  "pron": "ne-BIV-oh-lol",
+  "action": "Blocks beta-1 receptors so the heart beats slower and softer.",
+  "uses": "High blood pressure",
+  "note": "Verify availability on Health Canada DPD.",
+  "deckBrand": "Bystolic",
+  "deckClass": "Beta-blocker",
+  "img": "/img/bystolic.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Bystolic",
+    "pron": "by-STOL-ik",
+    "tts": "Bystolic"
+   }
+  ]
+ },
+ {
+  "id": "coreg",
+  "generic": "carvedilol",
+  "brands": "Coreg (US); generics e.g. Apo-Carvedilol",
+  "family": "bb",
+  "cls": "Beta-blockers",
+  "pron": "KAR-ve-dil-ol",
+  "action": "Blocks beta and alpha receptors: slower heart + wider vessels.",
+  "uses": "Heart failure, high blood pressure",
+  "note": "In Canada sold as generic carvedilol.",
+  "deckBrand": "Coreg",
+  "deckClass": "Beta-blocker",
+  "img": "/img/coreg.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Coreg",
+    "pron": "KOR-eg",
+    "tts": "core egg"
+   },
+   {
+    "name": "Apo-Carvedilol",
+    "pron": "AY-poh KAR-veh-dil-ol",
+    "tts": "Apo Carvedilol"
+   }
+  ]
+ },
+ {
+  "id": "inderal",
+  "generic": "propranolol",
+  "brands": "Inderal-LA",
+  "family": "bb",
+  "cls": "Beta-blockers",
+  "pron": "proe-PRAN-oh-lol",
+  "action": "Non-selective beta-blocker: slows heart, calms adrenaline effects.",
+  "uses": "High blood pressure, migraine prevention, tremor, performance anxiety",
+  "note": "",
+  "deckBrand": "Inderal",
+  "deckClass": "Beta-blocker",
+  "img": "/img/inderal.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Propranolol_tablets_(UK).jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Inderal-LA",
+    "pron": "IN-der-al L-A",
+    "tts": "Inderal L A"
+   }
+  ]
+ },
+ {
+  "id": "lopressor",
+  "generic": "metoprolol",
+  "brands": "Lopressor, Betaloc",
+  "family": "bb",
+  "cls": "Beta-blockers",
+  "pron": "me-TOE-proe-lol",
+  "action": "Blocks beta-1 receptors on the heart: slower, gentler beats.",
+  "uses": "High blood pressure, angina, after heart attack, heart failure (SR)",
+  "note": "",
+  "deckBrand": "Lopressor",
+  "deckClass": "Beta-blocker",
+  "img": "/img/lopressor.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Lopressor",
+    "pron": "loh-PRES-or",
+    "tts": "Lopressor"
+   },
+   {
+    "name": "Betaloc",
+    "pron": "BAY-tah-lok",
+    "tts": "Betaloc"
+   }
+  ]
+ },
+ {
+  "id": "tenormin",
+  "generic": "atenolol",
+  "brands": "Tenormin",
+  "family": "bb",
+  "cls": "Beta-blockers",
+  "pron": "a-TEN-oh-lol",
+  "action": "Blocks beta-1 receptors on the heart.",
+  "uses": "High blood pressure, angina",
+  "note": "",
+  "deckBrand": "Tenormin",
+  "deckClass": "Beta-blocker",
+  "img": "/img/tenormin.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Atenolol_tablets_(UK).jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Tenormin",
+    "pron": "ten-OR-min",
+    "tts": "Tenormin"
+   }
+  ]
+ },
+ {
+  "id": "trandate",
+  "generic": "labetalol",
+  "brands": "Trandate",
+  "family": "bb",
+  "cls": "Beta-blockers",
+  "pron": "la-BET-a-lol",
+  "action": "Blocks alpha and beta receptors to lower BP.",
+  "uses": "High blood pressure (often in pregnancy)",
+  "note": "",
+  "deckBrand": "Trandate",
+  "deckClass": "Antihypertensive",
+  "img": "/img/trandate.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Trandate",
+    "pron": "TRAN-dayt",
+    "tts": "Trandate"
+   }
+  ]
+ },
+ {
+  "id": "calan",
+  "generic": "verapamil",
+  "brands": "Isoptin SR",
+  "family": "ccb",
+  "cls": "Calcium channel blockers (CCBs)",
+  "pron": "ver-AP-a-mil",
+  "action": "Blocks calcium entry into heart and vessel muscle; slows heart rate and relaxes vessels.",
+  "uses": "High blood pressure, angina, heart rhythm control",
+  "note": "US brand Calan; Canada Isoptin SR.",
+  "deckBrand": "Calan",
+  "deckClass": "Nondihydropyridine CCB",
+  "img": "/img/calan.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Isoptin SR",
+    "pron": "eye-SOP-tin S-R",
+    "tts": "Isoptin S R"
+   }
+  ]
+ },
+ {
+  "id": "cardizem",
+  "generic": "diltiazem",
+  "brands": "Cardizem CD, Tiazac",
+  "family": "ccb",
+  "cls": "Calcium channel blockers (CCBs)",
+  "pron": "dil-TY-a-zem",
+  "action": "Blocks calcium channels in heart and vessels; slows heart, relaxes arteries.",
+  "uses": "High blood pressure, angina, atrial fibrillation rate control",
+  "note": "",
+  "deckBrand": "Cardizem",
+  "deckClass": "Nondihydropyridine CCB",
+  "img": "/img/cardizem.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Diltiazem_1_(cropped).jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Cardizem CD",
+    "pron": "KAR-dih-zem C-D",
+    "tts": "Cardizem C D"
+   },
+   {
+    "name": "Tiazac",
+    "pron": "TY-ah-zak",
+    "tts": "tye a zak"
+   }
+  ]
+ },
+ {
+  "id": "norvasc",
+  "generic": "amlodipine",
+  "brands": "Norvasc",
+  "family": "ccb",
+  "cls": "Calcium channel blockers (CCBs)",
+  "pron": "am-LOH-di-peen",
+  "action": "Blocks calcium in artery walls so they widen.",
+  "uses": "High blood pressure, angina",
+  "note": "",
+  "deckBrand": "Norvasc",
+  "deckClass": "CCB",
+  "img": "/img/norvasc.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Norvasc",
+    "pron": "NOR-vask",
+    "tts": "Norvasc"
+   }
+  ]
+ },
+ {
+  "id": "procardia",
+  "generic": "nifedipine",
+  "brands": "Adalat XL",
+  "family": "ccb",
+  "cls": "Calcium channel blockers (CCBs)",
+  "pron": "ny-FED-i-peen",
+  "action": "Blocks calcium in artery walls so they widen.",
+  "uses": "High blood pressure, angina",
+  "note": "US brand Procardia; Canada Adalat XL.",
+  "deckBrand": "Procardia",
+  "deckClass": "Dihydropyridine CCB",
+  "img": "/img/procardia.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Nifedipine_substance_photo.jpg",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": [
+   {
+    "name": "Adalat XL",
+    "pron": "AD-ah-lat X-L",
+    "tts": "Adalat X L"
+   }
+  ]
+ },
+ {
+  "id": "aldactone",
+  "generic": "spironolactone",
+  "brands": "Aldactone",
+  "family": "diur",
+  "cls": "Diuretics (water pills)",
+  "pron": "speer-on-oh-LAK-tone",
+  "action": "Blocks aldosterone in the kidney: removes salt/water but keeps potassium.",
+  "uses": "Heart failure, high BP, edema, low potassium, acne/hair (off-label)",
+  "note": "",
+  "deckBrand": "Aldactone",
+  "deckClass": "Potassium-sparing diuretic",
+  "img": "/img/aldactone.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Aldactone",
+    "pron": "al-DAK-tohn",
+    "tts": "Aldactone"
+   }
+  ]
+ },
+ {
+  "id": "lasix",
+  "generic": "furosemide",
+  "brands": "Lasix",
+  "family": "diur",
+  "cls": "Diuretics (water pills)",
+  "pron": "fyoor-OH-se-mide",
+  "action": "Strong 'loop' diuretic: makes kidneys flush out salt and water fast.",
+  "uses": "Edema (fluid), heart failure, high blood pressure",
+  "note": "",
+  "deckBrand": "Lasix",
+  "deckClass": "Loop diuretic",
+  "img": "/img/lasix.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Lasix",
+    "pron": "LAY-siks",
+    "tts": "lay six"
+   }
+  ]
+ },
+ {
+  "id": "maxzide",
+  "generic": "triamterene / hydrochlorothiazide",
+  "brands": "Apo-Triazide, Novo-Triamzide (generics)",
+  "family": "diur",
+  "cls": "Diuretics (water pills)",
+  "pron": "try-AM-ter-een + hy-droh-klor-oh-THY-a-zide",
+  "action": "Thiazide removes fluid; triamterene keeps potassium from being lost.",
+  "uses": "High blood pressure, edema",
+  "note": "US brands Maxzide/Dyazide.",
+  "deckBrand": "Maxzide or Dyazide",
+  "deckClass": "Potassium-sparing/thiazide diuretic",
+  "img": "/img/maxzide.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Triamterene_substance_photo.jpg",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": [
+   {
+    "name": "Apo-Triazide",
+    "pron": "AY-poh try-AZ-ide",
+    "tts": "Apo Triazide"
+   },
+   {
+    "name": "Novo-Triamzide",
+    "pron": "NOH-voh try-AM-zide",
+    "tts": "Novo Triamzide"
+   }
+  ]
+ },
+ {
+  "id": "apresoline",
+  "generic": "hydralazine",
+  "brands": "Apresoline (discontinued); generic Apo-Hydralazine",
+  "family": "otherbp",
+  "cls": "Other BP drugs",
+  "pron": "hy-DRAL-a-zeen",
+  "action": "Directly relaxes artery walls.",
+  "uses": "High blood pressure, heart failure (with nitrate)",
+  "note": "",
+  "deckBrand": "Apresoline",
+  "deckClass": "Vasodilator",
+  "img": "/img/apresoline.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Apresoline",
+    "pron": "ay-PRES-oh-leen",
+    "tts": "Apresoline"
+   },
+   {
+    "name": "Apo-Hydralazine",
+    "pron": "AY-poh hy-DRAL-ah-zeen",
+    "tts": "Apo Hydralazine"
+   }
+  ]
+ },
+ {
+  "id": "catapres-tts",
+  "generic": "clonidine",
+  "brands": "Catapres, Dixarit",
+  "family": "otherbp",
+  "cls": "Other BP drugs",
+  "pron": "KLON-i-deen",
+  "action": "Calms the brain's 'fight or flight' signals (alpha-2 agonist), lowering BP.",
+  "uses": "High blood pressure, ADHD, hot flashes (Dixarit)",
+  "note": "Catapres-TTS patch is US.",
+  "deckBrand": "Catapres-TTS",
+  "deckClass": "Alpha-agonist",
+  "img": "/img/catapres_tts.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Clonidine_pills_and_patch.jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Catapres",
+    "pron": "KAT-ah-pres",
+    "tts": "Catapres"
+   },
+   {
+    "name": "Dixarit",
+    "pron": "DIK-sah-rit",
+    "tts": "Dixarit"
+   }
+  ]
+ },
+ {
+  "id": "tenex",
+  "generic": "guanfacine",
+  "brands": "Intuniv XR",
+  "family": "adhd",
+  "cls": "ADHD medications",
+  "pron": "GWAN-fa-seen",
+  "action": "Alpha-2 agonist: calms brain signals, improves focus and impulse control.",
+  "uses": "ADHD (Intuniv XR); older use high BP",
+  "note": "Tenex (IR, BP) is US; Canada uses Intuniv XR for ADHD.",
+  "deckBrand": "Tenex",
+  "deckClass": "Antihypertensive",
+  "img": "/img/tenex.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Guanfacine_tablets.jpg",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": [
+   {
+    "name": "Intuniv XR",
+    "pron": "IN-too-niv X-R",
+    "tts": "Intuniv X R"
+   }
+  ]
+ },
+ {
+  "id": "imdur",
+  "generic": "isosorbide mononitrate",
+  "brands": "Imdur",
+  "family": "heart",
+  "cls": "Angina & heart rhythm",
+  "pron": "eye-soe-SOR-bide mon-oh-NY-trate",
+  "action": "Releases nitric oxide to widen veins and arteries; heart needs less oxygen.",
+  "uses": "Angina prevention",
+  "note": "",
+  "deckBrand": "Imdur",
+  "deckClass": "Vasodilator",
+  "img": "/img/imdur.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Imdur",
+    "pron": "IM-dur",
+    "tts": "im der"
+   }
+  ]
+ },
+ {
+  "id": "nitrostat",
+  "generic": "nitroglycerin",
+  "brands": "Nitrostat, Nitrolingual Pumpspray",
+  "family": "heart",
+  "cls": "Angina & heart rhythm",
+  "pron": "ny-troe-GLI-ser-in",
+  "action": "Fast nitric-oxide release widens vessels to stop chest pain.",
+  "uses": "Acute angina (chest pain) relief",
+  "note": "Sublingual: may repeat q5min up to 3 doses; call 911 if pain persists.",
+  "deckBrand": "Nitrostat",
+  "deckClass": "Vasodilator",
+  "img": "/img/nitrostat.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Nitroglycerin_(1).JPG",
+  "imgLic": "CC BY 3.0",
+  "brandList": [
+   {
+    "name": "Nitrostat",
+    "pron": "NY-troh-stat",
+    "tts": "Nitrostat"
+   },
+   {
+    "name": "Nitrolingual Pumpspray",
+    "pron": "ny-troh-LING-gwal PUMP-spray",
+    "tts": "Nitrolingual Pumpspray"
+   }
+  ]
+ },
+ {
+  "id": "lanoxin",
+  "generic": "digoxin",
+  "brands": "Toloxin, Lanoxin",
+  "family": "heart",
+  "cls": "Angina & heart rhythm",
+  "pron": "di-JOX-in",
+  "action": "Makes heart contract stronger and slows heart rate.",
+  "uses": "Heart failure, atrial fibrillation",
+  "note": "Narrow therapeutic index.",
+  "deckBrand": "Lanoxin",
+  "deckClass": "Cardiac glycoside",
+  "img": "/img/lanoxin.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Bottle_of_digoxin_tablets,_%27Tabloid%27_brand,_London,_England,_Wellcome_L0058212.jpg",
+  "imgLic": "CC BY 4.0",
+  "brandList": [
+   {
+    "name": "Toloxin",
+    "pron": "toh-LOK-sin",
+    "tts": "Toloxin"
+   },
+   {
+    "name": "Lanoxin",
+    "pron": "lah-NOK-sin",
+    "tts": "Lanoxin"
+   }
+  ]
+ },
+ {
+  "id": "crestor",
+  "generic": "rosuvastatin",
+  "brands": "Crestor",
+  "family": "statin",
+  "cls": "Statins",
+  "pron": "roe-SOO-va-stat-in",
+  "action": "Blocks HMG-CoA reductase, the liver enzyme that makes cholesterol.",
+  "uses": "High cholesterol, heart attack/stroke prevention",
+  "note": "",
+  "deckBrand": "Crestor",
+  "deckClass": "HMG-CoA reductase inhibitor",
+  "img": "/img/crestor.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Crestor_Tablets_(rosuvastatin).jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Crestor",
+    "pron": "KRES-tor",
+    "tts": "Crestor"
+   }
+  ]
+ },
+ {
+  "id": "lipitor",
+  "generic": "atorvastatin",
+  "brands": "Lipitor",
+  "family": "statin",
+  "cls": "Statins",
+  "pron": "a-TOR-va-stat-in",
+  "action": "Blocks the liver's cholesterol-making enzyme.",
+  "uses": "High cholesterol, heart attack/stroke prevention",
+  "note": "",
+  "deckBrand": "Lipitor",
+  "deckClass": "HMG-CoA reductase inhibitor",
+  "img": "/img/lipitor.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Atorvastatin_varieties.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Lipitor",
+    "pron": "LIP-ih-tor",
+    "tts": "Lipitor"
+   }
+  ]
+ },
+ {
+  "id": "mevacor",
+  "generic": "lovastatin",
+  "brands": "Mevacor (discontinued); generics",
+  "family": "statin",
+  "cls": "Statins",
+  "pron": "LOE-va-stat-in",
+  "action": "Blocks the liver's cholesterol-making enzyme.",
+  "uses": "High cholesterol",
+  "note": "Take with evening meal.",
+  "deckBrand": "Mevacor",
+  "deckClass": "HMG-CoA reductase inhibitor",
+  "img": "/img/mevacor.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Mevacor",
+    "pron": "MEV-ah-kor",
+    "tts": "Mevacor"
+   }
+  ]
+ },
+ {
+  "id": "pravachol",
+  "generic": "pravastatin",
+  "brands": "Pravachol (discontinued); generics",
+  "family": "statin",
+  "cls": "Statins",
+  "pron": "PRA-va-stat-in",
+  "action": "Blocks the liver's cholesterol-making enzyme.",
+  "uses": "High cholesterol",
+  "note": "",
+  "deckBrand": "Pravachol",
+  "deckClass": "HMG-CoA reductase inhibitor",
+  "img": "/img/pravachol.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Pravastatin_10mg_pack_of_28_tablets.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Pravachol",
+    "pron": "PRAV-ah-kol",
+    "tts": "Pravachol"
+   }
+  ]
+ },
+ {
+  "id": "zocor",
+  "generic": "simvastatin",
+  "brands": "Zocor",
+  "family": "statin",
+  "cls": "Statins",
+  "pron": "SIM-va-stat-in",
+  "action": "Blocks the liver's cholesterol-making enzyme.",
+  "uses": "High cholesterol",
+  "note": "Usually taken in the evening.",
+  "deckBrand": "Zocor",
+  "deckClass": "HMG-CoA reductase inhibitor",
+  "img": "/img/zocor.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Zocor",
+    "pron": "ZOH-kor",
+    "tts": "Zocor"
+   }
+  ]
+ },
+ {
+  "id": "lopid",
+  "generic": "gemfibrozil",
+  "brands": "Lopid",
+  "family": "lipid",
+  "cls": "Other lipid drugs",
+  "pron": "jem-FY-broe-zil",
+  "action": "Fibrate: activates PPAR-alpha to burn fats, lowering triglycerides.",
+  "uses": "High triglycerides",
+  "note": "",
+  "deckBrand": "Lopid",
+  "deckClass": "Antilipemic agent",
+  "img": "/img/lopid.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Lopid",
+    "pron": "LOH-pid",
+    "tts": "Lopid"
+   }
+  ]
+ },
+ {
+  "id": "tricor",
+  "generic": "fenofibrate",
+  "brands": "Lipidil Supra, Lipidil EZ",
+  "family": "lipid",
+  "cls": "Other lipid drugs",
+  "pron": "fen-oh-FY-brate",
+  "action": "Fibrate: lowers triglycerides, raises HDL.",
+  "uses": "High triglycerides, mixed lipids",
+  "note": "US brand Tricor.",
+  "deckBrand": "Tricor",
+  "deckClass": "Fibrate",
+  "img": "/img/tricor.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Lipidil Supra",
+    "pron": "LIP-ih-dil SOO-prah",
+    "tts": "Lipidil Supra"
+   },
+   {
+    "name": "Lipidil EZ",
+    "pron": "LIP-ih-dil E-Z",
+    "tts": "Lipidil E Z"
+   }
+  ]
+ },
+ {
+  "id": "zetia",
+  "generic": "ezetimibe",
+  "brands": "Ezetrol",
+  "family": "lipid",
+  "cls": "Other lipid drugs",
+  "pron": "e-ZET-i-mibe",
+  "action": "Blocks cholesterol absorption in the gut.",
+  "uses": "High cholesterol (often with a statin)",
+  "note": "US brand Zetia; Canada Ezetrol.",
+  "deckBrand": "Zetia",
+  "deckClass": "Cholesterol absorption inhibitor",
+  "img": "/img/zetia.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Ezetrol",
+    "pron": "EZ-eh-trol",
+    "tts": "Ezetrol"
+   }
+  ]
+ },
+ {
+  "id": "coumadin",
+  "generic": "warfarin",
+  "brands": "Coumadin (discontinued 2020); generic Taro-Warfarin",
+  "family": "blood",
+  "cls": "Blood thinners",
+  "pron": "WAR-far-in",
+  "action": "Blocks vitamin K recycling so fewer clotting factors are made.",
+  "uses": "Prevent/treat clots: AFib, DVT/PE, mechanical valves",
+  "note": "INR monitoring; many drug and food (vitamin K) interactions.",
+  "deckBrand": "Coumadin",
+  "deckClass": "Vitamin K antagonist",
+  "img": "/img/coumadin.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:RECALLED_%E2%80%93_Warfarin_2_mg_Tablets_(9070553592).jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Coumadin",
+    "pron": "KOO-mah-din",
+    "tts": "Coumadin"
+   },
+   {
+    "name": "Taro-Warfarin",
+    "pron": "TAIR-oh WOR-far-in",
+    "tts": "Taro Warfarin"
+   }
+  ]
+ },
+ {
+  "id": "eliquis",
+  "generic": "apixaban",
+  "brands": "Eliquis",
+  "family": "blood",
+  "cls": "Blood thinners",
+  "pron": "a-PIX-a-ban",
+  "action": "Directly blocks clotting factor Xa.",
+  "uses": "Stroke prevention in AFib, DVT/PE treatment & prevention",
+  "note": "",
+  "deckBrand": "Eliquis",
+  "deckClass": "Anticoagulant",
+  "img": "/img/eliquis.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Eliquis",
+    "pron": "EL-ih-kwis",
+    "tts": "ell ih kwis"
+   }
+  ]
+ },
+ {
+  "id": "xarelto",
+  "generic": "rivaroxaban",
+  "brands": "Xarelto",
+  "family": "blood",
+  "cls": "Blood thinners",
+  "pron": "riv-a-ROX-a-ban",
+  "action": "Directly blocks clotting factor Xa.",
+  "uses": "Stroke prevention in AFib, DVT/PE",
+  "note": "Higher doses taken with food.",
+  "deckBrand": "Xarelto",
+  "deckClass": "DOAC",
+  "img": "/img/xarelto.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Rivaroxaban_(Xarelto%C2%AE)_tablets.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Xarelto",
+    "pron": "zah-REL-toh",
+    "tts": "zuh relto"
+   }
+  ]
+ },
+ {
+  "id": "plavix",
+  "generic": "clopidogrel",
+  "brands": "Plavix",
+  "family": "blood",
+  "cls": "Blood thinners",
+  "pron": "kloh-PID-oh-grel",
+  "action": "Stops platelets from sticking together.",
+  "uses": "Prevent heart attack/stroke, after stents",
+  "note": "",
+  "deckBrand": "Plavix",
+  "deckClass": "Antiplatelet",
+  "img": "/img/plavix.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Clopidogrel_1.jpg",
+  "imgLic": "CC0",
+  "brandList": [
+   {
+    "name": "Plavix",
+    "pron": "PLAV-iks",
+    "tts": "Plavix"
+   }
+  ]
+ },
+ {
+  "id": "aspir-low",
+  "generic": "acetylsalicylic acid (ASA)",
+  "brands": "Aspirin 81 mg, Entrophen, Rivasol",
+  "family": "blood",
+  "cls": "Blood thinners",
+  "pron": "a-SEE-til-sal-i-SIL-ik AS-id",
+  "action": "Low dose: blocks platelet COX permanently so clots form less; high dose: pain/fever relief.",
+  "uses": "Heart attack/stroke prevention (81 mg); pain, fever",
+  "note": "In Canada called ASA. Ecotrin is US.",
+  "deckBrand": "Aspir-Low, Ecotrin",
+  "deckClass": "NSAID",
+  "img": "/img/aspir_low.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Aspirin",
+    "pron": "AS-prin",
+    "tts": "Aspirin"
+   },
+   {
+    "name": "Entrophen",
+    "pron": "EN-troh-fen",
+    "tts": "Entrophen"
+   },
+   {
+    "name": "Rivasol",
+    "pron": "RIV-ah-sol",
+    "tts": "Rivasol"
+   }
+  ]
+ },
+ {
+  "id": "glucophage",
+  "generic": "metformin",
+  "brands": "Glucophage, Glumetza",
+  "family": "dmoral",
+  "cls": "Oral diabetes drugs",
+  "pron": "met-FOR-min",
+  "action": "Tells the liver to make less sugar and helps muscles use insulin.",
+  "uses": "Type 2 diabetes (first-line)",
+  "note": "Take with meals to reduce stomach upset.",
+  "deckBrand": "Glucophage",
+  "deckClass": "Biguanide",
+  "img": "/img/glucophage.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Metformin_500mg_Tablets.jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Glucophage",
+    "pron": "GLOO-koh-fahzh",
+    "tts": "glue co faj"
+   },
+   {
+    "name": "Glumetza",
+    "pron": "gloo-MET-zah",
+    "tts": "Glumetza"
+   }
+  ]
+ },
+ {
+  "id": "amaryl",
+  "generic": "glimepiride",
+  "brands": "Amaryl",
+  "family": "dmoral",
+  "cls": "Oral diabetes drugs",
+  "pron": "glye-MEP-i-ride",
+  "action": "Sulfonylurea: squeezes more insulin out of the pancreas.",
+  "uses": "Type 2 diabetes",
+  "note": "Can cause low blood sugar.",
+  "deckBrand": "Amaryl",
+  "deckClass": "Sulfonylurea",
+  "img": "/img/amaryl.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Amaryl",
+    "pron": "AM-ah-ril",
+    "tts": "Amaryl"
+   }
+  ]
+ },
+ {
+  "id": "micronase",
+  "generic": "glyburide",
+  "brands": "Diabeta",
+  "family": "dmoral",
+  "cls": "Oral diabetes drugs",
+  "pron": "GLYE-byoor-ide",
+  "action": "Sulfonylurea: makes the pancreas release more insulin.",
+  "uses": "Type 2 diabetes",
+  "note": "Canada brand Diabeta; Micronase is US.",
+  "deckBrand": "Micronase or DiaBeta",
+  "deckClass": "Sulfonylurea",
+  "img": "/img/micronase.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Diabeta",
+    "pron": "dy-ah-BAY-tah",
+    "tts": "Diabeta"
+   }
+  ]
+ },
+ {
+  "id": "glucotrol",
+  "generic": "glipizide",
+  "brands": "Glucotrol (US; not marketed in Canada)",
+  "family": "dmoral",
+  "cls": "Oral diabetes drugs",
+  "pron": "GLIP-i-zide",
+  "action": "Sulfonylurea: makes the pancreas release more insulin.",
+  "uses": "Type 2 diabetes",
+  "note": "Not marketed in Canada; gliclazide (Diamicron) is the Canadian equivalent.",
+  "deckBrand": "Glucotrol",
+  "deckClass": "Sulfonylurea",
+  "img": "/img/glucotrol.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Glucotrol",
+    "pron": "GLOO-koh-trol",
+    "tts": "Glucotrol"
+   }
+  ]
+ },
+ {
+  "id": "actos",
+  "generic": "pioglitazone",
+  "brands": "Actos",
+  "family": "dmoral",
+  "cls": "Oral diabetes drugs",
+  "pron": "pye-oh-GLI-ta-zone",
+  "action": "Makes fat and muscle cells more sensitive to insulin (TZD).",
+  "uses": "Type 2 diabetes",
+  "note": "Can cause fluid retention.",
+  "deckBrand": "Actos",
+  "deckClass": "Thiazolidinedione",
+  "img": "/img/actos.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Actos",
+    "pron": "AK-tohs",
+    "tts": "Actos"
+   }
+  ]
+ },
+ {
+  "id": "januvia",
+  "generic": "sitagliptin",
+  "brands": "Januvia",
+  "family": "dmoral",
+  "cls": "Oral diabetes drugs",
+  "pron": "sit-a-GLIP-tin",
+  "action": "DPP-4 inhibitor: keeps the gut's incretin hormones active longer so more insulin is released after meals.",
+  "uses": "Type 2 diabetes",
+  "note": "",
+  "deckBrand": "Januvia",
+  "deckClass": "DPP-4 inhibitor",
+  "img": "/img/januvia.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Xelevia_Sitagliptin_phosphate1.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Januvia",
+    "pron": "jah-NOO-vee-ah",
+    "tts": "Januvia"
+   }
+  ]
+ },
+ {
+  "id": "janumet",
+  "generic": "sitagliptin / metformin",
+  "brands": "Janumet, Janumet XR",
+  "family": "dmoral",
+  "cls": "Oral diabetes drugs",
+  "pron": "sit-a-GLIP-tin + met-FOR-min",
+  "action": "DPP-4 inhibitor + metformin combination.",
+  "uses": "Type 2 diabetes",
+  "note": "",
+  "deckBrand": "Janumet",
+  "deckClass": "Biguanide/DPP-4 inhibitor",
+  "img": "/img/janumet.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Janumet",
+    "pron": "JAN-yoo-met",
+    "tts": "Janumet"
+   },
+   {
+    "name": "Janumet XR",
+    "pron": "JAN-yoo-met X-R",
+    "tts": "Janumet X R"
+   }
+  ]
+ },
+ {
+  "id": "jardiance",
+  "generic": "empagliflozin",
+  "brands": "Jardiance",
+  "family": "dmoral",
+  "cls": "Oral diabetes drugs",
+  "pron": "em-pa-gli-FLOE-zin",
+  "action": "SGLT2 inhibitor: kidneys pee out extra sugar.",
+  "uses": "Type 2 diabetes, heart failure, kidney disease",
+  "note": "Stay hydrated; genital hygiene.",
+  "deckBrand": "Jardiance",
+  "deckClass": "Antidiabetic",
+  "img": "/img/jardiance.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Jardiance",
+    "pron": "jar-DEE-ahns",
+    "tts": "jar dee ahns"
+   }
+  ]
+ },
+ {
+  "id": "ozempic",
+  "generic": "semaglutide",
+  "brands": "Ozempic (also Rybelsus tablet, Wegovy)",
+  "family": "glp1",
+  "cls": "GLP-1 agonists",
+  "pron": "sem-a-GLOO-tide",
+  "action": "GLP-1 agonist: boosts insulin after meals, slows stomach emptying, reduces appetite.",
+  "uses": "Type 2 diabetes; weight (Wegovy)",
+  "note": "Once-weekly pen; store unopened pens in fridge.",
+  "deckBrand": "Ozempic",
+  "deckClass": "GLP-1 receptor agonist",
+  "img": "/img/ozempic.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Rybelsus",
+    "pron": "ry-BEL-sus",
+    "tts": "Rybelsus"
+   },
+   {
+    "name": "Wegovy",
+    "pron": "weh-GOH-vee",
+    "tts": "weh go vee"
+   },
+   {
+    "name": "Ozempic",
+    "pron": "oh-ZEM-pik",
+    "tts": "Ozempic"
+   }
+  ]
+ },
+ {
+  "id": "victoza",
+  "generic": "liraglutide",
+  "brands": "Victoza (Saxenda for weight)",
+  "family": "glp1",
+  "cls": "GLP-1 agonists",
+  "pron": "lir-a-GLOO-tide",
+  "action": "GLP-1 agonist: more insulin after meals, less appetite.",
+  "uses": "Type 2 diabetes",
+  "note": "Once-daily pen.",
+  "deckBrand": "Victoza",
+  "deckClass": "GLP-1 receptor agonist",
+  "img": "/img/victoza.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Saxenda_Injection_(Liraglutide)_set_in_24mg_on_hand.jpg",
+  "imgLic": "CC BY 3.0",
+  "brandList": [
+   {
+    "name": "Victoza",
+    "pron": "vik-TOH-zah",
+    "tts": "Victoza"
+   }
+  ]
+ },
+ {
+  "id": "trulicity",
+  "generic": "dulaglutide",
+  "brands": "Trulicity",
+  "family": "glp1",
+  "cls": "GLP-1 agonists",
+  "pron": "doo-la-GLOO-tide",
+  "action": "GLP-1 agonist: more insulin after meals, less appetite.",
+  "uses": "Type 2 diabetes",
+  "note": "Once-weekly pen.",
+  "deckBrand": "Trulicity",
+  "deckClass": "Antidiabetic",
+  "img": "/img/trulicity.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Trulicity",
+    "pron": "troo-LIS-ih-tee",
+    "tts": "true liss ih tee"
+   }
+  ]
+ },
+ {
+  "id": "humalog",
+  "generic": "insulin lispro",
+  "brands": "Humalog, Admelog",
+  "family": "insulin",
+  "cls": "Insulins",
+  "pron": "IN-su-lin LYE-sproe",
+  "action": "Rapid-acting insulin: covers a meal's sugar.",
+  "uses": "Diabetes (mealtime)",
+  "note": "Inject 0-15 min before meals.",
+  "deckBrand": "Humalog",
+  "deckClass": "Insulin",
+  "img": "/img/humalog.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Humalog",
+    "pron": "HYOO-mah-log",
+    "tts": "Humalog"
+   },
+   {
+    "name": "Admelog",
+    "pron": "AD-meh-log",
+    "tts": "Admelog"
+   }
+  ]
+ },
+ {
+  "id": "novolog",
+  "generic": "insulin aspart",
+  "brands": "NovoRapid, Fiasp",
+  "family": "insulin",
+  "cls": "Insulins",
+  "pron": "IN-su-lin AS-part",
+  "action": "Rapid-acting insulin for meals.",
+  "uses": "Diabetes (mealtime)",
+  "note": "US brand NovoLog; Canada NovoRapid.",
+  "deckBrand": "Novolog",
+  "deckClass": "Insulin",
+  "img": "/img/novolog.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "NovoRapid",
+    "pron": "NOH-voh-RAP-id",
+    "tts": "NovoRapid"
+   },
+   {
+    "name": "Fiasp",
+    "pron": "FY-asp",
+    "tts": "fye asp"
+   }
+  ]
+ },
+ {
+  "id": "humulin-n",
+  "generic": "insulin NPH (isophane)",
+  "brands": "Humulin N, Novolin ge NPH",
+  "family": "insulin",
+  "cls": "Insulins",
+  "pron": "IN-su-lin N-P-H",
+  "action": "Intermediate-acting (cloudy) insulin; lasts about half a day.",
+  "uses": "Diabetes (basal)",
+  "note": "Roll gently to mix before use.",
+  "deckBrand": "Humulin N",
+  "deckClass": "Insulin",
+  "img": "/img/humulin_n.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Humulin N",
+    "pron": "HYOO-myoo-lin N",
+    "tts": "Humulin N"
+   },
+   {
+    "name": "Novolin ge NPH",
+    "pron": "NOH-voh-lin G-E N-P-H",
+    "tts": "Novolin G E N P H"
+   }
+  ]
+ },
+ {
+  "id": "lantus",
+  "generic": "insulin glargine",
+  "brands": "Lantus, Basaglar, Toujeo",
+  "family": "insulin",
+  "cls": "Insulins",
+  "pron": "IN-su-lin GLAR-jeen",
+  "action": "Long-acting basal insulin, steady for ~24 h.",
+  "uses": "Diabetes (basal, once daily)",
+  "note": "",
+  "deckBrand": "Lantus",
+  "deckClass": "Insulin",
+  "img": "/img/lantus.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Lantus",
+    "pron": "LAN-tus",
+    "tts": "Lantus"
+   },
+   {
+    "name": "Basaglar",
+    "pron": "BAY-sah-glar",
+    "tts": "Basaglar"
+   },
+   {
+    "name": "Toujeo",
+    "pron": "TOO-jee-oh",
+    "tts": "too jee oh"
+   }
+  ]
+ },
+ {
+  "id": "levemir",
+  "generic": "insulin detemir",
+  "brands": "Levemir",
+  "family": "insulin",
+  "cls": "Insulins",
+  "pron": "IN-su-lin DE-te-mir",
+  "action": "Long-acting basal insulin.",
+  "uses": "Diabetes (basal)",
+  "note": "Being discontinued globally.",
+  "deckBrand": "Levemir",
+  "deckClass": "Insulin",
+  "img": "/img/levemir.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Levemir",
+    "pron": "LEV-eh-meer",
+    "tts": "lev eh meer"
+   }
+  ]
+ },
+ {
+  "id": "tresiba",
+  "generic": "insulin degludec",
+  "brands": "Tresiba",
+  "family": "insulin",
+  "cls": "Insulins",
+  "pron": "IN-su-lin de-GLOO-dek",
+  "action": "Ultra-long-acting basal insulin (~42 h).",
+  "uses": "Diabetes (basal)",
+  "note": "",
+  "deckBrand": "Tresiba",
+  "deckClass": "Insulin (long acting)",
+  "img": "/img/tresiba.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Tresiba",
+    "pron": "treh-SEE-bah",
+    "tts": "treh see ba"
+   }
+  ]
+ },
+ {
+  "id": "celexa",
+  "generic": "citalopram",
+  "brands": "Celexa",
+  "family": "ssri",
+  "cls": "SSRIs",
+  "pron": "sye-TAL-oh-pram",
+  "action": "Blocks serotonin reuptake so more serotonin stays between nerve cells.",
+  "uses": "Depression, anxiety",
+  "note": "",
+  "deckBrand": "Celexa",
+  "deckClass": "SSRI",
+  "img": "/img/celexa.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Citalopram_film-coated_tablets.jpg",
+  "imgLic": "CC BY 3.0",
+  "brandList": [
+   {
+    "name": "Celexa",
+    "pron": "seh-LEK-sah",
+    "tts": "seh lex a"
+   }
+  ]
+ },
+ {
+  "id": "lexapro",
+  "generic": "escitalopram",
+  "brands": "Cipralex",
+  "family": "ssri",
+  "cls": "SSRIs",
+  "pron": "es-sye-TAL-oh-pram",
+  "action": "Blocks serotonin reuptake.",
+  "uses": "Depression, anxiety",
+  "note": "US brand Lexapro; Canada Cipralex.",
+  "deckBrand": "Lexapro",
+  "deckClass": "SSRI",
+  "img": "/img/lexapro.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Escitalopram_20mg_Filmtabletten.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Cipralex",
+    "pron": "SIP-rah-leks",
+    "tts": "sip ra lex"
+   }
+  ]
+ },
+ {
+  "id": "paxil",
+  "generic": "paroxetine",
+  "brands": "Paxil, Paxil CR",
+  "family": "ssri",
+  "cls": "SSRIs",
+  "pron": "pa-ROX-e-teen",
+  "action": "Blocks serotonin reuptake.",
+  "uses": "Depression, anxiety, panic, OCD",
+  "note": "",
+  "deckBrand": "Paxil",
+  "deckClass": "SSRI",
+  "img": "/img/paxil.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Paroxetine_pill.jpg",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": [
+   {
+    "name": "Paxil",
+    "pron": "PAK-sil",
+    "tts": "Paxil"
+   },
+   {
+    "name": "Paxil CR",
+    "pron": "PAK-sil C-R",
+    "tts": "Paxil C R"
+   }
+  ]
+ },
+ {
+  "id": "prozac",
+  "generic": "fluoxetine",
+  "brands": "Prozac",
+  "family": "ssri",
+  "cls": "SSRIs",
+  "pron": "floo-OX-e-teen",
+  "action": "Blocks serotonin reuptake; very long-lasting.",
+  "uses": "Depression, OCD, bulimia, panic",
+  "note": "",
+  "deckBrand": "Prozac",
+  "deckClass": "SSRI",
+  "img": "/img/prozac.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Fluoxetine_Lannacher_20_capsules_of_20_mg.jpg",
+  "imgLic": "CC BY 4.0",
+  "brandList": [
+   {
+    "name": "Prozac",
+    "pron": "PROH-zak",
+    "tts": "Prozac"
+   }
+  ]
+ },
+ {
+  "id": "zoloft",
+  "generic": "sertraline",
+  "brands": "Zoloft",
+  "family": "ssri",
+  "cls": "SSRIs",
+  "pron": "SER-tra-leen",
+  "action": "Blocks serotonin reuptake.",
+  "uses": "Depression, anxiety, PTSD, OCD",
+  "note": "",
+  "deckBrand": "Zoloft",
+  "deckClass": "SSRI",
+  "img": "/img/zoloft.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Sertraline-50mg-multilab.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Zoloft",
+    "pron": "ZOH-loft",
+    "tts": "Zoloft"
+   }
+  ]
+ },
+ {
+  "id": "cymbalta",
+  "generic": "duloxetine",
+  "brands": "Cymbalta",
+  "family": "antidep",
+  "cls": "Other antidepressants (SNRI, TCA, atypical)",
+  "pron": "doo-LOX-e-teen",
+  "action": "SNRI: boosts serotonin and norepinephrine.",
+  "uses": "Depression, anxiety, nerve pain, fibromyalgia",
+  "note": "",
+  "deckBrand": "Cymbalta",
+  "deckClass": "SNRI",
+  "img": "/img/cymbalta.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Duloxetine(Cymbalta)20mgCap.jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Cymbalta",
+    "pron": "sim-BAL-tah",
+    "tts": "Cymbalta"
+   }
+  ]
+ },
+ {
+  "id": "effexor",
+  "generic": "venlafaxine",
+  "brands": "Effexor XR",
+  "family": "antidep",
+  "cls": "Other antidepressants (SNRI, TCA, atypical)",
+  "pron": "VEN-la-fax-een",
+  "action": "SNRI: boosts serotonin and norepinephrine.",
+  "uses": "Depression, anxiety, panic",
+  "note": "Don't stop abruptly.",
+  "deckBrand": "Effexor",
+  "deckClass": "SNRI",
+  "img": "/img/effexor.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:RECALLED_%E2%80%93_Venlafaxine_HCl_150_mg_extended-release_capsules_(13126806933).jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Effexor XR",
+    "pron": "eh-FEK-sor X-R",
+    "tts": "Effexor X R"
+   }
+  ]
+ },
+ {
+  "id": "pristiq",
+  "generic": "desvenlafaxine",
+  "brands": "Pristiq",
+  "family": "antidep",
+  "cls": "Other antidepressants (SNRI, TCA, atypical)",
+  "pron": "des-ven-la-FAX-een",
+  "action": "SNRI: boosts serotonin and norepinephrine.",
+  "uses": "Depression",
+  "note": "",
+  "deckBrand": "Pristiq",
+  "deckClass": "SNRI",
+  "img": "/img/pristiq.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Pristiq",
+    "pron": "PRIS-tik",
+    "tts": "priss tick"
+   }
+  ]
+ },
+ {
+  "id": "desyrel",
+  "generic": "trazodone",
+  "brands": "Desyrel (discontinued); generics",
+  "family": "antidep",
+  "cls": "Other antidepressants (SNRI, TCA, atypical)",
+  "pron": "TRAZ-oh-done",
+  "action": "Blocks serotonin 5-HT2 receptors and reuptake; sedating.",
+  "uses": "Insomnia (low dose), depression",
+  "note": "",
+  "deckBrand": "Desyrel",
+  "deckClass": "Serotonin reuptake inhibitor",
+  "img": "/img/desyrel.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Desyrel",
+    "pron": "DEZ-ih-rel",
+    "tts": "dez ih rel"
+   }
+  ]
+ },
+ {
+  "id": "remeron",
+  "generic": "mirtazapine",
+  "brands": "Remeron, Remeron RD",
+  "family": "antidep",
+  "cls": "Other antidepressants (SNRI, TCA, atypical)",
+  "pron": "mir-TAZ-a-peen",
+  "action": "Boosts serotonin and norepinephrine release; sedating, increases appetite.",
+  "uses": "Depression, sleep, appetite",
+  "note": "",
+  "deckBrand": "Remeron",
+  "deckClass": "Antidepressant",
+  "img": "/img/remeron.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Polish_Mirzaten_(mirtazapine)_tablets,_30_mg.jpg",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": [
+   {
+    "name": "Remeron",
+    "pron": "REM-er-on",
+    "tts": "Remeron"
+   },
+   {
+    "name": "Remeron RD",
+    "pron": "REM-er-on R-D",
+    "tts": "Remeron R D"
+   }
+  ]
+ },
+ {
+  "id": "wellbutrin-xl",
+  "generic": "bupropion",
+  "brands": "Wellbutrin XL, Zyban",
+  "family": "antidep",
+  "cls": "Other antidepressants (SNRI, TCA, atypical)",
+  "pron": "byoo-PROE-pee-on",
+  "action": "Boosts dopamine and norepinephrine (NDRI).",
+  "uses": "Depression, smoking cessation (Zyban)",
+  "note": "No sexual side effects; avoid in seizure disorders.",
+  "deckBrand": "Wellbutrin XL",
+  "deckClass": "Antidepressant",
+  "img": "/img/wellbutrin_xl.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Bupropion-zyban.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Wellbutrin XL",
+    "pron": "wel-BYOO-trin X-L",
+    "tts": "Wellbutrin X L"
+   },
+   {
+    "name": "Zyban",
+    "pron": "ZY-ban",
+    "tts": "zye ban"
+   }
+  ]
+ },
+ {
+  "id": "elavil",
+  "generic": "amitriptyline",
+  "brands": "Elavil (discontinued); generics",
+  "family": "antidep",
+  "cls": "Other antidepressants (SNRI, TCA, atypical)",
+  "pron": "a-mee-TRIP-ti-leen",
+  "action": "Tricyclic: blocks serotonin/norepinephrine reuptake; sedating.",
+  "uses": "Nerve pain, migraine prevention, sleep, depression",
+  "note": "",
+  "deckBrand": "Elavil",
+  "deckClass": "TCA",
+  "img": "/img/elavil.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Amitriptyline_Nycomed.JPG",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Elavil",
+    "pron": "EL-ah-vil",
+    "tts": "Elavil"
+   }
+  ]
+ },
+ {
+  "id": "pamelor",
+  "generic": "nortriptyline",
+  "brands": "Aventyl",
+  "family": "antidep",
+  "cls": "Other antidepressants (SNRI, TCA, atypical)",
+  "pron": "nor-TRIP-ti-leen",
+  "action": "Tricyclic: blocks norepinephrine/serotonin reuptake.",
+  "uses": "Nerve pain, depression",
+  "note": "US brand Pamelor; Canada Aventyl.",
+  "deckBrand": "Pamelor",
+  "deckClass": "TCA",
+  "img": "/img/pamelor.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Nortriptyline_HCL_capsules_-_50mg_and_25mg.JPG",
+  "imgLic": "CC0",
+  "brandList": [
+   {
+    "name": "Aventyl",
+    "pron": "ah-VEN-til",
+    "tts": "Aventyl"
+   }
+  ]
+ },
+ {
+  "id": "ativan",
+  "generic": "lorazepam",
+  "brands": "Ativan",
+  "family": "benzo",
+  "cls": "Anxiety & sleep (benzos & more)",
+  "pron": "lor-AZ-e-pam",
+  "action": "Enhances GABA, the brain's calming signal.",
+  "uses": "Anxiety, sedation, seizures",
+  "note": "Controlled (targeted) substance.",
+  "deckBrand": "Ativan",
+  "deckClass": "Benzodiazepine",
+  "img": "/img/ativan.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Ativan",
+    "pron": "AT-ih-van",
+    "tts": "Ativan"
+   }
+  ]
+ },
+ {
+  "id": "klonopin",
+  "generic": "clonazepam",
+  "brands": "Rivotril",
+  "family": "benzo",
+  "cls": "Anxiety & sleep (benzos & more)",
+  "pron": "kloe-NAZ-e-pam",
+  "action": "Enhances GABA; long-acting.",
+  "uses": "Seizures, panic disorder",
+  "note": "US brand Klonopin; Canada Rivotril.",
+  "deckBrand": "Klonopin",
+  "deckClass": "Benzodiazepine",
+  "img": "/img/klonopin.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Clonazepam_in_blister_pack.jpg",
+  "imgLic": "CC0",
+  "brandList": [
+   {
+    "name": "Rivotril",
+    "pron": "RIV-oh-tril",
+    "tts": "Rivotril"
+   }
+  ]
+ },
+ {
+  "id": "restoril",
+  "generic": "temazepam",
+  "brands": "Restoril",
+  "family": "benzo",
+  "cls": "Anxiety & sleep (benzos & more)",
+  "pron": "te-MAZ-e-pam",
+  "action": "Enhances GABA to promote sleep.",
+  "uses": "Insomnia (short term)",
+  "note": "",
+  "deckBrand": "Restoril",
+  "deckClass": "Benzodiazepine",
+  "img": "/img/restoril.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Temazepam_10mg_tablets-1.jpg",
+  "imgLic": "CC BY 2.0",
+  "brandList": [
+   {
+    "name": "Restoril",
+    "pron": "RES-tor-il",
+    "tts": "Restoril"
+   }
+  ]
+ },
+ {
+  "id": "valium",
+  "generic": "diazepam",
+  "brands": "Valium",
+  "family": "benzo",
+  "cls": "Anxiety & sleep (benzos & more)",
+  "pron": "dye-AZ-e-pam",
+  "action": "Enhances GABA; long-acting.",
+  "uses": "Anxiety, muscle spasm, alcohol withdrawal",
+  "note": "",
+  "deckBrand": "Valium",
+  "deckClass": "Benzodiazepine",
+  "img": "/img/valium.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Diazepam_tablets.jpeg",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": [
+   {
+    "name": "Valium",
+    "pron": "VAL-ee-um",
+    "tts": "Valium"
+   }
+  ]
+ },
+ {
+  "id": "xanax",
+  "generic": "alprazolam",
+  "brands": "Xanax, Xanax TS",
+  "family": "benzo",
+  "cls": "Anxiety & sleep (benzos & more)",
+  "pron": "al-PRAY-zoe-lam",
+  "action": "Enhances GABA; fast-acting.",
+  "uses": "Anxiety, panic disorder",
+  "note": "",
+  "deckBrand": "Xanax",
+  "deckClass": "Benzodiazepine",
+  "img": "/img/xanax.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Alprazolam_Tablets_China.jpg",
+  "imgLic": "CC0",
+  "brandList": [
+   {
+    "name": "Xanax",
+    "pron": "ZAN-aks",
+    "tts": "zan ax"
+   },
+   {
+    "name": "Xanax TS",
+    "pron": "ZAN-aks T-S",
+    "tts": "zan ax TS"
+   }
+  ]
+ },
+ {
+  "id": "buspar",
+  "generic": "buspirone",
+  "brands": "BuSpar (discontinued); generics",
+  "family": "benzo",
+  "cls": "Anxiety & sleep (benzos & more)",
+  "pron": "byoo-SPYE-rone",
+  "action": "Partial agonist at serotonin 5-HT1A receptors; not a benzo, not habit-forming.",
+  "uses": "Generalized anxiety",
+  "note": "Takes 2-4 weeks to work.",
+  "deckBrand": "Buspar",
+  "deckClass": "5-HT1A receptor partial agonist",
+  "img": "/img/buspar.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "BuSpar",
+    "pron": "BYOO-spar",
+    "tts": "byoo spar"
+   }
+  ]
+ },
+ {
+  "id": "ambien",
+  "generic": "zolpidem",
+  "brands": "Sublinox",
+  "family": "benzo",
+  "cls": "Anxiety & sleep (benzos & more)",
+  "pron": "ZOLE-pi-dem",
+  "action": "'Z-drug': acts on the GABA-A benzodiazepine site to induce sleep.",
+  "uses": "Insomnia (short term)",
+  "note": "US brand Ambien; Canada Sublinox (sublingual).",
+  "deckBrand": "Ambien",
+  "deckClass": "Gamma-aminobutyric acid agonist",
+  "img": "/img/ambien.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Sublinox",
+    "pron": "SUB-lih-noks",
+    "tts": "Sublinox"
+   }
+  ]
+ },
+ {
+  "id": "abilify",
+  "generic": "aripiprazole",
+  "brands": "Abilify, Abilify Maintena",
+  "family": "psych",
+  "cls": "Antipsychotics & mood stabilizers",
+  "pron": "air-i-PIP-ra-zole",
+  "action": "Atypical antipsychotic: partial dopamine agonist, balances dopamine and serotonin.",
+  "uses": "Schizophrenia, bipolar, add-on for depression",
+  "note": "",
+  "deckBrand": "Abilify",
+  "deckClass": "Antipsychotic",
+  "img": "/img/abilify.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Abilify",
+    "pron": "ah-BIL-ih-fy",
+    "tts": "Abilify"
+   },
+   {
+    "name": "Abilify Maintena",
+    "pron": "ah-BIL-ih-fy mayn-TEN-ah",
+    "tts": "Abilify Maintena"
+   }
+  ]
+ },
+ {
+  "id": "haldol",
+  "generic": "haloperidol",
+  "brands": "Haldol (discontinued oral); generics",
+  "family": "psych",
+  "cls": "Antipsychotics & mood stabilizers",
+  "pron": "ha-loe-PER-i-dol",
+  "action": "Typical antipsychotic: strongly blocks dopamine D2.",
+  "uses": "Schizophrenia, delirium, Tourette's",
+  "note": "",
+  "deckBrand": "Haldol",
+  "deckClass": "Antipsychotic",
+  "img": "/img/haldol.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Haloperidol_10_MG_Oral_Tablet.jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Haldol",
+    "pron": "HAL-dol",
+    "tts": "Haldol"
+   }
+  ]
+ },
+ {
+  "id": "risperdal",
+  "generic": "risperidone",
+  "brands": "Risperdal, Risperdal Consta",
+  "family": "psych",
+  "cls": "Antipsychotics & mood stabilizers",
+  "pron": "ris-PER-i-done",
+  "action": "Atypical: blocks dopamine D2 and serotonin 5-HT2A.",
+  "uses": "Schizophrenia, bipolar",
+  "note": "",
+  "deckBrand": "Risperdal",
+  "deckClass": "Antipsychotic",
+  "img": "/img/risperdal.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Risperdal_risperidone_tablets.jpg",
+  "imgLic": "CC0",
+  "brandList": [
+   {
+    "name": "Risperdal",
+    "pron": "RIS-per-dal",
+    "tts": "Risperdal"
+   },
+   {
+    "name": "Risperdal Consta",
+    "pron": "RIS-per-dal KON-stah",
+    "tts": "Risperdal Consta"
+   }
+  ]
+ },
+ {
+  "id": "seroquel",
+  "generic": "quetiapine",
+  "brands": "Seroquel, Seroquel XR",
+  "family": "psych",
+  "cls": "Antipsychotics & mood stabilizers",
+  "pron": "kwe-TYE-a-peen",
+  "action": "Atypical: blocks dopamine and serotonin; sedating.",
+  "uses": "Schizophrenia, bipolar, add-on depression",
+  "note": "",
+  "deckBrand": "Seroquel",
+  "deckClass": "Antipsychotic",
+  "img": "/img/seroquel.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Quetiapine_Fumarate_50mg_tablets.JPG",
+  "imgLic": "CC0",
+  "brandList": [
+   {
+    "name": "Seroquel",
+    "pron": "SAIR-oh-kwel",
+    "tts": "sair oh kwel"
+   },
+   {
+    "name": "Seroquel XR",
+    "pron": "SAIR-oh-kwel X-R",
+    "tts": "sair oh kwel XR"
+   }
+  ]
+ },
+ {
+  "id": "lithobid",
+  "generic": "lithium carbonate",
+  "brands": "Carbolith, Lithane",
+  "family": "psych",
+  "cls": "Antipsychotics & mood stabilizers",
+  "pron": "LITH-ee-um",
+  "action": "Mood stabilizer; exact mechanism unclear, steadies nerve signalling.",
+  "uses": "Bipolar disorder",
+  "note": "Narrow therapeutic index: blood levels, hydration. US brand Lithobid.",
+  "deckBrand": "Lithobid",
+  "deckClass": "Antimanic",
+  "img": "/img/lithobid.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Carbolith",
+    "pron": "KAR-boh-lith",
+    "tts": "Carbolith"
+   },
+   {
+    "name": "Lithane",
+    "pron": "LITH-ayn",
+    "tts": "Lithane"
+   }
+  ]
+ },
+ {
+  "id": "adderall-xr",
+  "generic": "amphetamine mixed salts",
+  "brands": "Adderall XR",
+  "family": "adhd",
+  "cls": "ADHD medications",
+  "pron": "am-FET-a-meen",
+  "action": "Releases dopamine and norepinephrine to improve focus.",
+  "uses": "ADHD",
+  "note": "Controlled; take in morning.",
+  "deckBrand": "Adderall XR",
+  "deckClass": "CNS stimulant",
+  "img": "/img/adderall_xr.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Adderall XR",
+    "pron": "AD-er-awl X-R",
+    "tts": "adder all XR"
+   }
+  ]
+ },
+ {
+  "id": "concerta",
+  "generic": "methylphenidate",
+  "brands": "Concerta, Ritalin, Biphentin, Foquest",
+  "family": "adhd",
+  "cls": "ADHD medications",
+  "pron": "meth-il-FEN-i-date",
+  "action": "Blocks dopamine/norepinephrine reuptake to improve focus.",
+  "uses": "ADHD",
+  "note": "",
+  "deckBrand": "Concerta",
+  "deckClass": "Central nervous system stimulant",
+  "img": "/img/concerta.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Concerta",
+    "pron": "kon-SER-tah",
+    "tts": "Concerta"
+   },
+   {
+    "name": "Ritalin",
+    "pron": "RIT-ah-lin",
+    "tts": "Ritalin"
+   },
+   {
+    "name": "Biphentin",
+    "pron": "by-FEN-tin",
+    "tts": "Biphentin"
+   },
+   {
+    "name": "Foquest",
+    "pron": "FOH-kwest",
+    "tts": "Foquest"
+   }
+  ]
+ },
+ {
+  "id": "focalin-xr",
+  "generic": "dexmethylphenidate",
+  "brands": "Focalin XR (US; not marketed in Canada)",
+  "family": "adhd",
+  "cls": "ADHD medications",
+  "pron": "dex-meth-il-FEN-i-date",
+  "action": "Active half of methylphenidate; boosts dopamine/norepinephrine.",
+  "uses": "ADHD",
+  "note": "Not marketed in Canada.",
+  "deckBrand": "Focalin XR",
+  "deckClass": "CNS stimulant",
+  "img": "/img/focalin_xr.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Focalin XR",
+    "pron": "FOH-kah-lin X-R",
+    "tts": "Focalin X R"
+   }
+  ]
+ },
+ {
+  "id": "vyvanse",
+  "generic": "lisdexamfetamine",
+  "brands": "Vyvanse",
+  "family": "adhd",
+  "cls": "ADHD medications",
+  "pron": "lis-dex-am-FET-a-meen",
+  "action": "Prodrug converted to dextroamphetamine; boosts dopamine/norepinephrine.",
+  "uses": "ADHD, binge-eating disorder",
+  "note": "",
+  "deckBrand": "Vyvanse",
+  "deckClass": "CNS stimulant",
+  "img": "/img/vyvanse.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Lisdexamfetamine_caps.jpg",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": [
+   {
+    "name": "Vyvanse",
+    "pron": "VY-vans",
+    "tts": "Vyvanse"
+   }
+  ]
+ },
+ {
+  "id": "strattera",
+  "generic": "atomoxetine",
+  "brands": "Strattera",
+  "family": "adhd",
+  "cls": "ADHD medications",
+  "pron": "AT-oh-mox-e-teen",
+  "action": "Non-stimulant: blocks norepinephrine reuptake.",
+  "uses": "ADHD",
+  "note": "Not a controlled substance.",
+  "deckBrand": "Strattera",
+  "deckClass": "Antistimulant",
+  "img": "/img/strattera.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Strattera",
+    "pron": "strah-TAIR-ah",
+    "tts": "Strattera"
+   }
+  ]
+ },
+ {
+  "id": "adipex",
+  "generic": "phentermine",
+  "brands": "Adipex-P (US); not marketed in Canada",
+  "family": "other",
+  "cls": "Other specialty drugs",
+  "pron": "FEN-ter-meen",
+  "action": "Stimulant that suppresses appetite.",
+  "uses": "Short-term obesity treatment",
+  "note": "Not marketed in Canada.",
+  "deckBrand": "Adipex",
+  "deckClass": "CNS stimulant",
+  "img": "/img/adipex.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Adipex-P",
+    "pron": "AD-ih-peks P",
+    "tts": "adi pex P"
+   }
+  ]
+ },
+ {
+  "id": "depakote-er",
+  "generic": "divalproex sodium",
+  "brands": "Epival",
+  "family": "epilepsy",
+  "cls": "Antiepileptics & nerve pain",
+  "pron": "dye-val-PROE-ex",
+  "action": "Raises GABA and calms overactive nerve firing.",
+  "uses": "Seizures, bipolar mania, migraine prevention",
+  "note": "US brand Depakote; Canada Epival. Avoid in pregnancy.",
+  "deckBrand": "Depakote ER",
+  "deckClass": "Neurologic",
+  "img": "/img/depakote_er.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Epival",
+    "pron": "EP-ih-val",
+    "tts": "Epival"
+   }
+  ]
+ },
+ {
+  "id": "dilantin",
+  "generic": "phenytoin",
+  "brands": "Dilantin",
+  "family": "epilepsy",
+  "cls": "Antiepileptics & nerve pain",
+  "pron": "FEN-i-toyn",
+  "action": "Blocks sodium channels so nerves can't fire too rapidly.",
+  "uses": "Seizures",
+  "note": "Narrow therapeutic index.",
+  "deckBrand": "Dilantin",
+  "deckClass": "Hydantoin",
+  "img": "/img/dilantin.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Dilantin",
+    "pron": "dy-LAN-tin",
+    "tts": "Dilantin"
+   }
+  ]
+ },
+ {
+  "id": "keppra",
+  "generic": "levetiracetam",
+  "brands": "Keppra",
+  "family": "epilepsy",
+  "cls": "Antiepileptics & nerve pain",
+  "pron": "lee-ve-tye-RA-se-tam",
+  "action": "Binds SV2A protein to calm nerve signal release.",
+  "uses": "Seizures",
+  "note": "",
+  "deckBrand": "Keppra",
+  "deckClass": "Antiepileptic",
+  "img": "/img/keppra.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Keppra",
+    "pron": "KEP-rah",
+    "tts": "Keppra"
+   }
+  ]
+ },
+ {
+  "id": "lamictal",
+  "generic": "lamotrigine",
+  "brands": "Lamictal",
+  "family": "epilepsy",
+  "cls": "Antiepileptics & nerve pain",
+  "pron": "la-MOE-tri-jeen",
+  "action": "Blocks sodium channels and glutamate release.",
+  "uses": "Seizures, bipolar depression prevention",
+  "note": "Report any rash right away.",
+  "deckBrand": "Lamictal",
+  "deckClass": "Antiepileptic",
+  "img": "/img/lamictal.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Lamotrigine_tablets_in_China.jpg",
+  "imgLic": "CC0",
+  "brandList": [
+   {
+    "name": "Lamictal",
+    "pron": "lah-MIK-tal",
+    "tts": "Lamictal"
+   }
+  ]
+ },
+ {
+  "id": "tegretol",
+  "generic": "carbamazepine",
+  "brands": "Tegretol, Tegretol CR",
+  "family": "epilepsy",
+  "cls": "Antiepileptics & nerve pain",
+  "pron": "kar-ba-MAZ-e-peen",
+  "action": "Blocks sodium channels.",
+  "uses": "Seizures, trigeminal neuralgia, bipolar",
+  "note": "Many interactions.",
+  "deckBrand": "Tegretol",
+  "deckClass": "Anticonvulsant",
+  "img": "/img/tegretol.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Polish_Neurotop_Retard_(carbamazepine)_tablets,_600_mg.jpg",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": [
+   {
+    "name": "Tegretol",
+    "pron": "TEG-reh-tol",
+    "tts": "Tegretol"
+   },
+   {
+    "name": "Tegretol CR",
+    "pron": "TEG-reh-tol C-R",
+    "tts": "Tegretol C R"
+   }
+  ]
+ },
+ {
+  "id": "topamax",
+  "generic": "topiramate",
+  "brands": "Topamax",
+  "family": "epilepsy",
+  "cls": "Antiepileptics & nerve pain",
+  "pron": "toe-PYRE-a-mate",
+  "action": "Multiple actions: blocks sodium channels, boosts GABA.",
+  "uses": "Seizures, migraine prevention",
+  "note": "Drink plenty of water.",
+  "deckBrand": "Topamax",
+  "deckClass": "Antiepileptic",
+  "img": "/img/topamax.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Topamax",
+    "pron": "TOH-pah-maks",
+    "tts": "Topamax"
+   }
+  ]
+ },
+ {
+  "id": "trileptal",
+  "generic": "oxcarbazepine",
+  "brands": "Trileptal",
+  "family": "epilepsy",
+  "cls": "Antiepileptics & nerve pain",
+  "pron": "ox-kar-BAZ-e-peen",
+  "action": "Blocks sodium channels.",
+  "uses": "Partial seizures",
+  "note": "",
+  "deckBrand": "Trileptal",
+  "deckClass": "Antiepileptic",
+  "img": "/img/trileptal.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Trileptal",
+    "pron": "try-LEP-tal",
+    "tts": "Trileptal"
+   }
+  ]
+ },
+ {
+  "id": "neurontin",
+  "generic": "gabapentin",
+  "brands": "Neurontin",
+  "family": "epilepsy",
+  "cls": "Antiepileptics & nerve pain",
+  "pron": "GA-ba-pen-tin",
+  "action": "Binds calcium channels on nerves to calm pain signals.",
+  "uses": "Nerve pain, seizures",
+  "note": "",
+  "deckBrand": "Neurontin",
+  "deckClass": "Neurologic",
+  "img": "/img/neurontin.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Gabapentin_capsule.jpg",
+  "imgLic": "CC BY 2.0",
+  "brandList": [
+   {
+    "name": "Neurontin",
+    "pron": "noo-RON-tin",
+    "tts": "Neurontin"
+   }
+  ]
+ },
+ {
+  "id": "lyrica",
+  "generic": "pregabalin",
+  "brands": "Lyrica",
+  "family": "epilepsy",
+  "cls": "Antiepileptics & nerve pain",
+  "pron": "pre-GAB-a-lin",
+  "action": "Binds calcium channels on nerves to calm pain signals.",
+  "uses": "Nerve pain, fibromyalgia",
+  "note": "",
+  "deckBrand": "Lyrica",
+  "deckClass": "GABA analogue",
+  "img": "/img/lyrica.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Pregabalin_tablets_with_100_mg_active_ingredient_in_a_pack_of_100.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Lyrica",
+    "pron": "LEER-ih-kah",
+    "tts": "leer ih ka"
+   }
+  ]
+ },
+ {
+  "id": "aricept",
+  "generic": "donepezil",
+  "brands": "Aricept",
+  "family": "neuro",
+  "cls": "Dementia, Parkinson's & migraine",
+  "pron": "doe-NEP-e-zil",
+  "action": "Blocks the enzyme that breaks down acetylcholine (memory messenger).",
+  "uses": "Alzheimer's dementia",
+  "note": "",
+  "deckBrand": "Aricept",
+  "deckClass": "Acetylcholinesterase inhibitor",
+  "img": "/img/aricept.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Aricept",
+    "pron": "AIR-ih-sept",
+    "tts": "Aricept"
+   }
+  ]
+ },
+ {
+  "id": "namenda",
+  "generic": "memantine",
+  "brands": "Ebixa",
+  "family": "neuro",
+  "cls": "Dementia, Parkinson's & migraine",
+  "pron": "MEM-an-teen",
+  "action": "Blocks NMDA receptors, protecting nerves from glutamate overload.",
+  "uses": "Moderate-severe Alzheimer's",
+  "note": "US brand Namenda; Canada Ebixa.",
+  "deckBrand": "Namenda",
+  "deckClass": "NMDA receptor antagonist",
+  "img": "/img/namenda.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Ebixa",
+    "pron": "eh-BIK-sah",
+    "tts": "eh bix a"
+   }
+  ]
+ },
+ {
+  "id": "requip",
+  "generic": "ropinirole",
+  "brands": "Requip",
+  "family": "neuro",
+  "cls": "Dementia, Parkinson's & migraine",
+  "pron": "roe-PIN-i-role",
+  "action": "Dopamine agonist: mimics dopamine in the brain.",
+  "uses": "Parkinson's, restless legs syndrome",
+  "note": "",
+  "deckBrand": "Requip",
+  "deckClass": "Dopamine agonist",
+  "img": "/img/requip.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Requip",
+    "pron": "REE-kwip",
+    "tts": "ree kwip"
+   }
+  ]
+ },
+ {
+  "id": "cogentin",
+  "generic": "benztropine",
+  "brands": "Generic (PMS-Benztropine)",
+  "family": "neuro",
+  "cls": "Dementia, Parkinson's & migraine",
+  "pron": "BENZ-troe-peen",
+  "action": "Anticholinergic: rebalances acetylcholine vs dopamine.",
+  "uses": "Parkinson's, antipsychotic movement side effects",
+  "note": "",
+  "deckBrand": "Cogentin",
+  "deckClass": "Anti-Parkinson",
+  "img": "/img/cogentin.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "PMS-Benztropine",
+    "pron": "P-M-S BENZ-troh-peen",
+    "tts": "P M S benz tro peen"
+   }
+  ]
+ },
+ {
+  "id": "imitrex",
+  "generic": "sumatriptan",
+  "brands": "Imitrex",
+  "family": "neuro",
+  "cls": "Dementia, Parkinson's & migraine",
+  "pron": "soo-ma-TRIP-tan",
+  "action": "Triptan: activates serotonin 5-HT1B/1D to narrow swollen head vessels.",
+  "uses": "Migraine attacks",
+  "note": "For attacks, not prevention.",
+  "deckBrand": "Imitrex",
+  "deckClass": "Serotonin 5-HT1 receptor agonist",
+  "img": "/img/imitrex.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Imitrex",
+    "pron": "IM-ih-treks",
+    "tts": "Imitrex"
+   }
+  ]
+ },
+ {
+  "id": "celebrex",
+  "generic": "celecoxib",
+  "brands": "Celebrex",
+  "family": "nsaid",
+  "cls": "NSAIDs & pain relievers",
+  "pron": "sel-e-KOX-ib",
+  "action": "Selectively blocks COX-2 to reduce inflammation with less stomach irritation.",
+  "uses": "Arthritis pain, inflammation",
+  "note": "",
+  "deckBrand": "Celebrex",
+  "deckClass": "NSAID, COX-2 inhibitor",
+  "img": "/img/celebrex.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Celebrex",
+    "pron": "SEL-eh-breks",
+    "tts": "Celebrex"
+   }
+  ]
+ },
+ {
+  "id": "mobic",
+  "generic": "meloxicam",
+  "brands": "Mobicox",
+  "family": "nsaid",
+  "cls": "NSAIDs & pain relievers",
+  "pron": "mel-OX-i-kam",
+  "action": "NSAID: blocks COX enzymes that make inflammatory prostaglandins.",
+  "uses": "Osteoarthritis, rheumatoid arthritis",
+  "note": "US brand Mobic; Canada Mobicox.",
+  "deckBrand": "Mobic",
+  "deckClass": "NSAID",
+  "img": "/img/mobic.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Meloxicam_15_mg_tbl.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Mobicox",
+    "pron": "MOH-bih-koks",
+    "tts": "Mobicox"
+   }
+  ]
+ },
+ {
+  "id": "motrin",
+  "generic": "ibuprofen",
+  "brands": "Advil, Motrin IB",
+  "family": "nsaid",
+  "cls": "NSAIDs & pain relievers",
+  "pron": "eye-byoo-PROE-fen",
+  "action": "NSAID: blocks COX enzymes to reduce pain, fever and swelling.",
+  "uses": "Pain, fever, inflammation",
+  "note": "Take with food.",
+  "deckBrand": "Motrin",
+  "deckClass": "NSAID",
+  "img": "/img/motrin.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:200mg_ibuprofen_tablets.jpg",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": [
+   {
+    "name": "Advil",
+    "pron": "AD-vil",
+    "tts": "Advil"
+   },
+   {
+    "name": "Motrin IB",
+    "pron": "MOH-trin I-B",
+    "tts": "Motrin I B"
+   }
+  ]
+ },
+ {
+  "id": "relafen",
+  "generic": "nabumetone",
+  "brands": "Relafen (discontinued); generics",
+  "family": "nsaid",
+  "cls": "NSAIDs & pain relievers",
+  "pron": "na-BYOO-me-tone",
+  "action": "NSAID: blocks COX enzymes.",
+  "uses": "Arthritis",
+  "note": "",
+  "deckBrand": "Relafen",
+  "deckClass": "NSAID",
+  "img": "/img/relafen.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Relafen",
+    "pron": "REL-ah-fen",
+    "tts": "Relafen"
+   }
+  ]
+ },
+ {
+  "id": "tylenol",
+  "generic": "acetaminophen",
+  "brands": "Tylenol, Tempra",
+  "family": "nsaid",
+  "cls": "NSAIDs & pain relievers",
+  "pron": "a-seet-a-MIN-oh-fen",
+  "action": "Reduces pain and fever in the brain; not anti-inflammatory.",
+  "uses": "Pain, fever",
+  "note": "Max 4 g/day in healthy adults; watch combo products.",
+  "deckBrand": "Tylenol",
+  "deckClass": "Nonopioid analgesic",
+  "img": "/img/tylenol.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Tylenol",
+    "pron": "TY-leh-nol",
+    "tts": "Tylenol"
+   },
+   {
+    "name": "Tempra",
+    "pron": "TEM-prah",
+    "tts": "Tempra"
+   }
+  ]
+ },
+ {
+  "id": "duragesic",
+  "generic": "fentanyl transdermal",
+  "brands": "Duragesic MAT",
+  "family": "opioid",
+  "cls": "Opioids",
+  "pron": "FEN-ta-nil",
+  "action": "Strong opioid patch: activates mu-opioid receptors to block pain.",
+  "uses": "Severe chronic pain",
+  "note": "Change every 72 h; avoid heat; fold and dispose safely.",
+  "deckBrand": "Duragesic",
+  "deckClass": "Analgesic",
+  "img": "/img/duragesic.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Duragesic MAT",
+    "pron": "door-ah-JEE-zik M-A-T",
+    "tts": "Duragesic M A T"
+   }
+  ]
+ },
+ {
+  "id": "oxycontin",
+  "generic": "oxycodone (controlled release)",
+  "brands": "OxyNEO (Canada), Oxy-IR, Percocet (with acetaminophen)",
+  "family": "opioid",
+  "cls": "Opioids",
+  "pron": "ox-ee-KOE-done",
+  "action": "Opioid: activates mu receptors to block pain.",
+  "uses": "Moderate-severe pain",
+  "note": "OxyContin replaced by tamper-resistant OxyNEO in Canada.",
+  "deckBrand": "Oxycontin",
+  "deckClass": "Opioid",
+  "img": "/img/oxycontin.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Oxycodone_Pill.jpg",
+  "imgLic": "CC BY 2.0",
+  "brandList": [
+   {
+    "name": "OxyNEO",
+    "pron": "OK-see-NEE-oh",
+    "tts": "oxy nee oh"
+   },
+   {
+    "name": "Oxy-IR",
+    "pron": "OK-see I-R",
+    "tts": "Oxy I R"
+   },
+   {
+    "name": "Percocet",
+    "pron": "PER-koh-set",
+    "tts": "Percocet"
+   }
+  ]
+ },
+ {
+  "id": "ultram",
+  "generic": "tramadol",
+  "brands": "Ultram, Zytram XL, Tridural; Tramacet (with acetaminophen)",
+  "family": "opioid",
+  "cls": "Opioids",
+  "pron": "TRAM-a-dol",
+  "action": "Weak opioid + boosts serotonin/norepinephrine.",
+  "uses": "Moderate pain",
+  "note": "",
+  "deckBrand": "Ultram",
+  "deckClass": "Opioid",
+  "img": "/img/ultram.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:50_mg_Tramadol_HCl_tablets_(generic_Ultram)_marketed_by_Amneal_Pharmaceuticals.jpg",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": [
+   {
+    "name": "Ultram",
+    "pron": "UL-tram",
+    "tts": "Ultram"
+   },
+   {
+    "name": "Zytram XL",
+    "pron": "ZY-tram X-L",
+    "tts": "zye tram XL"
+   },
+   {
+    "name": "Tridural",
+    "pron": "try-DOOR-al",
+    "tts": "Tridural"
+   },
+   {
+    "name": "Tramacet",
+    "pron": "TRAM-ah-set",
+    "tts": "Tramacet"
+   }
+  ]
+ },
+ {
+  "id": "vicodin",
+  "generic": "hydrocodone / acetaminophen",
+  "brands": "Vicodin (US; not marketed in Canada)",
+  "family": "opioid",
+  "cls": "Opioids",
+  "pron": "hye-droe-KOE-done + a-seet-a-MIN-oh-fen",
+  "action": "Opioid + acetaminophen for pain.",
+  "uses": "Pain",
+  "note": "Not available in Canada; hydrocodone in Canada is mainly cough syrups (e.g. Hycodan).",
+  "deckBrand": "Vicodin",
+  "deckClass": "Opioid combination",
+  "img": "/img/vicodin.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Vicodin",
+    "pron": "VY-koh-din",
+    "tts": "Vicodin"
+   }
+  ]
+ },
+ {
+  "id": "suboxone",
+  "generic": "buprenorphine / naloxone",
+  "brands": "Suboxone, Sublocade (buprenorphine injection)",
+  "family": "opioid",
+  "cls": "Opioids",
+  "pron": "byoo-pre-NOR-feen + nal-OX-one",
+  "action": "Partial opioid agonist eases cravings/withdrawal; naloxone deters injection misuse.",
+  "uses": "Opioid use disorder",
+  "note": "Sublingual: dissolve under tongue.",
+  "deckBrand": "Suboxone",
+  "deckClass": "Opioid",
+  "img": "/img/suboxone.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Buprenorphine_naloxone_Tablets_Bottle.jpg",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": [
+   {
+    "name": "Suboxone",
+    "pron": "sub-OK-sohn",
+    "tts": "Suboxone"
+   },
+   {
+    "name": "Sublocade",
+    "pron": "SUB-loh-kayd",
+    "tts": "sub low kade"
+   }
+  ]
+ },
+ {
+  "id": "flexeril",
+  "generic": "cyclobenzaprine",
+  "brands": "Flexeril (discontinued); generics",
+  "family": "muscle",
+  "cls": "Muscle relaxants",
+  "pron": "sye-kloe-BEN-za-preen",
+  "action": "Acts in the brainstem to reduce muscle spasm.",
+  "uses": "Acute muscle spasm",
+  "note": "Drowsiness.",
+  "deckBrand": "Flexeril",
+  "deckClass": "Muscle relaxant",
+  "img": "/img/flexeril.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Cyclobenzaprine_10mg_Tablets.jpg",
+  "imgLic": "CC BY 4.0",
+  "brandList": [
+   {
+    "name": "Flexeril",
+    "pron": "FLEK-ser-il",
+    "tts": "Flexeril"
+   }
+  ]
+ },
+ {
+  "id": "lioresal",
+  "generic": "baclofen",
+  "brands": "Lioresal",
+  "family": "muscle",
+  "cls": "Muscle relaxants",
+  "pron": "BAK-loe-fen",
+  "action": "GABA-B agonist in the spinal cord, relaxes spasticity.",
+  "uses": "Spasticity (MS, spinal cord injury)",
+  "note": "Don't stop abruptly.",
+  "deckBrand": "Lioresal",
+  "deckClass": "Muscle relaxer",
+  "img": "/img/lioresal.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:005915731lg_Baclofen_20_MG_Oral_Tablet.jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Lioresal",
+    "pron": "ly-OR-eh-sal",
+    "tts": "Lioresal"
+   }
+  ]
+ },
+ {
+  "id": "robaxin",
+  "generic": "methocarbamol",
+  "brands": "Robaxin, Robaxacet (with acetaminophen)",
+  "family": "muscle",
+  "cls": "Muscle relaxants",
+  "pron": "meth-oh-KAR-ba-mol",
+  "action": "Central muscle relaxant.",
+  "uses": "Muscle spasm, back pain",
+  "note": "",
+  "deckBrand": "Robaxin",
+  "deckClass": "Skeletal muscle relaxant",
+  "img": "/img/robaxin.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Methocarbamol_750_MG_Oral_Tablet.jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Robaxin",
+    "pron": "roh-BAK-sin",
+    "tts": "Robaxin"
+   },
+   {
+    "name": "Robaxacet",
+    "pron": "roh-BAK-sah-set",
+    "tts": "Robaxacet"
+   }
+  ]
+ },
+ {
+  "id": "soma",
+  "generic": "carisoprodol",
+  "brands": "Soma (withdrawn from Canada 2013)",
+  "family": "muscle",
+  "cls": "Muscle relaxants",
+  "pron": "kar-eye-soe-PROE-dol",
+  "action": "Central muscle relaxant; converts to meprobamate (sedative).",
+  "uses": "Acute muscle pain",
+  "note": "No longer sold in Canada.",
+  "deckBrand": "Soma",
+  "deckClass": "Muscle relaxant",
+  "img": "/img/soma.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Carisoprodol_packaging.jpg",
+  "imgLic": "CC BY 4.0",
+  "brandList": [
+   {
+    "name": "Soma",
+    "pron": "SOH-mah",
+    "tts": "Soma"
+   }
+  ]
+ },
+ {
+  "id": "zanaflex",
+  "generic": "tizanidine",
+  "brands": "Zanaflex (generics)",
+  "family": "muscle",
+  "cls": "Muscle relaxants",
+  "pron": "tye-ZAN-i-deen",
+  "action": "Alpha-2 agonist that reduces nerve signals causing spasticity.",
+  "uses": "Spasticity",
+  "note": "",
+  "deckBrand": "Zanaflex",
+  "deckClass": "Alpha-2 agonist",
+  "img": "/img/zanaflex.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Zanaflex",
+    "pron": "ZAN-ah-fleks",
+    "tts": "Zanaflex"
+   }
+  ]
+ },
+ {
+  "id": "amoxil",
+  "generic": "amoxicillin",
+  "brands": "Generics (Apo-Amoxi, Novamoxin)",
+  "family": "pen",
+  "cls": "Penicillins & cephalosporins",
+  "pron": "a-mox-i-SIL-in",
+  "action": "Penicillin: breaks bacterial cell walls.",
+  "uses": "Ear, throat, chest and dental infections",
+  "note": "US brand Amoxil; Canada mostly generic.",
+  "deckBrand": "Amoxil",
+  "deckClass": "Penicillin antibiotic",
+  "img": "/img/amoxil.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Apo-Amoxi",
+    "pron": "AY-poh ah-MOK-see",
+    "tts": "Apo Amoxi"
+   },
+   {
+    "name": "Novamoxin",
+    "pron": "noh-vah-MOK-sin",
+    "tts": "Novamoxin"
+   }
+  ]
+ },
+ {
+  "id": "augmentin",
+  "generic": "amoxicillin / clavulanate",
+  "brands": "Clavulin",
+  "family": "pen",
+  "cls": "Penicillins & cephalosporins",
+  "pron": "a-mox-i-SIL-in + KLAV-yoo-la-nate",
+  "action": "Amoxicillin + clavulanate (protects it from bacterial enzymes that destroy penicillin).",
+  "uses": "Sinus, ear, bite and skin infections",
+  "note": "US brand Augmentin; Canada Clavulin. Take with food.",
+  "deckBrand": "Augmentin",
+  "deckClass": "Penicillin/beta-lactamase combination antibiotic",
+  "img": "/img/augmentin.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Clavulin",
+    "pron": "KLAV-yoo-lin",
+    "tts": "Clavulin"
+   }
+  ]
+ },
+ {
+  "id": "pen-vk",
+  "generic": "penicillin V potassium",
+  "brands": "Generics (Apo-Pen VK, PVF K)",
+  "family": "pen",
+  "cls": "Penicillins & cephalosporins",
+  "pron": "pen-i-SIL-in vee",
+  "action": "Penicillin: breaks bacterial cell walls.",
+  "uses": "Strep throat, dental infections",
+  "note": "Take on an empty stomach.",
+  "deckBrand": "Pen VK -brand",
+  "deckClass": "Penicillin antibiotic",
+  "img": "/img/pen_vk.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Apo-Pen VK",
+    "pron": "AY-poh PEN V-K",
+    "tts": "Apo Pen V K"
+   },
+   {
+    "name": "PVF K",
+    "pron": "P-V-F K",
+    "tts": "P V F K"
+   }
+  ]
+ },
+ {
+  "id": "keflex",
+  "generic": "cephalexin",
+  "brands": "Keflex",
+  "family": "pen",
+  "cls": "Penicillins & cephalosporins",
+  "pron": "sef-a-LEX-in",
+  "action": "1st-gen cephalosporin: breaks bacterial cell walls.",
+  "uses": "Skin, urinary, throat infections",
+  "note": "",
+  "deckBrand": "Keflex",
+  "deckClass": "Cephalosporin antibiotic",
+  "img": "/img/keflex.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Keflex",
+    "pron": "KEF-leks",
+    "tts": "Keflex"
+   }
+  ]
+ },
+ {
+  "id": "avelox",
+  "generic": "moxifloxacin",
+  "brands": "Avelox; Vigamox (eye drops)",
+  "family": "abx",
+  "cls": "Other antibiotics",
+  "pron": "mox-i-FLOX-a-sin",
+  "action": "Fluoroquinolone: blocks bacterial DNA copying.",
+  "uses": "Pneumonia, sinus infection",
+  "note": "Separate from antacids, iron, calcium.",
+  "deckBrand": "Avelox",
+  "deckClass": "Antibiotic",
+  "img": "/img/avelox.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Avelox",
+    "pron": "AV-eh-loks",
+    "tts": "Avelox"
+   },
+   {
+    "name": "Vigamox",
+    "pron": "VIG-ah-moks",
+    "tts": "Vigamox"
+   }
+  ]
+ },
+ {
+  "id": "cipro",
+  "generic": "ciprofloxacin",
+  "brands": "Cipro",
+  "family": "abx",
+  "cls": "Other antibiotics",
+  "pron": "sip-roe-FLOX-a-sin",
+  "action": "Fluoroquinolone: blocks bacterial DNA copying.",
+  "uses": "Urinary tract and other infections",
+  "note": "Separate from dairy/calcium/iron by 2 h before, 6 h after.",
+  "deckBrand": "Cipro",
+  "deckClass": "Quinolone antibiotic",
+  "img": "/img/cipro.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Sepapan_Ciprofloxacin_HCl_500_mg_Generik.jpg",
+  "imgLic": "CC0",
+  "brandList": [
+   {
+    "name": "Cipro",
+    "pron": "SIP-roh",
+    "tts": "sip ro"
+   }
+  ]
+ },
+ {
+  "id": "levaquin",
+  "generic": "levofloxacin",
+  "brands": "Generics (Levaquin discontinued)",
+  "family": "abx",
+  "cls": "Other antibiotics",
+  "pron": "lee-voe-FLOX-a-sin",
+  "action": "Fluoroquinolone: blocks bacterial DNA copying.",
+  "uses": "Pneumonia, sinus, urinary infections",
+  "note": "",
+  "deckBrand": "Levaquin",
+  "deckClass": "Quinolone antibiotic",
+  "img": "/img/levaquin.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Levaquin",
+    "pron": "LEV-ah-kwin",
+    "tts": "Levaquin"
+   }
+  ]
+ },
+ {
+  "id": "bactrim",
+  "generic": "sulfamethoxazole / trimethoprim",
+  "brands": "Septra (discontinued); generics e.g. Apo-Sulfatrim",
+  "family": "abx",
+  "cls": "Other antibiotics",
+  "pron": "sul-fa-meth-OX-a-zole + trye-METH-oh-prim",
+  "action": "Blocks two steps in bacterial folate production.",
+  "uses": "UTI, skin (MRSA) infections",
+  "note": "Sulfa allergy check; drink water.",
+  "deckBrand": "Bactrim or Septra",
+  "deckClass": "Sulfa antibiotic",
+  "img": "/img/bactrim.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Septra",
+    "pron": "SEP-trah",
+    "tts": "Septra"
+   },
+   {
+    "name": "Apo-Sulfatrim",
+    "pron": "AY-poh SUL-fah-trim",
+    "tts": "Apo Sulfatrim"
+   }
+  ]
+ },
+ {
+  "id": "cleocin",
+  "generic": "clindamycin",
+  "brands": "Dalacin C",
+  "family": "abx",
+  "cls": "Other antibiotics",
+  "pron": "klin-da-MYE-sin",
+  "action": "Lincosamide: blocks bacterial protein making.",
+  "uses": "Dental, skin, bone infections",
+  "note": "US brand Cleocin; Canada Dalacin C.",
+  "deckBrand": "Cleocin",
+  "deckClass": "Lincosamide antibiotic",
+  "img": "/img/cleocin.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Clindamycin.jpg",
+  "imgLic": "CC0",
+  "brandList": [
+   {
+    "name": "Dalacin C",
+    "pron": "DAL-ah-sin C",
+    "tts": "Dalacin C"
+   }
+  ]
+ },
+ {
+  "id": "vibramycin",
+  "generic": "doxycycline",
+  "brands": "Vibra-Tabs, Doxycin",
+  "family": "abx",
+  "cls": "Other antibiotics",
+  "pron": "dox-i-SYE-kleen",
+  "action": "Tetracycline: blocks bacterial protein making.",
+  "uses": "Acne, chest infections, Lyme disease, malaria prevention",
+  "note": "Take upright with a full glass of water; avoid sun; separate from calcium/iron.",
+  "deckBrand": "Vibramycin",
+  "deckClass": "Tetracycline antibiotic",
+  "img": "/img/vibramycin.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Doxycycline_100mg_capsules.jpg",
+  "imgLic": "CC BY 2.5",
+  "brandList": [
+   {
+    "name": "Vibra-Tabs",
+    "pron": "VY-brah TABZ",
+    "tts": "vye bra tabs"
+   },
+   {
+    "name": "Doxycin",
+    "pron": "dok-SIS-in",
+    "tts": "Doxycin"
+   }
+  ]
+ },
+ {
+  "id": "zithromax",
+  "generic": "azithromycin",
+  "brands": "Zithromax",
+  "family": "abx",
+  "cls": "Other antibiotics",
+  "pron": "a-zith-roe-MYE-sin",
+  "action": "Macrolide: blocks bacterial protein making.",
+  "uses": "Chest, throat infections, chlamydia",
+  "note": "Often a 5-day 'Z-pack'.",
+  "deckBrand": "Zithromax",
+  "deckClass": "Macrolide antibiotic",
+  "img": "/img/zithromax.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Zithromax_(Azithromycin)_tablets.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Zithromax",
+    "pron": "ZITH-roh-maks",
+    "tts": "Zithromax"
+   }
+  ]
+ },
+ {
+  "id": "furadantin",
+  "generic": "nitrofurantoin",
+  "brands": "Macrobid, Macrodantin",
+  "family": "abx",
+  "cls": "Other antibiotics",
+  "pron": "nye-troe-fyoor-AN-toyn",
+  "action": "Damages bacterial DNA; concentrates in urine.",
+  "uses": "Bladder infections (UTI)",
+  "note": "Take with food; may turn urine brown. US Furadantin.",
+  "deckBrand": "Furadantin",
+  "deckClass": "Antibiotic",
+  "img": "/img/furadantin.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Nitrofurantoin.JPG",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": [
+   {
+    "name": "Macrobid",
+    "pron": "MAK-roh-bid",
+    "tts": "Macrobid"
+   },
+   {
+    "name": "Macrodantin",
+    "pron": "mak-roh-DAN-tin",
+    "tts": "Macrodantin"
+   }
+  ]
+ },
+ {
+  "id": "bactroban",
+  "generic": "mupirocin",
+  "brands": "Bactroban",
+  "family": "abx",
+  "cls": "Other antibiotics",
+  "pron": "myoo-PEER-oh-sin",
+  "action": "Topical antibiotic: blocks bacterial protein making.",
+  "uses": "Impetigo, skin infections",
+  "note": "",
+  "deckBrand": "Bactroban",
+  "deckClass": "Antibiotic",
+  "img": "/img/bactroban.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Bactroban",
+    "pron": "BAK-troh-ban",
+    "tts": "Bactroban"
+   }
+  ]
+ },
+ {
+  "id": "diflucan",
+  "generic": "fluconazole",
+  "brands": "Diflucan",
+  "family": "antiinf",
+  "cls": "Antivirals & antifungals",
+  "pron": "floo-KON-a-zole",
+  "action": "Azole antifungal: blocks fungal cell membrane building.",
+  "uses": "Yeast infections (vaginal, oral)",
+  "note": "Single 150 mg dose for vaginal yeast.",
+  "deckBrand": "Diflucan",
+  "deckClass": "Antifungal",
+  "img": "/img/diflucan.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Fluconazole.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Diflucan",
+    "pron": "dy-FLOO-kan",
+    "tts": "Diflucan"
+   }
+  ]
+ },
+ {
+  "id": "tamiflu",
+  "generic": "oseltamivir",
+  "brands": "Tamiflu",
+  "family": "antiinf",
+  "cls": "Antivirals & antifungals",
+  "pron": "os-el-TAM-i-vir",
+  "action": "Neuraminidase inhibitor: stops flu virus from leaving infected cells.",
+  "uses": "Influenza treatment and prevention",
+  "note": "Start within 48 h of symptoms.",
+  "deckBrand": "Tamiflu",
+  "deckClass": "Antiviral",
+  "img": "/img/tamiflu.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:A_Tamiflu_(oseltamivir)_capsule.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Tamiflu",
+    "pron": "TAM-ih-floo",
+    "tts": "Tamiflu"
+   }
+  ]
+ },
+ {
+  "id": "valtrex",
+  "generic": "valacyclovir",
+  "brands": "Valtrex",
+  "family": "antiinf",
+  "cls": "Antivirals & antifungals",
+  "pron": "val-ay-SYE-kloe-veer",
+  "action": "Prodrug of acyclovir: blocks herpes virus DNA copying.",
+  "uses": "Cold sores, shingles, genital herpes",
+  "note": "",
+  "deckBrand": "Valtrex",
+  "deckClass": "Antiviral",
+  "img": "/img/valtrex.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Blue_Valacyclovir_Hydrochloride_pills.jpg",
+  "imgLic": "CC BY 4.0",
+  "brandList": [
+   {
+    "name": "Valtrex",
+    "pron": "VAL-treks",
+    "tts": "Valtrex"
+   }
+  ]
+ },
+ {
+  "id": "zovirax",
+  "generic": "acyclovir",
+  "brands": "Zovirax",
+  "family": "antiinf",
+  "cls": "Antivirals & antifungals",
+  "pron": "ay-SYE-kloe-veer",
+  "action": "Blocks herpes virus DNA copying.",
+  "uses": "Herpes, shingles, chickenpox",
+  "note": "",
+  "deckBrand": "Zovirax",
+  "deckClass": "Antiviral",
+  "img": "/img/zovirax.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Acyclovir_pills.jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Zovirax",
+    "pron": "zoh-VY-raks",
+    "tts": "Zovirax"
+   }
+  ]
+ },
+ {
+  "id": "plaquenil",
+  "generic": "hydroxychloroquine",
+  "brands": "Plaquenil",
+  "family": "other",
+  "cls": "Other specialty drugs",
+  "pron": "hye-drox-ee-KLOR-oh-kwin",
+  "action": "Calms the immune system; also an antimalarial.",
+  "uses": "Lupus, rheumatoid arthritis, malaria",
+  "note": "Yearly eye exams.",
+  "deckBrand": "Plaquenil",
+  "deckClass": "Aminoquinoline",
+  "img": "/img/plaquenil.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Hydroxychloroquine.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Plaquenil",
+    "pron": "PLAK-weh-nil",
+    "tts": "Plaquenil"
+   }
+  ]
+ },
+ {
+  "id": "advair-diskus",
+  "generic": "fluticasone / salmeterol",
+  "brands": "Advair Diskus, Advair HFA, Wixela",
+  "family": "resp",
+  "cls": "Asthma & COPD inhalers",
+  "pron": "floo-TIK-a-sone + sal-ME-te-role",
+  "action": "Inhaled steroid calms airway inflammation + long-acting beta-2 agonist (LABA) opens airways.",
+  "uses": "Asthma, COPD (maintenance)",
+  "note": "Rinse mouth after use. Not for rescue.",
+  "deckBrand": "Advair Diskus",
+  "deckClass": "Beta-2 agonist/corticosteroid",
+  "img": "/img/advair_diskus.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Advair Diskus",
+    "pron": "AD-vair DIS-kus",
+    "tts": "Advair Diskus"
+   },
+   {
+    "name": "Advair HFA",
+    "pron": "AD-vair H-F-A",
+    "tts": "Advair H F A"
+   },
+   {
+    "name": "Wixela",
+    "pron": "wik-SEL-ah",
+    "tts": "Wixela"
+   }
+  ]
+ },
+ {
+  "id": "combivent",
+  "generic": "ipratropium / salbutamol",
+  "brands": "Combivent Respimat",
+  "family": "resp",
+  "cls": "Asthma & COPD inhalers",
+  "pron": "i-pra-TROE-pee-um + sal-BYOO-ta-mole",
+  "action": "Anticholinergic + short-acting beta-2 agonist: two ways to open airways.",
+  "uses": "COPD",
+  "note": "Canada says salbutamol (US: albuterol).",
+  "deckBrand": "Combivent",
+  "deckClass": "Anticholinergic/beta-2 agonist",
+  "img": "/img/combivent.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Ipratropium_Bromide_(1).JPG",
+  "imgLic": "CC BY 3.0",
+  "brandList": [
+   {
+    "name": "Combivent Respimat",
+    "pron": "KOM-bih-vent RES-pih-mat",
+    "tts": "Combivent Respimat"
+   }
+  ]
+ },
+ {
+  "id": "proair-hfa",
+  "generic": "salbutamol (albuterol in US)",
+  "brands": "Ventolin HFA, Airomir",
+  "family": "resp",
+  "cls": "Asthma & COPD inhalers",
+  "pron": "sal-BYOO-ta-mole",
+  "action": "Short-acting beta-2 agonist: relaxes airway muscle within minutes.",
+  "uses": "Asthma/COPD rescue inhaler",
+  "note": "The 'blue puffer'. ProAir/Proventil are US.",
+  "deckBrand": "ProAir HFA, Proventil HFA, Ventolin HFA",
+  "deckClass": "Bronchodilator",
+  "img": "/img/proair_hfa.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Salbutamol_nebules_for_inhalation.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Ventolin HFA",
+    "pron": "VEN-toh-lin H-F-A",
+    "tts": "Ventolin H F A"
+   },
+   {
+    "name": "Airomir",
+    "pron": "AIR-oh-meer",
+    "tts": "air oh meer"
+   }
+  ]
+ },
+ {
+  "id": "spiriva-handihaler",
+  "generic": "tiotropium",
+  "brands": "Spiriva HandiHaler, Spiriva Respimat",
+  "family": "resp",
+  "cls": "Asthma & COPD inhalers",
+  "pron": "tye-oh-TROE-pee-um",
+  "action": "Long-acting anticholinergic (LAMA): keeps airways open 24 h.",
+  "uses": "COPD, asthma add-on",
+  "note": "Capsules go in the device, never swallow.",
+  "deckBrand": "Spiriva HandiHaler",
+  "deckClass": "Anticholinergic",
+  "img": "/img/spiriva_handihaler.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Spiriva HandiHaler",
+    "pron": "speh-REE-vah HAN-dee-hay-ler",
+    "tts": "speh ree va HandiHaler"
+   },
+   {
+    "name": "Spiriva Respimat",
+    "pron": "speh-REE-vah RES-pih-mat",
+    "tts": "speh ree va Respimat"
+   }
+  ]
+ },
+ {
+  "id": "symbicort",
+  "generic": "budesonide / formoterol",
+  "brands": "Symbicort Turbuhaler",
+  "family": "resp",
+  "cls": "Asthma & COPD inhalers",
+  "pron": "byoo-DES-oh-nide + for-MOE-te-rol",
+  "action": "Inhaled steroid + fast long-acting beta-2 agonist.",
+  "uses": "Asthma (maintenance and reliever), COPD",
+  "note": "Rinse mouth after use.",
+  "deckBrand": "Symbicort",
+  "deckClass": "Corticosteroid/beta-2 agonist",
+  "img": "/img/symbicort.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Budesonide_and_formoterol_inhaler.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Symbicort Turbuhaler",
+    "pron": "SIM-bih-kort TUR-boo-hay-ler",
+    "tts": "Symbicort Turbuhaler"
+   }
+  ]
+ },
+ {
+  "id": "singulair",
+  "generic": "montelukast",
+  "brands": "Singulair",
+  "family": "resp",
+  "cls": "Asthma & COPD inhalers",
+  "pron": "mon-te-LOO-kast",
+  "action": "Blocks leukotrienes, chemicals that swell airways.",
+  "uses": "Asthma, allergic rhinitis",
+  "note": "Taken in the evening; watch mood changes.",
+  "deckBrand": "Singulair",
+  "deckClass": "Leukotriene receptor antagonist",
+  "img": "/img/singulair.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Singulair",
+    "pron": "SING-yoo-lair",
+    "tts": "Singulair"
+   }
+  ]
+ },
+ {
+  "id": "benadryl",
+  "generic": "diphenhydramine",
+  "brands": "Benadryl",
+  "family": "allergy",
+  "cls": "Allergy, nausea & cough",
+  "pron": "dye-fen-HYE-dra-meen",
+  "action": "1st-gen H1 antihistamine; very drowsy.",
+  "uses": "Allergies, itch, sleep aid",
+  "note": "",
+  "deckBrand": "Benadryl",
+  "deckClass": "H1 antagonist",
+  "img": "/img/benadryl.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Diphenhydramine_pills.jpg",
+  "imgLic": "CC BY-SA 2.0",
+  "brandList": [
+   {
+    "name": "Benadryl",
+    "pron": "BEN-ah-dril",
+    "tts": "Benadryl"
+   }
+  ]
+ },
+ {
+  "id": "claritin",
+  "generic": "loratadine",
+  "brands": "Claritin",
+  "family": "allergy",
+  "cls": "Allergy, nausea & cough",
+  "pron": "lor-AT-a-deen",
+  "action": "2nd-gen H1 antihistamine; non-drowsy.",
+  "uses": "Allergies, hives",
+  "note": "",
+  "deckBrand": "Claritin",
+  "deckClass": "H1 antagonist",
+  "img": "/img/claritin.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Fortune_NT-Alergi_tablet_(contains_Loratadine_10mg).jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Claritin",
+    "pron": "KLAIR-ih-tin",
+    "tts": "Claritin"
+   }
+  ]
+ },
+ {
+  "id": "loratadine",
+  "generic": "cetirizine",
+  "brands": "Reactine",
+  "family": "allergy",
+  "cls": "Allergy, nausea & cough",
+  "pron": "se-TIR-i-zeen",
+  "action": "2nd-gen H1 antihistamine; mildly drowsy.",
+  "uses": "Allergies, hives",
+  "note": "Deck mislabeled this as Loratadine; cetirizine's brand is Reactine (Zyrtec in US).",
+  "deckBrand": "Loratadine",
+  "deckClass": "H1 antagonist",
+  "img": "/img/loratadine.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Cetirizine_tablets_under_the_brand_name_%C2%AB%D0%97%D0%BE%D0%B4%D0%B0%D0%BA%C2%BB.jpg",
+  "imgLic": "CC0",
+  "brandList": [
+   {
+    "name": "Reactine",
+    "pron": "ree-AK-teen",
+    "tts": "Reactine"
+   }
+  ]
+ },
+ {
+  "id": "xyzal",
+  "generic": "levocetirizine",
+  "brands": "Xyzal (US); limited availability in Canada",
+  "family": "allergy",
+  "cls": "Allergy, nausea & cough",
+  "pron": "lee-voe-se-TIR-i-zeen",
+  "action": "Active half of cetirizine; 2nd-gen H1 antihistamine.",
+  "uses": "Allergies",
+  "note": "Verify Canadian availability on DPD.",
+  "deckBrand": "Xyzal",
+  "deckClass": "H1 antagonist",
+  "img": "/img/xyzal.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Xyzal",
+    "pron": "ZY-zal",
+    "tts": "zye zal"
+   }
+  ]
+ },
+ {
+  "id": "vistaril",
+  "generic": "hydroxyzine",
+  "brands": "Atarax",
+  "family": "allergy",
+  "cls": "Allergy, nausea & cough",
+  "pron": "hye-DROX-i-zeen",
+  "action": "1st-gen H1 antihistamine; drowsy, calming.",
+  "uses": "Itching, anxiety",
+  "note": "US brand Vistaril; Canada Atarax.",
+  "deckBrand": "Vistaril",
+  "deckClass": "H1 antagonist",
+  "img": "/img/vistaril.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Atarax",
+    "pron": "AT-ah-raks",
+    "tts": "Atarax"
+   }
+  ]
+ },
+ {
+  "id": "dramamine",
+  "generic": "meclizine",
+  "brands": "Bonamine (limited availability)",
+  "family": "allergy",
+  "cls": "Allergy, nausea & cough",
+  "pron": "MEK-li-zeen",
+  "action": "H1 antihistamine acting on the inner-ear balance center.",
+  "uses": "Motion sickness, vertigo",
+  "note": "Antivert/Dramamine Less Drowsy are US. Canadian Gravol is dimenhydrinate, a different drug.",
+  "deckBrand": "Dramamine",
+  "deckClass": "H1 antagonist",
+  "img": "/img/dramamine.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Bonamine",
+    "pron": "BON-ah-meen",
+    "tts": "Bonamine"
+   }
+  ]
+ },
+ {
+  "id": "phenergan",
+  "generic": "promethazine",
+  "brands": "Histantil",
+  "family": "allergy",
+  "cls": "Allergy, nausea & cough",
+  "pron": "proe-METH-a-zeen",
+  "action": "Phenothiazine antihistamine: blocks H1 and dopamine; very sedating.",
+  "uses": "Nausea, allergies, sedation",
+  "note": "US brand Phenergan.",
+  "deckBrand": "Phenergan",
+  "deckClass": "Antihistamine",
+  "img": "/img/phenergan.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Promethazine_by_Danny_S._-_001.JPG",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": [
+   {
+    "name": "Histantil",
+    "pron": "his-TAN-til",
+    "tts": "Histantil"
+   }
+  ]
+ },
+ {
+  "id": "flonase",
+  "generic": "fluticasone (nasal)",
+  "brands": "Flonase",
+  "family": "allergy",
+  "cls": "Allergy, nausea & cough",
+  "pron": "floo-TIK-a-sone",
+  "action": "Nasal steroid that calms swelling in the nose.",
+  "uses": "Allergic rhinitis",
+  "note": "Works best used daily.",
+  "deckBrand": "Flonase",
+  "deckClass": "Corticosteroid",
+  "img": "/img/flonase.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Flonase",
+    "pron": "FLOH-nays",
+    "tts": "Flonase"
+   }
+  ]
+ },
+ {
+  "id": "nasacort-aq",
+  "generic": "triamcinolone (nasal)",
+  "brands": "Nasacort Allergy 24HR",
+  "family": "allergy",
+  "cls": "Allergy, nausea & cough",
+  "pron": "trye-am-SIN-oh-lone",
+  "action": "Nasal steroid that calms nasal inflammation.",
+  "uses": "Allergic rhinitis",
+  "note": "",
+  "deckBrand": "Nasacort AQ",
+  "deckClass": "Corticosteroid",
+  "img": "/img/nasacort_aq.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Nasacort Allergy 24HR",
+    "pron": "NAY-zah-kort AL-er-jee 24-hour",
+    "tts": "Nasacort Allergy 24 hour"
+   }
+  ]
+ },
+ {
+  "id": "robitussin",
+  "generic": "guaifenesin",
+  "brands": "Robitussin, Balminil Expectorant",
+  "family": "allergy",
+  "cls": "Allergy, nausea & cough",
+  "pron": "gwye-FEN-e-sin",
+  "action": "Expectorant: thins mucus so coughs bring it up.",
+  "uses": "Chest congestion",
+  "note": "OTC.",
+  "deckBrand": "Robitussin",
+  "deckClass": "Expectorant",
+  "img": "/img/robitussin.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Robitussin",
+    "pron": "roh-bih-TUS-in",
+    "tts": "Robitussin"
+   },
+   {
+    "name": "Balminil Expectorant",
+    "pron": "BAL-mih-nil ek-SPEK-toh-rant",
+    "tts": "Balminil Expectorant"
+   }
+  ]
+ },
+ {
+  "id": "tessalon-perles",
+  "generic": "benzonatate",
+  "brands": "Tessalon (US; not marketed in Canada)",
+  "family": "allergy",
+  "cls": "Allergy, nausea & cough",
+  "pron": "ben-ZOE-na-tate",
+  "action": "Numbs stretch receptors in lungs to calm cough.",
+  "uses": "Cough",
+  "note": "Swallow whole. Not marketed in Canada.",
+  "deckBrand": "Tessalon Perles",
+  "deckClass": "Antitussive",
+  "img": "/img/tessalon_perles.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:100mg_generic_Benzonatate_Capsules.jpg",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": [
+   {
+    "name": "Tessalon",
+    "pron": "TES-ah-lon",
+    "tts": "Tessalon"
+   }
+  ]
+ },
+ {
+  "id": "nexium",
+  "generic": "esomeprazole",
+  "brands": "Nexium",
+  "family": "gi",
+  "cls": "Stomach & gut",
+  "pron": "es-oh-MEP-ra-zole",
+  "action": "Proton pump inhibitor: shuts down stomach acid pumps.",
+  "uses": "GERD, ulcers, H. pylori",
+  "note": "Take 30-60 min before breakfast.",
+  "deckBrand": "Nexium",
+  "deckClass": "PPI",
+  "img": "/img/nexium.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Esomeprazole_Strontium_49.3_mg_Delayed-Release_Capsules.jpg",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": [
+   {
+    "name": "Nexium",
+    "pron": "NEK-see-um",
+    "tts": "Nexium"
+   }
+  ]
+ },
+ {
+  "id": "prevacid",
+  "generic": "lansoprazole",
+  "brands": "Prevacid, Prevacid FasTab",
+  "family": "gi",
+  "cls": "Stomach & gut",
+  "pron": "lan-SOE-pra-zole",
+  "action": "PPI: shuts down stomach acid pumps.",
+  "uses": "GERD, ulcers",
+  "note": "",
+  "deckBrand": "Prevacid",
+  "deckClass": "PPI",
+  "img": "/img/prevacid.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Lansoprazole_TakepronOD30mg.jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Prevacid",
+    "pron": "PREV-ah-sid",
+    "tts": "Prevacid"
+   },
+   {
+    "name": "Prevacid FasTab",
+    "pron": "PREV-ah-sid FAST-tab",
+    "tts": "Prevacid FasTab"
+   }
+  ]
+ },
+ {
+  "id": "prilosec",
+  "generic": "omeprazole",
+  "brands": "Losec",
+  "family": "gi",
+  "cls": "Stomach & gut",
+  "pron": "oh-MEP-ra-zole",
+  "action": "PPI: shuts down stomach acid pumps.",
+  "uses": "GERD, ulcers",
+  "note": "US brand Prilosec; Canada Losec.",
+  "deckBrand": "Prilosec",
+  "deckClass": "PPI",
+  "img": "/img/prilosec.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Omeprazole_20mg.jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Losec",
+    "pron": "LOH-sek",
+    "tts": "low seck"
+   }
+  ]
+ },
+ {
+  "id": "protonix",
+  "generic": "pantoprazole",
+  "brands": "Pantoloc, Tecta (pantoprazole magnesium)",
+  "family": "gi",
+  "cls": "Stomach & gut",
+  "pron": "pan-TOE-pra-zole",
+  "action": "PPI: shuts down stomach acid pumps.",
+  "uses": "GERD, ulcers",
+  "note": "US brand Protonix.",
+  "deckBrand": "Protonix",
+  "deckClass": "PPI",
+  "img": "/img/protonix.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Pantoprazole_20mg.jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Pantoloc",
+    "pron": "PAN-toh-lok",
+    "tts": "panto lock"
+   },
+   {
+    "name": "Tecta",
+    "pron": "TEK-tah",
+    "tts": "tek ta"
+   }
+  ]
+ },
+ {
+  "id": "pepcid",
+  "generic": "famotidine",
+  "brands": "Pepcid, Pepcid AC",
+  "family": "gi",
+  "cls": "Stomach & gut",
+  "pron": "fa-MOE-ti-deen",
+  "action": "H2 blocker: blocks histamine signal that makes acid.",
+  "uses": "Heartburn, GERD, ulcers",
+  "note": "",
+  "deckBrand": "Pepcid",
+  "deckClass": "H2 blocker",
+  "img": "/img/pepcid.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Famotidine_20mg_generic.jpg",
+  "imgLic": "CC0",
+  "brandList": [
+   {
+    "name": "Pepcid",
+    "pron": "PEP-sid",
+    "tts": "Pepcid"
+   },
+   {
+    "name": "Pepcid AC",
+    "pron": "PEP-sid A-C",
+    "tts": "Pepcid A C"
+   }
+  ]
+ },
+ {
+  "id": "zofran",
+  "generic": "ondansetron",
+  "brands": "Zofran",
+  "family": "gi",
+  "cls": "Stomach & gut",
+  "pron": "on-DAN-se-tron",
+  "action": "Blocks serotonin 5-HT3 in gut and brain's vomiting center.",
+  "uses": "Nausea/vomiting (chemo, surgery)",
+  "note": "",
+  "deckBrand": "Zofran",
+  "deckClass": "5-HT3 receptor antagonist",
+  "img": "/img/zofran.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Zofran",
+    "pron": "ZOH-fran",
+    "tts": "Zofran"
+   }
+  ]
+ },
+ {
+  "id": "stool-softener",
+  "generic": "docusate sodium",
+  "brands": "Colace, Soflax",
+  "family": "gi",
+  "cls": "Stomach & gut",
+  "pron": "DOK-yoo-sate",
+  "action": "Lets water into stool to soften it.",
+  "uses": "Constipation",
+  "note": "",
+  "deckBrand": "Stool softener",
+  "deckClass": "Laxative",
+  "img": "/img/stool_softener.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Colace",
+    "pron": "KOH-lays",
+    "tts": "Colace"
+   },
+   {
+    "name": "Soflax",
+    "pron": "SOH-flaks",
+    "tts": "Soflax"
+   }
+  ]
+ },
+ {
+  "id": "avodart",
+  "generic": "dutasteride",
+  "brands": "Avodart",
+  "family": "uro",
+  "cls": "Prostate & bladder",
+  "pron": "doo-TAS-ter-ide",
+  "action": "5-alpha-reductase inhibitor: blocks DHT so the prostate shrinks.",
+  "uses": "Enlarged prostate (BPH)",
+  "note": "Pregnant women should not handle capsules.",
+  "deckBrand": "Avodart",
+  "deckClass": "5-Alpha-reductase inhibitor",
+  "img": "/img/avodart.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Avodart",
+    "pron": "AV-oh-dart",
+    "tts": "Avodart"
+   }
+  ]
+ },
+ {
+  "id": "proscar",
+  "generic": "finasteride",
+  "brands": "Proscar (5 mg), Propecia (1 mg)",
+  "family": "uro",
+  "cls": "Prostate & bladder",
+  "pron": "fi-NAS-ter-ide",
+  "action": "5-alpha-reductase inhibitor: blocks DHT so the prostate shrinks.",
+  "uses": "BPH; hair loss (1 mg)",
+  "note": "Pregnant women should not handle crushed tablets.",
+  "deckBrand": "Proscar",
+  "deckClass": "5 Alpha-reductase inhibitor",
+  "img": "/img/proscar.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Generic_finasteride_tablets_cipla.jpg",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": [
+   {
+    "name": "Proscar",
+    "pron": "PROS-kar",
+    "tts": "Proscar"
+   },
+   {
+    "name": "Propecia",
+    "pron": "proh-PEE-shah",
+    "tts": "Propecia"
+   }
+  ]
+ },
+ {
+  "id": "flomax",
+  "generic": "tamsulosin",
+  "brands": "Flomax CR",
+  "family": "uro",
+  "cls": "Prostate & bladder",
+  "pron": "tam-SOO-loe-sin",
+  "action": "Alpha-1 blocker: relaxes prostate and bladder neck muscle.",
+  "uses": "BPH urinary symptoms",
+  "note": "Stand up slowly (dizziness).",
+  "deckBrand": "Flomax",
+  "deckClass": "Alpha-blocker",
+  "img": "/img/flomax.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Tamsulosin_-_ARISTO_Pharma_-_0,4_mg_Retardtabletten_-_Urologikum.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Flomax CR",
+    "pron": "FLOH-maks C-R",
+    "tts": "Flomax C R"
+   }
+  ]
+ },
+ {
+  "id": "hytrin",
+  "generic": "terazosin",
+  "brands": "Hytrin (discontinued); generics",
+  "family": "uro",
+  "cls": "Prostate & bladder",
+  "pron": "ter-AY-zoe-sin",
+  "action": "Alpha-1 blocker: relaxes prostate muscle and blood vessels.",
+  "uses": "BPH, high BP",
+  "note": "First dose at bedtime.",
+  "deckBrand": "Hytrin",
+  "deckClass": "Alpha-1 blocker",
+  "img": "/img/hytrin.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Terazosin.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Hytrin",
+    "pron": "HY-trin",
+    "tts": "Hytrin"
+   }
+  ]
+ },
+ {
+  "id": "cardura",
+  "generic": "doxazosin",
+  "brands": "Cardura, Cardura-4",
+  "family": "uro",
+  "cls": "Prostate & bladder",
+  "pron": "dox-AY-zoe-sin",
+  "action": "Alpha-1 blocker: relaxes vessels and prostate muscle.",
+  "uses": "BPH, high BP",
+  "note": "First dose at bedtime.",
+  "deckBrand": "Cardura",
+  "deckClass": "Alpha-1 blocker",
+  "img": "/img/cardura.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Cardura",
+    "pron": "kar-DOOR-ah",
+    "tts": "Cardura"
+   },
+   {
+    "name": "Cardura-4",
+    "pron": "kar-DOOR-ah 4",
+    "tts": "cardura 4"
+   }
+  ]
+ },
+ {
+  "id": "ditropan",
+  "generic": "oxybutynin",
+  "brands": "Ditropan XL, Uromax, Oxytrol (patch)",
+  "family": "uro",
+  "cls": "Prostate & bladder",
+  "pron": "ox-i-BYOO-ti-nin",
+  "action": "Anticholinergic: relaxes the bladder muscle.",
+  "uses": "Overactive bladder",
+  "note": "Dry mouth, constipation.",
+  "deckBrand": "Ditropan",
+  "deckClass": "Antispasmotic",
+  "img": "/img/ditropan.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Ditropan XL",
+    "pron": "DIT-roh-pan X-L",
+    "tts": "Ditropan X L"
+   },
+   {
+    "name": "Uromax",
+    "pron": "YOOR-oh-maks",
+    "tts": "Uromax"
+   },
+   {
+    "name": "Oxytrol",
+    "pron": "OK-see-trol",
+    "tts": "Oxytrol"
+   }
+  ]
+ },
+ {
+  "id": "pyridium",
+  "generic": "phenazopyridine",
+  "brands": "Phenazo",
+  "family": "uro",
+  "cls": "Prostate & bladder",
+  "pron": "fen-az-oh-PEER-i-deen",
+  "action": "Numbs the urinary tract lining.",
+  "uses": "UTI pain/burning relief",
+  "note": "Turns urine orange-red; short use only.",
+  "deckBrand": "Pyridium",
+  "deckClass": "Urinary analgesic",
+  "img": "/img/pyridium.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Phenazopyridine_pill.jpg",
+  "imgLic": "CC BY-SA 4.0",
+  "brandList": [
+   {
+    "name": "Phenazo",
+    "pron": "FEN-ah-zoh",
+    "tts": "Phenazo"
+   }
+  ]
+ },
+ {
+  "id": "synthroid",
+  "generic": "levothyroxine",
+  "brands": "Synthroid, Eltroxin, Euthyrox",
+  "family": "thyroid",
+  "cls": "Thyroid",
+  "pron": "lee-voe-thye-ROX-een",
+  "action": "Replaces thyroid hormone T4.",
+  "uses": "Hypothyroidism",
+  "note": "Empty stomach, same time daily; separate from calcium/iron by 4 h.",
+  "deckBrand": "Synthroid",
+  "deckClass": "Thyroid hormone",
+  "img": "/img/synthroid.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Levothyroxine_25mcg_Tablets.jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Synthroid",
+    "pron": "SIN-throyd",
+    "tts": "sin throid"
+   },
+   {
+    "name": "Eltroxin",
+    "pron": "el-TROK-sin",
+    "tts": "Eltroxin"
+   },
+   {
+    "name": "Euthyrox",
+    "pron": "yoo-THY-roks",
+    "tts": "you thigh rox"
+   }
+  ]
+ },
+ {
+  "id": "armour-thyroid",
+  "generic": "desiccated thyroid",
+  "brands": "Thyroid (ERFA)",
+  "family": "thyroid",
+  "cls": "Thyroid",
+  "pron": "DES-i-kay-ted THY-royd",
+  "action": "Dried pig thyroid supplying T4 + T3.",
+  "uses": "Hypothyroidism",
+  "note": "US brand Armour Thyroid.",
+  "deckBrand": "Armour Thyroid",
+  "deckClass": "Thyroid hormone",
+  "img": "/img/armour_thyroid.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Thyroid",
+    "pron": "THY-royd",
+    "tts": "Thyroid"
+   }
+  ]
+ },
+ {
+  "id": "tapazole",
+  "generic": "methimazole",
+  "brands": "Tapazole",
+  "family": "thyroid",
+  "cls": "Thyroid",
+  "pron": "meth-IM-a-zole",
+  "action": "Blocks the thyroid from making hormone.",
+  "uses": "Hyperthyroidism (Graves')",
+  "note": "Report sore throat/fever.",
+  "deckBrand": "Tapazole",
+  "deckClass": "Anti thyroid hormone",
+  "img": "/img/tapazole.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Tapazole",
+    "pron": "TAP-ah-zohl",
+    "tts": "Tapazole"
+   }
+  ]
+ },
+ {
+  "id": "cortef",
+  "generic": "hydrocortisone",
+  "brands": "Cortef",
+  "family": "steroid",
+  "cls": "Corticosteroids",
+  "pron": "hye-droe-KOR-ti-sone",
+  "action": "Replaces/acts like the body's cortisol; calms inflammation.",
+  "uses": "Adrenal insufficiency, inflammation",
+  "note": "",
+  "deckBrand": "Cortef",
+  "deckClass": "Corticosteroid",
+  "img": "/img/cortef.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Hydrocortisone_Cortef_10_mg_%D0%9A%D0%BE%D1%80%D1%82%D0%B5%D1%84_%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%BA%D0%BE%D1%80%D1%82%D0%B8%D0%B7%D0%BE%D0%BD.jpg",
+  "imgLic": "CC0",
+  "brandList": [
+   {
+    "name": "Cortef",
+    "pron": "KOR-tef",
+    "tts": "Cortef"
+   }
+  ]
+ },
+ {
+  "id": "deltasone",
+  "generic": "prednisone",
+  "brands": "Generics (Winpred, Apo-Prednisone)",
+  "family": "steroid",
+  "cls": "Corticosteroids",
+  "pron": "PRED-ni-sone",
+  "action": "Corticosteroid: strongly calms inflammation and the immune system.",
+  "uses": "Asthma flares, arthritis, allergies, autoimmune disease",
+  "note": "Take in the morning with food; don't stop long courses suddenly. US: Deltasone/Sterapred.",
+  "deckBrand": "Deltasone",
+  "deckClass": "Corticosteroid",
+  "img": "/img/deltasone.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Pills_-_Round_Circular_Medication_Tablets_(Prednisone)_(55006236418).jpg",
+  "imgLic": "CC BY 4.0",
+  "brandList": [
+   {
+    "name": "Winpred",
+    "pron": "WIN-pred",
+    "tts": "Winpred"
+   },
+   {
+    "name": "Apo-Prednisone",
+    "pron": "AY-poh PRED-nih-sohn",
+    "tts": "Apo Prednisone"
+   }
+  ]
+ },
+ {
+  "id": "medrol",
+  "generic": "methylprednisolone",
+  "brands": "Medrol",
+  "family": "steroid",
+  "cls": "Corticosteroids",
+  "pron": "meth-il-pred-NIS-oh-lone",
+  "action": "Corticosteroid: calms inflammation.",
+  "uses": "Inflammation, allergies, flares",
+  "note": "Dosepak tapers.",
+  "deckBrand": "Medrol",
+  "deckClass": "Corticosteroid",
+  "img": "/img/medrol.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Medrol,_32_mG_methylprednisolone_tablets_by_Pfizer_which_are_made_in_Romania.jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Medrol",
+    "pron": "MED-rol",
+    "tts": "Medrol"
+   }
+  ]
+ },
+ {
+  "id": "androgel",
+  "generic": "testosterone (topical gel)",
+  "brands": "Androgel, Testim",
+  "family": "hormone",
+  "cls": "Sex hormones & birth control",
+  "pron": "tes-TOS-te-rone",
+  "action": "Replaces the male hormone testosterone through the skin.",
+  "uses": "Low testosterone (hypogonadism)",
+  "note": "Wash hands; keep children/women from touching application site.",
+  "deckBrand": "Androgel",
+  "deckClass": "Androgen",
+  "img": "/img/androgel.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Androgel",
+    "pron": "AN-droh-jel",
+    "tts": "Androgel"
+   },
+   {
+    "name": "Testim",
+    "pron": "TES-tim",
+    "tts": "Testim"
+   }
+  ]
+ },
+ {
+  "id": "premarin",
+  "generic": "conjugated estrogens",
+  "brands": "Premarin",
+  "family": "hormone",
+  "cls": "Sex hormones & birth control",
+  "pron": "KON-joo-gay-ted ES-troe-jenz",
+  "action": "Replaces estrogen.",
+  "uses": "Menopause hot flashes",
+  "note": "",
+  "deckBrand": "Premarin",
+  "deckClass": "Estrogen",
+  "img": "/img/premarin.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Premarin",
+    "pron": "PREM-ah-rin",
+    "tts": "Premarin"
+   }
+  ]
+ },
+ {
+  "id": "evista",
+  "generic": "raloxifene",
+  "brands": "Evista",
+  "family": "bone",
+  "cls": "Bones & gout",
+  "pron": "ral-OX-i-feen",
+  "action": "SERM: acts like estrogen on bone, blocks it in breast.",
+  "uses": "Osteoporosis (postmenopausal)",
+  "note": "Clot risk.",
+  "deckBrand": "Evista",
+  "deckClass": "Estrogen modulator",
+  "img": "/img/evista.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Evista",
+    "pron": "eh-VIS-tah",
+    "tts": "Evista"
+   }
+  ]
+ },
+ {
+  "id": "yaz",
+  "generic": "drospirenone / ethinyl estradiol",
+  "brands": "Yaz, Yasmin, Mya, Zarah",
+  "family": "hormone",
+  "cls": "Sex hormones & birth control",
+  "pron": "droe-SPYE-re-none + ETH-in-il es-tra-DYE-ol",
+  "action": "Combined pill: estrogen + progestin stop ovulation.",
+  "uses": "Birth control, acne, PMDD",
+  "note": "Gianvi (US) is a Yaz generic.",
+  "deckBrand": "Yaz",
+  "deckClass": "Oral contraceptive",
+  "img": "/img/yaz.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Yaz",
+    "pron": "YAZ",
+    "tts": "yaz"
+   },
+   {
+    "name": "Yasmin",
+    "pron": "YAZ-min",
+    "tts": "Yasmin"
+   },
+   {
+    "name": "Mya",
+    "pron": "MY-ah",
+    "tts": "my ah"
+   },
+   {
+    "name": "Zarah",
+    "pron": "ZAIR-ah",
+    "tts": "Zarah"
+   }
+  ]
+ },
+ {
+  "id": "kariva",
+  "generic": "desogestrel / ethinyl estradiol",
+  "brands": "Marvelon, Linessa",
+  "family": "hormone",
+  "cls": "Sex hormones & birth control",
+  "pron": "dee-soe-JES-trel + ETH-in-il es-tra-DYE-ol",
+  "action": "Combined pill: stops ovulation.",
+  "uses": "Birth control",
+  "note": "US brand Kariva.",
+  "deckBrand": "Kariva",
+  "deckClass": "Monophasic oral contraceptive",
+  "img": "/img/kariva.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Marvelon",
+    "pron": "MAR-veh-lon",
+    "tts": "Marvelon"
+   },
+   {
+    "name": "Linessa",
+    "pron": "lih-NES-ah",
+    "tts": "Linessa"
+   }
+  ]
+ },
+ {
+  "id": "ortho-tri-cyclen-lo",
+  "generic": "norgestimate / ethinyl estradiol",
+  "brands": "Tri-Cyclen Lo",
+  "family": "hormone",
+  "cls": "Sex hormones & birth control",
+  "pron": "nor-JES-ti-mate + ETH-in-il es-tra-DYE-ol",
+  "action": "Triphasic combined pill: stops ovulation.",
+  "uses": "Birth control",
+  "note": "",
+  "deckBrand": "Ortho-Tri-Cyclen Lo",
+  "deckClass": "Triphasic oral contraceptive",
+  "img": "/img/ortho_tri_cyclen_lo.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Tri-Cyclen Lo",
+    "pron": "TRY SY-klen LOH",
+    "tts": "try sye klen low"
+   }
+  ]
+ },
+ {
+  "id": "fosamax",
+  "generic": "alendronate",
+  "brands": "Fosamax",
+  "family": "bone",
+  "cls": "Bones & gout",
+  "pron": "a-LEN-droe-nate",
+  "action": "Bisphosphonate: slows bone breakdown.",
+  "uses": "Osteoporosis",
+  "note": "Once weekly: empty stomach, full glass water, stay upright 30 min.",
+  "deckBrand": "Fosamax",
+  "deckClass": "Bisphosphonate",
+  "img": "/img/fosamax.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:003783568lg_Alendronic_acid_35_MG_(as_alendronate_sodium_45.7_MG)_Oral_Tablet.jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Fosamax",
+    "pron": "FOS-ah-maks",
+    "tts": "Fosamax"
+   }
+  ]
+ },
+ {
+  "id": "actonel",
+  "generic": "risedronate",
+  "brands": "Actonel",
+  "family": "bone",
+  "cls": "Bones & gout",
+  "pron": "ris-ED-roe-nate",
+  "action": "Bisphosphonate: slows bone breakdown.",
+  "uses": "Osteoporosis",
+  "note": "Same upright/empty-stomach rules as Fosamax.",
+  "deckBrand": "Actonel",
+  "deckClass": "Bone strengthener",
+  "img": "/img/actonel.jpg",
+  "imgSrc": "Anki deck",
+  "brandList": [
+   {
+    "name": "Actonel",
+    "pron": "AK-toh-nel",
+    "tts": "Actonel"
+   }
+  ]
+ },
+ {
+  "id": "zyloprim",
+  "generic": "allopurinol",
+  "brands": "Zyloprim",
+  "family": "bone",
+  "cls": "Bones & gout",
+  "pron": "al-oh-PURE-i-nol",
+  "action": "Blocks xanthine oxidase so less uric acid is made.",
+  "uses": "Gout prevention, kidney stones",
+  "note": "Drink plenty of water.",
+  "deckBrand": "Zyloprim",
+  "deckClass": "Xanthine oxidase inhibitor",
+  "img": "/img/zyloprim.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%BB%D0%BE%D0%BF%D1%83%D1%80%D0%B8%D0%BD%D0%BE%D0%BB_%D0%90%D0%B2%D0%B5%D0%BA%D1%81%D0%B8%D0%BC%D0%B0_(Allopurinol_made_by_Aveksima,_Russian_market)_2025_01.jpg",
+  "imgLic": "CC0",
+  "brandList": [
+   {
+    "name": "Zyloprim",
+    "pron": "ZY-loh-prim",
+    "tts": "zye lo prim"
+   }
+  ]
+ },
+ {
+  "id": "calcium",
+  "generic": "calcium carbonate",
+  "brands": "Caltrate, Tums, Os-Cal",
+  "family": "vit",
+  "cls": "Vitamins & minerals",
+  "pron": "KAL-see-um",
+  "action": "Mineral for bones, nerves and muscles.",
+  "uses": "Calcium deficiency, osteoporosis support, heartburn (Tums)",
+  "note": "Separate from thyroid meds, iron, some antibiotics.",
+  "deckBrand": "Calcium",
+  "deckClass": "Vitamin",
+  "img": "/img/calcium.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Calcium-Tablets-2007.jpg",
+  "imgLic": "CC BY 3.0",
+  "brandList": [
+   {
+    "name": "Caltrate",
+    "pron": "KAL-trayt",
+    "tts": "Caltrate"
+   },
+   {
+    "name": "Tums",
+    "pron": "TUMZ",
+    "tts": "Tums"
+   },
+   {
+    "name": "Os-Cal",
+    "pron": "AHS KAL",
+    "tts": "oss cal"
+   }
+  ]
+ },
+ {
+  "id": "folic-acid",
+  "generic": "folic acid",
+  "brands": "Generics",
+  "family": "vit",
+  "cls": "Vitamins & minerals",
+  "pron": "FOE-lik AS-id",
+  "action": "B vitamin needed to make DNA and red blood cells.",
+  "uses": "Pregnancy planning, deficiency, with methotrexate",
+  "note": "",
+  "deckBrand": "Folic Acid",
+  "deckClass": "Vitamin",
+  "img": "/img/folic_acid.svg",
+  "imgSrc": "generated",
+  "brandList": []
+ },
+ {
+  "id": "iron",
+  "generic": "ferrous sulfate",
+  "brands": "Generics (Ferodan), Palafer (ferrous fumarate)",
+  "family": "vit",
+  "cls": "Vitamins & minerals",
+  "pron": "FER-us SUL-fate",
+  "action": "Supplies iron to make hemoglobin.",
+  "uses": "Iron-deficiency anemia",
+  "note": "Dark stools normal; separate from antacids, thyroid meds.",
+  "deckBrand": "Iron",
+  "deckClass": "Supplement",
+  "img": "/img/iron.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:RECALLED_%E2%80%93_Ferrous_Sulfate_Tablets,_325_mg_(8390240271).jpg",
+  "imgLic": "Public domain",
+  "brandList": [
+   {
+    "name": "Ferodan",
+    "pron": "FAIR-oh-dan",
+    "tts": "Ferodan"
+   },
+   {
+    "name": "Palafer",
+    "pron": "PAL-ah-fer",
+    "tts": "Palafer"
+   }
+  ]
+ },
+ {
+  "id": "vitamin-b12",
+  "generic": "cyanocobalamin",
+  "brands": "Generics",
+  "family": "vit",
+  "cls": "Vitamins & minerals",
+  "pron": "sye-an-oh-koe-BAL-a-min",
+  "action": "Vitamin B12 for nerves and red blood cells.",
+  "uses": "B12 deficiency, pernicious anemia",
+  "note": "",
+  "deckBrand": "Vitamin B12",
+  "deckClass": "Vitamin",
+  "img": "/img/vitamin_b12.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:SampleCyanocobalaminn.jpg",
+  "imgLic": "CC BY-SA 3.0",
+  "brandList": []
+ },
+ {
+  "id": "vitamin-d-50-000",
+  "generic": "ergocalciferol (vitamin D2)",
+  "brands": "Ostoforte (50,000 IU)",
+  "family": "vit",
+  "cls": "Vitamins & minerals",
+  "pron": "er-goe-kal-SIF-er-ol",
+  "action": "High-dose vitamin D2; helps absorb calcium.",
+  "uses": "Vitamin D deficiency",
+  "note": "Usually once weekly.",
+  "deckBrand": "Vitamin D 50,000",
+  "deckClass": "Vitamin",
+  "img": "/img/vitamin_d_50_000.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "Ostoforte",
+    "pron": "os-toh-FOR-tay",
+    "tts": "osto for tay"
+   }
+  ]
+ },
+ {
+  "id": "vitamin-d3",
+  "generic": "cholecalciferol (vitamin D3)",
+  "brands": "D-Vi-Sol, Jamieson D3, generics",
+  "family": "vit",
+  "cls": "Vitamins & minerals",
+  "pron": "koe-le-kal-SIF-er-ol",
+  "action": "Vitamin D3; helps absorb calcium for bones.",
+  "uses": "Vitamin D deficiency/prevention",
+  "note": "Deck listed with alpha-tocopherol; standard D3 is cholecalciferol alone.",
+  "deckBrand": "Vitamin D3",
+  "deckClass": "Vitamin",
+  "img": "/img/vitamin_d3.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "D-Vi-Sol",
+    "pron": "D VY SOL",
+    "tts": "D vye sol"
+   },
+   {
+    "name": "Jamieson D3",
+    "pron": "JAY-mee-son D-3",
+    "tts": "Jamieson D 3"
+   }
+  ]
+ },
+ {
+  "id": "k-dur",
+  "generic": "potassium chloride",
+  "brands": "K-Dur, Micro-K Extencaps, Slow-K, K-Lyte",
+  "family": "vit",
+  "cls": "Vitamins & minerals",
+  "pron": "poe-TAS-ee-um KLOR-ide",
+  "action": "Replaces potassium lost (e.g. from diuretics).",
+  "uses": "Low potassium",
+  "note": "Take with food and a full glass of water.",
+  "deckBrand": "K-Dur, Klor-Con, Klor-Con M, Micro K",
+  "deckClass": "Electrolyte",
+  "img": "/img/k_dur.svg",
+  "imgSrc": "generated",
+  "brandList": [
+   {
+    "name": "K-Dur",
+    "pron": "K DUR",
+    "tts": "K dur"
+   },
+   {
+    "name": "Micro-K Extencaps",
+    "pron": "MY-kroh K EK-sten-kaps",
+    "tts": "Micro K Extencaps"
+   },
+   {
+    "name": "Slow-K",
+    "pron": "SLOH K",
+    "tts": "slow K"
+   },
+   {
+    "name": "K-Lyte",
+    "pron": "K LYTE",
+    "tts": "K light"
+   }
+  ]
+ },
+ {
+  "id": "xalatan",
+  "generic": "latanoprost",
+  "brands": "Xalatan",
+  "family": "other",
+  "cls": "Other specialty drugs",
+  "pron": "la-TAN-oh-prost",
+  "action": "Prostaglandin eye drop: helps fluid drain from the eye, lowering pressure.",
+  "uses": "Glaucoma",
+  "note": "One drop at bedtime; may darken iris.",
+  "deckBrand": "Xalatan",
+  "deckClass": "Prostaglandin analogue",
+  "img": "/img/xalatan.jpg",
+  "imgSrc": "https://commons.wikimedia.org/wiki/File:Xalatan_(latanoprost)_by_Pfizer_Belgium_for_Russian_market,_2024_01.jpg",
+  "imgLic": "CC0",
+  "brandList": [
+   {
+    "name": "Xalatan",
+    "pron": "ZAL-ah-tan",
+    "tts": "zal a tan"
+   }
+  ]
+ }
+]

@@ -1,0 +1,195 @@
+# img|generic|canadian brands|family|pronunciation|what it does|uses|note
+accupril|quinapril|Accupril|ace|KWIN-a-pril|Blocks the ACE enzyme so less angiotensin II forms; vessels relax and BP drops.|High blood pressure, heart failure|
+altace|ramipril|Altace|ace|ra-MI-pril|Blocks ACE so blood vessels relax; also protects heart and kidneys.|High blood pressure, heart attack/stroke prevention, heart failure|
+lotensin|benazepril|Lotensin|ace|ben-AY-ze-pril|Blocks ACE so vessels relax and BP drops.|High blood pressure|
+vasotec|enalapril|Vasotec|ace|e-NAL-a-pril|Blocks ACE so vessels relax and the heart works less hard.|High blood pressure, heart failure|
+zestril|lisinopril|Zestril, Prinivil|ace|ly-SIN-oh-pril|Blocks ACE so vessels relax and BP drops.|High blood pressure, heart failure, after heart attack|
+benicar|olmesartan|Olmetec|arb|ol-me-SAR-tan|Blocks angiotensin II from attaching to its receptor, so vessels stay relaxed.|High blood pressure|US brand Benicar; Canadian brand Olmetec.
+cozaar|losartan|Cozaar|arb|loh-SAR-tan|Blocks the angiotensin II receptor so vessels relax.|High blood pressure, kidney protection in diabetes|
+diovan|valsartan|Diovan|arb|val-SAR-tan|Blocks the angiotensin II receptor so vessels relax.|High blood pressure, heart failure|
+edarbi|azilsartan|Edarbi|arb|ay-zil-SAR-tan|Blocks the angiotensin II receptor so vessels relax.|High blood pressure|
+diovan_hct|valsartan / hydrochlorothiazide|Diovan HCT|bpcombo|val-SAR-tan + hy-droh-klor-oh-THY-a-zide|ARB relaxes vessels + thiazide diuretic removes extra salt and water.|High blood pressure|
+hyzaar|losartan / hydrochlorothiazide|Hyzaar|bpcombo|loh-SAR-tan + hy-droh-klor-oh-THY-a-zide|ARB relaxes vessels + thiazide removes extra fluid.|High blood pressure|
+zestoretic|lisinopril / hydrochlorothiazide|Zestoretic|bpcombo|ly-SIN-oh-pril + hy-droh-klor-oh-THY-a-zide|ACE inhibitor relaxes vessels + thiazide removes extra fluid.|High blood pressure|
+lotrel|amlodipine / benazepril|Lotrel (US brand; not marketed in Canada)|bpcombo|am-LOH-di-peen + ben-AY-ze-pril|CCB widens arteries + ACE inhibitor relaxes vessels.|High blood pressure|Not marketed in Canada as a combo; patients usually take the two separately.
+bystolic|nebivolol|Bystolic (US; limited/not marketed in Canada)|bb|ne-BIV-oh-lol|Blocks beta-1 receptors so the heart beats slower and softer.|High blood pressure|Verify availability on Health Canada DPD.
+coreg|carvedilol|Coreg (US); generics e.g. Apo-Carvedilol|bb|KAR-ve-dil-ol|Blocks beta and alpha receptors: slower heart + wider vessels.|Heart failure, high blood pressure|In Canada sold as generic carvedilol.
+inderal|propranolol|Inderal-LA|bb|proe-PRAN-oh-lol|Non-selective beta-blocker: slows heart, calms adrenaline effects.|High blood pressure, migraine prevention, tremor, performance anxiety|
+lopressor|metoprolol|Lopressor, Betaloc|bb|me-TOE-proe-lol|Blocks beta-1 receptors on the heart: slower, gentler beats.|High blood pressure, angina, after heart attack, heart failure (SR)|
+tenormin|atenolol|Tenormin|bb|a-TEN-oh-lol|Blocks beta-1 receptors on the heart.|High blood pressure, angina|
+trandate|labetalol|Trandate|bb|la-BET-a-lol|Blocks alpha and beta receptors to lower BP.|High blood pressure (often in pregnancy)|
+calan|verapamil|Isoptin SR|ccb|ver-AP-a-mil|Blocks calcium entry into heart and vessel muscle; slows heart rate and relaxes vessels.|High blood pressure, angina, heart rhythm control|US brand Calan; Canada Isoptin SR.
+cardizem|diltiazem|Cardizem CD, Tiazac|ccb|dil-TY-a-zem|Blocks calcium channels in heart and vessels; slows heart, relaxes arteries.|High blood pressure, angina, atrial fibrillation rate control|
+norvasc|amlodipine|Norvasc|ccb|am-LOH-di-peen|Blocks calcium in artery walls so they widen.|High blood pressure, angina|
+procardia|nifedipine|Adalat XL|ccb|ny-FED-i-peen|Blocks calcium in artery walls so they widen.|High blood pressure, angina|US brand Procardia; Canada Adalat XL.
+aldactone|spironolactone|Aldactone|diur|speer-on-oh-LAK-tone|Blocks aldosterone in the kidney: removes salt/water but keeps potassium.|Heart failure, high BP, edema, low potassium, acne/hair (off-label)|
+lasix|furosemide|Lasix|diur|fyoor-OH-se-mide|Strong 'loop' diuretic: makes kidneys flush out salt and water fast.|Edema (fluid), heart failure, high blood pressure|
+maxzide|triamterene / hydrochlorothiazide|Apo-Triazide, Novo-Triamzide (generics)|diur|try-AM-ter-een + hy-droh-klor-oh-THY-a-zide|Thiazide removes fluid; triamterene keeps potassium from being lost.|High blood pressure, edema|US brands Maxzide/Dyazide.
+apresoline|hydralazine|Apresoline (discontinued); generic Apo-Hydralazine|otherbp|hy-DRAL-a-zeen|Directly relaxes artery walls.|High blood pressure, heart failure (with nitrate)|
+catapres_tts|clonidine|Catapres, Dixarit|otherbp|KLON-i-deen|Calms the brain's 'fight or flight' signals (alpha-2 agonist), lowering BP.|High blood pressure, ADHD, hot flashes (Dixarit)|Catapres-TTS patch is US.
+tenex|guanfacine|Intuniv XR|adhd|GWAN-fa-seen|Alpha-2 agonist: calms brain signals, improves focus and impulse control.|ADHD (Intuniv XR); older use high BP|Tenex (IR, BP) is US; Canada uses Intuniv XR for ADHD.
+imdur|isosorbide mononitrate|Imdur|heart|eye-soe-SOR-bide mon-oh-NY-trate|Releases nitric oxide to widen veins and arteries; heart needs less oxygen.|Angina prevention|
+nitrostat|nitroglycerin|Nitrostat, Nitrolingual Pumpspray|heart|ny-troe-GLI-ser-in|Fast nitric-oxide release widens vessels to stop chest pain.|Acute angina (chest pain) relief|Sublingual: may repeat q5min up to 3 doses; call 911 if pain persists.
+lanoxin|digoxin|Toloxin, Lanoxin|heart|di-JOX-in|Makes heart contract stronger and slows heart rate.|Heart failure, atrial fibrillation|Narrow therapeutic index.
+crestor|rosuvastatin|Crestor|statin|roe-SOO-va-stat-in|Blocks HMG-CoA reductase, the liver enzyme that makes cholesterol.|High cholesterol, heart attack/stroke prevention|
+lipitor|atorvastatin|Lipitor|statin|a-TOR-va-stat-in|Blocks the liver's cholesterol-making enzyme.|High cholesterol, heart attack/stroke prevention|
+mevacor|lovastatin|Mevacor (discontinued); generics|statin|LOE-va-stat-in|Blocks the liver's cholesterol-making enzyme.|High cholesterol|Take with evening meal.
+pravachol|pravastatin|Pravachol (discontinued); generics|statin|PRA-va-stat-in|Blocks the liver's cholesterol-making enzyme.|High cholesterol|
+zocor|simvastatin|Zocor|statin|SIM-va-stat-in|Blocks the liver's cholesterol-making enzyme.|High cholesterol|Usually taken in the evening.
+lopid|gemfibrozil|Lopid|lipid|jem-FY-broe-zil|Fibrate: activates PPAR-alpha to burn fats, lowering triglycerides.|High triglycerides|
+tricor|fenofibrate|Lipidil Supra, Lipidil EZ|lipid|fen-oh-FY-brate|Fibrate: lowers triglycerides, raises HDL.|High triglycerides, mixed lipids|US brand Tricor.
+zetia|ezetimibe|Ezetrol|lipid|e-ZET-i-mibe|Blocks cholesterol absorption in the gut.|High cholesterol (often with a statin)|US brand Zetia; Canada Ezetrol.
+coumadin|warfarin|Coumadin (discontinued 2020); generic Taro-Warfarin|blood|WAR-far-in|Blocks vitamin K recycling so fewer clotting factors are made.|Prevent/treat clots: AFib, DVT/PE, mechanical valves|INR monitoring; many drug and food (vitamin K) interactions.
+eliquis|apixaban|Eliquis|blood|a-PIX-a-ban|Directly blocks clotting factor Xa.|Stroke prevention in AFib, DVT/PE treatment & prevention|
+xarelto|rivaroxaban|Xarelto|blood|riv-a-ROX-a-ban|Directly blocks clotting factor Xa.|Stroke prevention in AFib, DVT/PE|Higher doses taken with food.
+plavix|clopidogrel|Plavix|blood|kloh-PID-oh-grel|Stops platelets from sticking together.|Prevent heart attack/stroke, after stents|
+aspir_low|acetylsalicylic acid (ASA)|Aspirin 81 mg, Entrophen, Rivasol|blood|a-SEE-til-sal-i-SIL-ik AS-id|Low dose: blocks platelet COX permanently so clots form less; high dose: pain/fever relief.|Heart attack/stroke prevention (81 mg); pain, fever|In Canada called ASA. Ecotrin is US.
+glucophage|metformin|Glucophage, Glumetza|dmoral|met-FOR-min|Tells the liver to make less sugar and helps muscles use insulin.|Type 2 diabetes (first-line)|Take with meals to reduce stomach upset.
+amaryl|glimepiride|Amaryl|dmoral|glye-MEP-i-ride|Sulfonylurea: squeezes more insulin out of the pancreas.|Type 2 diabetes|Can cause low blood sugar.
+micronase|glyburide|Diabeta|dmoral|GLYE-byoor-ide|Sulfonylurea: makes the pancreas release more insulin.|Type 2 diabetes|Canada brand Diabeta; Micronase is US.
+glucotrol|glipizide|Glucotrol (US; not marketed in Canada)|dmoral|GLIP-i-zide|Sulfonylurea: makes the pancreas release more insulin.|Type 2 diabetes|Not marketed in Canada; gliclazide (Diamicron) is the Canadian equivalent.
+actos|pioglitazone|Actos|dmoral|pye-oh-GLI-ta-zone|Makes fat and muscle cells more sensitive to insulin (TZD).|Type 2 diabetes|Can cause fluid retention.
+januvia|sitagliptin|Januvia|dmoral|sit-a-GLIP-tin|DPP-4 inhibitor: keeps the gut's incretin hormones active longer so more insulin is released after meals.|Type 2 diabetes|
+janumet|sitagliptin / metformin|Janumet, Janumet XR|dmoral|sit-a-GLIP-tin + met-FOR-min|DPP-4 inhibitor + metformin combination.|Type 2 diabetes|
+jardiance|empagliflozin|Jardiance|dmoral|em-pa-gli-FLOE-zin|SGLT2 inhibitor: kidneys pee out extra sugar.|Type 2 diabetes, heart failure, kidney disease|Stay hydrated; genital hygiene.
+ozempic|semaglutide|Ozempic (also Rybelsus tablet, Wegovy)|glp1|sem-a-GLOO-tide|GLP-1 agonist: boosts insulin after meals, slows stomach emptying, reduces appetite.|Type 2 diabetes; weight (Wegovy)|Once-weekly pen; store unopened pens in fridge.
+victoza|liraglutide|Victoza (Saxenda for weight)|glp1|lir-a-GLOO-tide|GLP-1 agonist: more insulin after meals, less appetite.|Type 2 diabetes|Once-daily pen.
+trulicity|dulaglutide|Trulicity|glp1|doo-la-GLOO-tide|GLP-1 agonist: more insulin after meals, less appetite.|Type 2 diabetes|Once-weekly pen.
+humalog|insulin lispro|Humalog, Admelog|insulin|IN-su-lin LYE-sproe|Rapid-acting insulin: covers a meal's sugar.|Diabetes (mealtime)|Inject 0-15 min before meals.
+novolog|insulin aspart|NovoRapid, Fiasp|insulin|IN-su-lin AS-part|Rapid-acting insulin for meals.|Diabetes (mealtime)|US brand NovoLog; Canada NovoRapid.
+humulin_n|insulin NPH (isophane)|Humulin N, Novolin ge NPH|insulin|IN-su-lin N-P-H|Intermediate-acting (cloudy) insulin; lasts about half a day.|Diabetes (basal)|Roll gently to mix before use.
+lantus|insulin glargine|Lantus, Basaglar, Toujeo|insulin|IN-su-lin GLAR-jeen|Long-acting basal insulin, steady for ~24 h.|Diabetes (basal, once daily)|
+levemir|insulin detemir|Levemir|insulin|IN-su-lin DE-te-mir|Long-acting basal insulin.|Diabetes (basal)|Being discontinued globally.
+tresiba|insulin degludec|Tresiba|insulin|IN-su-lin de-GLOO-dek|Ultra-long-acting basal insulin (~42 h).|Diabetes (basal)|
+celexa|citalopram|Celexa|ssri|sye-TAL-oh-pram|Blocks serotonin reuptake so more serotonin stays between nerve cells.|Depression, anxiety|
+lexapro|escitalopram|Cipralex|ssri|es-sye-TAL-oh-pram|Blocks serotonin reuptake.|Depression, anxiety|US brand Lexapro; Canada Cipralex.
+paxil|paroxetine|Paxil, Paxil CR|ssri|pa-ROX-e-teen|Blocks serotonin reuptake.|Depression, anxiety, panic, OCD|
+prozac|fluoxetine|Prozac|ssri|floo-OX-e-teen|Blocks serotonin reuptake; very long-lasting.|Depression, OCD, bulimia, panic|
+zoloft|sertraline|Zoloft|ssri|SER-tra-leen|Blocks serotonin reuptake.|Depression, anxiety, PTSD, OCD|
+cymbalta|duloxetine|Cymbalta|antidep|doo-LOX-e-teen|SNRI: boosts serotonin and norepinephrine.|Depression, anxiety, nerve pain, fibromyalgia|
+effexor|venlafaxine|Effexor XR|antidep|VEN-la-fax-een|SNRI: boosts serotonin and norepinephrine.|Depression, anxiety, panic|Don't stop abruptly.
+pristiq|desvenlafaxine|Pristiq|antidep|des-ven-la-FAX-een|SNRI: boosts serotonin and norepinephrine.|Depression|
+desyrel|trazodone|Desyrel (discontinued); generics|antidep|TRAZ-oh-done|Blocks serotonin 5-HT2 receptors and reuptake; sedating.|Insomnia (low dose), depression|
+remeron|mirtazapine|Remeron, Remeron RD|antidep|mir-TAZ-a-peen|Boosts serotonin and norepinephrine release; sedating, increases appetite.|Depression, sleep, appetite|
+wellbutrin_xl|bupropion|Wellbutrin XL, Zyban|antidep|byoo-PROE-pee-on|Boosts dopamine and norepinephrine (NDRI).|Depression, smoking cessation (Zyban)|No sexual side effects; avoid in seizure disorders.
+elavil|amitriptyline|Elavil (discontinued); generics|antidep|a-mee-TRIP-ti-leen|Tricyclic: blocks serotonin/norepinephrine reuptake; sedating.|Nerve pain, migraine prevention, sleep, depression|
+pamelor|nortriptyline|Aventyl|antidep|nor-TRIP-ti-leen|Tricyclic: blocks norepinephrine/serotonin reuptake.|Nerve pain, depression|US brand Pamelor; Canada Aventyl.
+ativan|lorazepam|Ativan|benzo|lor-AZ-e-pam|Enhances GABA, the brain's calming signal.|Anxiety, sedation, seizures|Controlled (targeted) substance.
+klonopin|clonazepam|Rivotril|benzo|kloe-NAZ-e-pam|Enhances GABA; long-acting.|Seizures, panic disorder|US brand Klonopin; Canada Rivotril.
+restoril|temazepam|Restoril|benzo|te-MAZ-e-pam|Enhances GABA to promote sleep.|Insomnia (short term)|
+valium|diazepam|Valium|benzo|dye-AZ-e-pam|Enhances GABA; long-acting.|Anxiety, muscle spasm, alcohol withdrawal|
+xanax|alprazolam|Xanax, Xanax TS|benzo|al-PRAY-zoe-lam|Enhances GABA; fast-acting.|Anxiety, panic disorder|
+buspar|buspirone|BuSpar (discontinued); generics|benzo|byoo-SPYE-rone|Partial agonist at serotonin 5-HT1A receptors; not a benzo, not habit-forming.|Generalized anxiety|Takes 2-4 weeks to work.
+ambien|zolpidem|Sublinox|benzo|ZOLE-pi-dem|'Z-drug': acts on the GABA-A benzodiazepine site to induce sleep.|Insomnia (short term)|US brand Ambien; Canada Sublinox (sublingual).
+abilify|aripiprazole|Abilify, Abilify Maintena|psych|air-i-PIP-ra-zole|Atypical antipsychotic: partial dopamine agonist, balances dopamine and serotonin.|Schizophrenia, bipolar, add-on for depression|
+haldol|haloperidol|Haldol (discontinued oral); generics|psych|ha-loe-PER-i-dol|Typical antipsychotic: strongly blocks dopamine D2.|Schizophrenia, delirium, Tourette's|
+risperdal|risperidone|Risperdal, Risperdal Consta|psych|ris-PER-i-done|Atypical: blocks dopamine D2 and serotonin 5-HT2A.|Schizophrenia, bipolar|
+seroquel|quetiapine|Seroquel, Seroquel XR|psych|kwe-TYE-a-peen|Atypical: blocks dopamine and serotonin; sedating.|Schizophrenia, bipolar, add-on depression|
+lithobid|lithium carbonate|Carbolith, Lithane|psych|LITH-ee-um|Mood stabilizer; exact mechanism unclear, steadies nerve signalling.|Bipolar disorder|Narrow therapeutic index: blood levels, hydration. US brand Lithobid.
+adderall_xr|amphetamine mixed salts|Adderall XR|adhd|am-FET-a-meen|Releases dopamine and norepinephrine to improve focus.|ADHD|Controlled; take in morning.
+concerta|methylphenidate|Concerta, Ritalin, Biphentin, Foquest|adhd|meth-il-FEN-i-date|Blocks dopamine/norepinephrine reuptake to improve focus.|ADHD|
+focalin_xr|dexmethylphenidate|Focalin XR (US; not marketed in Canada)|adhd|dex-meth-il-FEN-i-date|Active half of methylphenidate; boosts dopamine/norepinephrine.|ADHD|Not marketed in Canada.
+vyvanse|lisdexamfetamine|Vyvanse|adhd|lis-dex-am-FET-a-meen|Prodrug converted to dextroamphetamine; boosts dopamine/norepinephrine.|ADHD, binge-eating disorder|
+strattera|atomoxetine|Strattera|adhd|AT-oh-mox-e-teen|Non-stimulant: blocks norepinephrine reuptake.|ADHD|Not a controlled substance.
+adipex|phentermine|Adipex-P (US); not marketed in Canada|other|FEN-ter-meen|Stimulant that suppresses appetite.|Short-term obesity treatment|Not marketed in Canada.
+depakote_er|divalproex sodium|Epival|epilepsy|dye-val-PROE-ex|Raises GABA and calms overactive nerve firing.|Seizures, bipolar mania, migraine prevention|US brand Depakote; Canada Epival. Avoid in pregnancy.
+dilantin|phenytoin|Dilantin|epilepsy|FEN-i-toyn|Blocks sodium channels so nerves can't fire too rapidly.|Seizures|Narrow therapeutic index.
+keppra|levetiracetam|Keppra|epilepsy|lee-ve-tye-RA-se-tam|Binds SV2A protein to calm nerve signal release.|Seizures|
+lamictal|lamotrigine|Lamictal|epilepsy|la-MOE-tri-jeen|Blocks sodium channels and glutamate release.|Seizures, bipolar depression prevention|Report any rash right away.
+tegretol|carbamazepine|Tegretol, Tegretol CR|epilepsy|kar-ba-MAZ-e-peen|Blocks sodium channels.|Seizures, trigeminal neuralgia, bipolar|Many interactions.
+topamax|topiramate|Topamax|epilepsy|toe-PYRE-a-mate|Multiple actions: blocks sodium channels, boosts GABA.|Seizures, migraine prevention|Drink plenty of water.
+trileptal|oxcarbazepine|Trileptal|epilepsy|ox-kar-BAZ-e-peen|Blocks sodium channels.|Partial seizures|
+neurontin|gabapentin|Neurontin|epilepsy|GA-ba-pen-tin|Binds calcium channels on nerves to calm pain signals.|Nerve pain, seizures|
+lyrica|pregabalin|Lyrica|epilepsy|pre-GAB-a-lin|Binds calcium channels on nerves to calm pain signals.|Nerve pain, fibromyalgia|
+aricept|donepezil|Aricept|neuro|doe-NEP-e-zil|Blocks the enzyme that breaks down acetylcholine (memory messenger).|Alzheimer's dementia|
+namenda|memantine|Ebixa|neuro|MEM-an-teen|Blocks NMDA receptors, protecting nerves from glutamate overload.|Moderate-severe Alzheimer's|US brand Namenda; Canada Ebixa.
+requip|ropinirole|Requip|neuro|roe-PIN-i-role|Dopamine agonist: mimics dopamine in the brain.|Parkinson's, restless legs syndrome|
+cogentin|benztropine|Generic (PMS-Benztropine)|neuro|BENZ-troe-peen|Anticholinergic: rebalances acetylcholine vs dopamine.|Parkinson's, antipsychotic movement side effects|
+imitrex|sumatriptan|Imitrex|neuro|soo-ma-TRIP-tan|Triptan: activates serotonin 5-HT1B/1D to narrow swollen head vessels.|Migraine attacks|For attacks, not prevention.
+celebrex|celecoxib|Celebrex|nsaid|sel-e-KOX-ib|Selectively blocks COX-2 to reduce inflammation with less stomach irritation.|Arthritis pain, inflammation|
+mobic|meloxicam|Mobicox|nsaid|mel-OX-i-kam|NSAID: blocks COX enzymes that make inflammatory prostaglandins.|Osteoarthritis, rheumatoid arthritis|US brand Mobic; Canada Mobicox.
+motrin|ibuprofen|Advil, Motrin IB|nsaid|eye-byoo-PROE-fen|NSAID: blocks COX enzymes to reduce pain, fever and swelling.|Pain, fever, inflammation|Take with food.
+relafen|nabumetone|Relafen (discontinued); generics|nsaid|na-BYOO-me-tone|NSAID: blocks COX enzymes.|Arthritis|
+tylenol|acetaminophen|Tylenol, Tempra|nsaid|a-seet-a-MIN-oh-fen|Reduces pain and fever in the brain; not anti-inflammatory.|Pain, fever|Max 4 g/day in healthy adults; watch combo products.
+duragesic|fentanyl transdermal|Duragesic MAT|opioid|FEN-ta-nil|Strong opioid patch: activates mu-opioid receptors to block pain.|Severe chronic pain|Change every 72 h; avoid heat; fold and dispose safely.
+oxycontin|oxycodone (controlled release)|OxyNEO (Canada), Oxy-IR, Percocet (with acetaminophen)|opioid|ox-ee-KOE-done|Opioid: activates mu receptors to block pain.|Moderate-severe pain|OxyContin replaced by tamper-resistant OxyNEO in Canada.
+ultram|tramadol|Ultram, Zytram XL, Tridural; Tramacet (with acetaminophen)|opioid|TRAM-a-dol|Weak opioid + boosts serotonin/norepinephrine.|Moderate pain|
+vicodin|hydrocodone / acetaminophen|Vicodin (US; not marketed in Canada)|opioid|hye-droe-KOE-done + a-seet-a-MIN-oh-fen|Opioid + acetaminophen for pain.|Pain|Not available in Canada; hydrocodone in Canada is mainly cough syrups (e.g. Hycodan).
+suboxone|buprenorphine / naloxone|Suboxone, Sublocade (buprenorphine injection)|opioid|byoo-pre-NOR-feen + nal-OX-one|Partial opioid agonist eases cravings/withdrawal; naloxone deters injection misuse.|Opioid use disorder|Sublingual: dissolve under tongue.
+flexeril|cyclobenzaprine|Flexeril (discontinued); generics|muscle|sye-kloe-BEN-za-preen|Acts in the brainstem to reduce muscle spasm.|Acute muscle spasm|Drowsiness.
+lioresal|baclofen|Lioresal|muscle|BAK-loe-fen|GABA-B agonist in the spinal cord, relaxes spasticity.|Spasticity (MS, spinal cord injury)|Don't stop abruptly.
+robaxin|methocarbamol|Robaxin, Robaxacet (with acetaminophen)|muscle|meth-oh-KAR-ba-mol|Central muscle relaxant.|Muscle spasm, back pain|
+soma|carisoprodol|Soma (withdrawn from Canada 2013)|muscle|kar-eye-soe-PROE-dol|Central muscle relaxant; converts to meprobamate (sedative).|Acute muscle pain|No longer sold in Canada.
+zanaflex|tizanidine|Zanaflex (generics)|muscle|tye-ZAN-i-deen|Alpha-2 agonist that reduces nerve signals causing spasticity.|Spasticity|
+amoxil|amoxicillin|Generics (Apo-Amoxi, Novamoxin)|pen|a-mox-i-SIL-in|Penicillin: breaks bacterial cell walls.|Ear, throat, chest and dental infections|US brand Amoxil; Canada mostly generic.
+augmentin|amoxicillin / clavulanate|Clavulin|pen|a-mox-i-SIL-in + KLAV-yoo-la-nate|Amoxicillin + clavulanate (protects it from bacterial enzymes that destroy penicillin).|Sinus, ear, bite and skin infections|US brand Augmentin; Canada Clavulin. Take with food.
+pen_vk|penicillin V potassium|Generics (Apo-Pen VK, PVF K)|pen|pen-i-SIL-in vee|Penicillin: breaks bacterial cell walls.|Strep throat, dental infections|Take on an empty stomach.
+keflex|cephalexin|Keflex|pen|sef-a-LEX-in|1st-gen cephalosporin: breaks bacterial cell walls.|Skin, urinary, throat infections|
+avelox|moxifloxacin|Avelox; Vigamox (eye drops)|abx|mox-i-FLOX-a-sin|Fluoroquinolone: blocks bacterial DNA copying.|Pneumonia, sinus infection|Separate from antacids, iron, calcium.
+cipro|ciprofloxacin|Cipro|abx|sip-roe-FLOX-a-sin|Fluoroquinolone: blocks bacterial DNA copying.|Urinary tract and other infections|Separate from dairy/calcium/iron by 2 h before, 6 h after.
+levaquin|levofloxacin|Generics (Levaquin discontinued)|abx|lee-voe-FLOX-a-sin|Fluoroquinolone: blocks bacterial DNA copying.|Pneumonia, sinus, urinary infections|
+bactrim|sulfamethoxazole / trimethoprim|Septra (discontinued); generics e.g. Apo-Sulfatrim|abx|sul-fa-meth-OX-a-zole + trye-METH-oh-prim|Blocks two steps in bacterial folate production.|UTI, skin (MRSA) infections|Sulfa allergy check; drink water.
+cleocin|clindamycin|Dalacin C|abx|klin-da-MYE-sin|Lincosamide: blocks bacterial protein making.|Dental, skin, bone infections|US brand Cleocin; Canada Dalacin C.
+vibramycin|doxycycline|Vibra-Tabs, Doxycin|abx|dox-i-SYE-kleen|Tetracycline: blocks bacterial protein making.|Acne, chest infections, Lyme disease, malaria prevention|Take upright with a full glass of water; avoid sun; separate from calcium/iron.
+zithromax|azithromycin|Zithromax|abx|a-zith-roe-MYE-sin|Macrolide: blocks bacterial protein making.|Chest, throat infections, chlamydia|Often a 5-day 'Z-pack'.
+furadantin|nitrofurantoin|Macrobid, Macrodantin|abx|nye-troe-fyoor-AN-toyn|Damages bacterial DNA; concentrates in urine.|Bladder infections (UTI)|Take with food; may turn urine brown. US Furadantin.
+bactroban|mupirocin|Bactroban|abx|myoo-PEER-oh-sin|Topical antibiotic: blocks bacterial protein making.|Impetigo, skin infections|
+diflucan|fluconazole|Diflucan|antiinf|floo-KON-a-zole|Azole antifungal: blocks fungal cell membrane building.|Yeast infections (vaginal, oral)|Single 150 mg dose for vaginal yeast.
+tamiflu|oseltamivir|Tamiflu|antiinf|os-el-TAM-i-vir|Neuraminidase inhibitor: stops flu virus from leaving infected cells.|Influenza treatment and prevention|Start within 48 h of symptoms.
+valtrex|valacyclovir|Valtrex|antiinf|val-ay-SYE-kloe-veer|Prodrug of acyclovir: blocks herpes virus DNA copying.|Cold sores, shingles, genital herpes|
+zovirax|acyclovir|Zovirax|antiinf|ay-SYE-kloe-veer|Blocks herpes virus DNA copying.|Herpes, shingles, chickenpox|
+plaquenil|hydroxychloroquine|Plaquenil|other|hye-drox-ee-KLOR-oh-kwin|Calms the immune system; also an antimalarial.|Lupus, rheumatoid arthritis, malaria|Yearly eye exams.
+advair_diskus|fluticasone / salmeterol|Advair Diskus, Advair HFA, Wixela|resp|floo-TIK-a-sone + sal-ME-te-role|Inhaled steroid calms airway inflammation + long-acting beta-2 agonist (LABA) opens airways.|Asthma, COPD (maintenance)|Rinse mouth after use. Not for rescue.
+combivent|ipratropium / salbutamol|Combivent Respimat|resp|i-pra-TROE-pee-um + sal-BYOO-ta-mole|Anticholinergic + short-acting beta-2 agonist: two ways to open airways.|COPD|Canada says salbutamol (US: albuterol).
+proair_hfa|salbutamol (albuterol in US)|Ventolin HFA, Airomir|resp|sal-BYOO-ta-mole|Short-acting beta-2 agonist: relaxes airway muscle within minutes.|Asthma/COPD rescue inhaler|The 'blue puffer'. ProAir/Proventil are US.
+spiriva_handihaler|tiotropium|Spiriva HandiHaler, Spiriva Respimat|resp|tye-oh-TROE-pee-um|Long-acting anticholinergic (LAMA): keeps airways open 24 h.|COPD, asthma add-on|Capsules go in the device, never swallow.
+symbicort|budesonide / formoterol|Symbicort Turbuhaler|resp|byoo-DES-oh-nide + for-MOE-te-rol|Inhaled steroid + fast long-acting beta-2 agonist.|Asthma (maintenance and reliever), COPD|Rinse mouth after use.
+singulair|montelukast|Singulair|resp|mon-te-LOO-kast|Blocks leukotrienes, chemicals that swell airways.|Asthma, allergic rhinitis|Taken in the evening; watch mood changes.
+benadryl|diphenhydramine|Benadryl|allergy|dye-fen-HYE-dra-meen|1st-gen H1 antihistamine; very drowsy.|Allergies, itch, sleep aid|
+claritin|loratadine|Claritin|allergy|lor-AT-a-deen|2nd-gen H1 antihistamine; non-drowsy.|Allergies, hives|
+loratadine|cetirizine|Reactine|allergy|se-TIR-i-zeen|2nd-gen H1 antihistamine; mildly drowsy.|Allergies, hives|Deck mislabeled this as Loratadine; cetirizine's brand is Reactine (Zyrtec in US).
+xyzal|levocetirizine|Xyzal (US); limited availability in Canada|allergy|lee-voe-se-TIR-i-zeen|Active half of cetirizine; 2nd-gen H1 antihistamine.|Allergies|Verify Canadian availability on DPD.
+vistaril|hydroxyzine|Atarax|allergy|hye-DROX-i-zeen|1st-gen H1 antihistamine; drowsy, calming.|Itching, anxiety|US brand Vistaril; Canada Atarax.
+dramamine|meclizine|Bonamine (limited availability)|allergy|MEK-li-zeen|H1 antihistamine acting on the inner-ear balance center.|Motion sickness, vertigo|Antivert/Dramamine Less Drowsy are US. Canadian Gravol is dimenhydrinate, a different drug.
+phenergan|promethazine|Histantil|allergy|proe-METH-a-zeen|Phenothiazine antihistamine: blocks H1 and dopamine; very sedating.|Nausea, allergies, sedation|US brand Phenergan.
+flonase|fluticasone (nasal)|Flonase|allergy|floo-TIK-a-sone|Nasal steroid that calms swelling in the nose.|Allergic rhinitis|Works best used daily.
+nasacort_aq|triamcinolone (nasal)|Nasacort Allergy 24HR|allergy|trye-am-SIN-oh-lone|Nasal steroid that calms nasal inflammation.|Allergic rhinitis|
+robitussin|guaifenesin|Robitussin, Balminil Expectorant|allergy|gwye-FEN-e-sin|Expectorant: thins mucus so coughs bring it up.|Chest congestion|OTC.
+tessalon_perles|benzonatate|Tessalon (US; not marketed in Canada)|allergy|ben-ZOE-na-tate|Numbs stretch receptors in lungs to calm cough.|Cough|Swallow whole. Not marketed in Canada.
+nexium|esomeprazole|Nexium|gi|es-oh-MEP-ra-zole|Proton pump inhibitor: shuts down stomach acid pumps.|GERD, ulcers, H. pylori|Take 30-60 min before breakfast.
+prevacid|lansoprazole|Prevacid, Prevacid FasTab|gi|lan-SOE-pra-zole|PPI: shuts down stomach acid pumps.|GERD, ulcers|
+prilosec|omeprazole|Losec|gi|oh-MEP-ra-zole|PPI: shuts down stomach acid pumps.|GERD, ulcers|US brand Prilosec; Canada Losec.
+protonix|pantoprazole|Pantoloc, Tecta (pantoprazole magnesium)|gi|pan-TOE-pra-zole|PPI: shuts down stomach acid pumps.|GERD, ulcers|US brand Protonix.
+pepcid|famotidine|Pepcid, Pepcid AC|gi|fa-MOE-ti-deen|H2 blocker: blocks histamine signal that makes acid.|Heartburn, GERD, ulcers|
+zofran|ondansetron|Zofran|gi|on-DAN-se-tron|Blocks serotonin 5-HT3 in gut and brain's vomiting center.|Nausea/vomiting (chemo, surgery)|
+stool_softener|docusate sodium|Colace, Soflax|gi|DOK-yoo-sate|Lets water into stool to soften it.|Constipation|
+avodart|dutasteride|Avodart|uro|doo-TAS-ter-ide|5-alpha-reductase inhibitor: blocks DHT so the prostate shrinks.|Enlarged prostate (BPH)|Pregnant women should not handle capsules.
+proscar|finasteride|Proscar (5 mg), Propecia (1 mg)|uro|fi-NAS-ter-ide|5-alpha-reductase inhibitor: blocks DHT so the prostate shrinks.|BPH; hair loss (1 mg)|Pregnant women should not handle crushed tablets.
+flomax|tamsulosin|Flomax CR|uro|tam-SOO-loe-sin|Alpha-1 blocker: relaxes prostate and bladder neck muscle.|BPH urinary symptoms|Stand up slowly (dizziness).
+hytrin|terazosin|Hytrin (discontinued); generics|uro|ter-AY-zoe-sin|Alpha-1 blocker: relaxes prostate muscle and blood vessels.|BPH, high BP|First dose at bedtime.
+cardura|doxazosin|Cardura, Cardura-4|uro|dox-AY-zoe-sin|Alpha-1 blocker: relaxes vessels and prostate muscle.|BPH, high BP|First dose at bedtime.
+ditropan|oxybutynin|Ditropan XL, Uromax, Oxytrol (patch)|uro|ox-i-BYOO-ti-nin|Anticholinergic: relaxes the bladder muscle.|Overactive bladder|Dry mouth, constipation.
+pyridium|phenazopyridine|Phenazo|uro|fen-az-oh-PEER-i-deen|Numbs the urinary tract lining.|UTI pain/burning relief|Turns urine orange-red; short use only.
+synthroid|levothyroxine|Synthroid, Eltroxin, Euthyrox|thyroid|lee-voe-thye-ROX-een|Replaces thyroid hormone T4.|Hypothyroidism|Empty stomach, same time daily; separate from calcium/iron by 4 h.
+armour_thyroid|desiccated thyroid|Thyroid (ERFA)|thyroid|DES-i-kay-ted THY-royd|Dried pig thyroid supplying T4 + T3.|Hypothyroidism|US brand Armour Thyroid.
+tapazole|methimazole|Tapazole|thyroid|meth-IM-a-zole|Blocks the thyroid from making hormone.|Hyperthyroidism (Graves')|Report sore throat/fever.
+cortef|hydrocortisone|Cortef|steroid|hye-droe-KOR-ti-sone|Replaces/acts like the body's cortisol; calms inflammation.|Adrenal insufficiency, inflammation|
+deltasone|prednisone|Generics (Winpred, Apo-Prednisone)|steroid|PRED-ni-sone|Corticosteroid: strongly calms inflammation and the immune system.|Asthma flares, arthritis, allergies, autoimmune disease|Take in the morning with food; don't stop long courses suddenly. US: Deltasone/Sterapred.
+medrol|methylprednisolone|Medrol|steroid|meth-il-pred-NIS-oh-lone|Corticosteroid: calms inflammation.|Inflammation, allergies, flares|Dosepak tapers.
+androgel|testosterone (topical gel)|Androgel, Testim|hormone|tes-TOS-te-rone|Replaces the male hormone testosterone through the skin.|Low testosterone (hypogonadism)|Wash hands; keep children/women from touching application site.
+premarin|conjugated estrogens|Premarin|hormone|KON-joo-gay-ted ES-troe-jenz|Replaces estrogen.|Menopause hot flashes|
+evista|raloxifene|Evista|bone|ral-OX-i-feen|SERM: acts like estrogen on bone, blocks it in breast.|Osteoporosis (postmenopausal)|Clot risk.
+yaz|drospirenone / ethinyl estradiol|Yaz, Yasmin, Mya, Zarah|hormone|droe-SPYE-re-none + ETH-in-il es-tra-DYE-ol|Combined pill: estrogen + progestin stop ovulation.|Birth control, acne, PMDD|Gianvi (US) is a Yaz generic.
+kariva|desogestrel / ethinyl estradiol|Marvelon, Linessa|hormone|dee-soe-JES-trel + ETH-in-il es-tra-DYE-ol|Combined pill: stops ovulation.|Birth control|US brand Kariva.
+ortho_tri_cyclen_lo|norgestimate / ethinyl estradiol|Tri-Cyclen Lo|hormone|nor-JES-ti-mate + ETH-in-il es-tra-DYE-ol|Triphasic combined pill: stops ovulation.|Birth control|
+fosamax|alendronate|Fosamax|bone|a-LEN-droe-nate|Bisphosphonate: slows bone breakdown.|Osteoporosis|Once weekly: empty stomach, full glass water, stay upright 30 min.
+actonel|risedronate|Actonel|bone|ris-ED-roe-nate|Bisphosphonate: slows bone breakdown.|Osteoporosis|Same upright/empty-stomach rules as Fosamax.
+zyloprim|allopurinol|Zyloprim|bone|al-oh-PURE-i-nol|Blocks xanthine oxidase so less uric acid is made.|Gout prevention, kidney stones|Drink plenty of water.
+calcium|calcium carbonate|Caltrate, Tums, Os-Cal|vit|KAL-see-um|Mineral for bones, nerves and muscles.|Calcium deficiency, osteoporosis support, heartburn (Tums)|Separate from thyroid meds, iron, some antibiotics.
+folic_acid|folic acid|Generics|vit|FOE-lik AS-id|B vitamin needed to make DNA and red blood cells.|Pregnancy planning, deficiency, with methotrexate|
+iron|ferrous sulfate|Generics (Ferodan), Palafer (ferrous fumarate)|vit|FER-us SUL-fate|Supplies iron to make hemoglobin.|Iron-deficiency anemia|Dark stools normal; separate from antacids, thyroid meds.
+vitamin_b12|cyanocobalamin|Generics|vit|sye-an-oh-koe-BAL-a-min|Vitamin B12 for nerves and red blood cells.|B12 deficiency, pernicious anemia|
+vitamin_d_50_000|ergocalciferol (vitamin D2)|Ostoforte (50,000 IU)|vit|er-goe-kal-SIF-er-ol|High-dose vitamin D2; helps absorb calcium.|Vitamin D deficiency|Usually once weekly.
+vitamin_d3|cholecalciferol (vitamin D3)|D-Vi-Sol, Jamieson D3, generics|vit|koe-le-kal-SIF-er-ol|Vitamin D3; helps absorb calcium for bones.|Vitamin D deficiency/prevention|Deck listed with alpha-tocopherol; standard D3 is cholecalciferol alone.
+k_dur|potassium chloride|K-Dur, Micro-K Extencaps, Slow-K, K-Lyte|vit|poe-TAS-ee-um KLOR-ide|Replaces potassium lost (e.g. from diuretics).|Low potassium|Take with food and a full glass of water.
+xalatan|latanoprost|Xalatan|other|la-TAN-oh-prost|Prostaglandin eye drop: helps fluid drain from the eye, lowering pressure.|Glaucoma|One drop at bedtime; may darken iris.

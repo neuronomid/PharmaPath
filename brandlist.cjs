@@ -1,0 +1,4 @@
+const d=require('./content/drugs.json');
+const clean=s=>{const out=[];const m=s.match(/Generics?\s*\(([^)]*)\)/i);if(m)m[1].split(/[;,]/).forEach(x=>out.push(x.replace(/e\.g\.\s*/,'').trim()));
+ s.replace(/\(([^)]*)\)/g,(a,i)=>{/also ([A-Z]\w+)/.test(i)&&out.push(i.match(/also ([A-Z]\w+)/)[1]);i.split(/[;,]/).forEach(x=>/^[A-Z][a-z]+$/.test(x.trim())&&!/^(US|Generic)/.test(x.trim())&&out.push(x.trim()));return ''}).split(/[;,]/).forEach(x=>{x=x.replace(/\(.*$/,'').replace(/^generics?\s*(e\.g\.)?\s*/i,'').replace(/\s+discontinued$/,'').replace(/\s+\d+\s*mg$/,'').trim();if(x==='Canada')return;if(x&&!/^(US|not |limited|generics?$|000|Generic$)/i.test(x)&&!/^Generics?\b/.test(x))out.push(x)});return [...new Set(out)].filter(x=>!/\)$/.test(x))};
+module.exports=clean;if(require.main===module){const s=new Set();d.forEach(x=>clean(x.brands).forEach(b=>s.add(b)));console.log(s.size,[...s].join('|'))}

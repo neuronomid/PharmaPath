@@ -1,0 +1,7 @@
+const {webkit,devices}=require('playwright');(async()=>{const base=process.argv[2];const b=await webkit.launch();const out={};
+for(const w of [320,360,390]){const c=await b.newContext({viewport:{width:w,height:740},deviceScaleFactor:2,userAgent:devices['iPhone 13'].userAgent});const p=await c.newPage();
+await p.goto(base+'#/');await p.waitForTimeout(800);
+out[w]=await p.evaluate(()=>{const h=document.querySelector('header');const ch=[...h.querySelectorAll('.chip')].map(x=>x.getBoundingClientRect());return{sw:document.documentElement.scrollWidth,iw:innerWidth,oneLine:ch.every(r=>Math.abs(r.top-ch[0].top)<2),hh:h.getBoundingClientRect().height,btns:[...document.querySelectorAll('[aria-expanded]')].map(x=>x.getAttribute('aria-expanded')+':'+Math.round(x.getBoundingClientRect().height)).slice(0,4)}});
+if(w==360){await p.screenshot({path:'/workspace/shots/v7live_learn_360.png'});await p.click('text=Expand all');await p.waitForTimeout(400);out.exp=await p.locator('[aria-expanded=true]').count();await p.click('text=Collapse all');await p.waitForTimeout(400);out.col=await p.locator('[aria-expanded=true]').count();await p.reload();await p.waitForTimeout(600);out.persist=await p.locator('[aria-expanded=true]').count();
+await p.goto(base+'#/drug/accupril');await p.waitForTimeout(1200);await p.screenshot({path:'/workspace/shots/v7live_drug_360.png',fullPage:true});out.drugSecs=await p.locator('dt').allInnerTexts();}
+await c.close()}console.log(JSON.stringify(out));await b.close()})();
